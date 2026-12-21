@@ -71,9 +71,9 @@ mermaid_init_config = {
     "startOnLoad": False,
     "flowchart": {
         "curve": "basis",
-        "nodeSpacing": 44,
-        "rankSpacing": 56,
-        "padding": 18,
+        "nodeSpacing": 34,
+        "rankSpacing": 46,
+        "padding": 16,
         "htmlLabels": True,
         "useMaxWidth": True,
     },
@@ -83,7 +83,7 @@ mermaid_init_config = {
     },
     "themeVariables": {
         "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
-        "fontSize": "14px",
+        "fontSize": "17px",
     },
 }
 
@@ -163,6 +163,7 @@ html_css_files = [
 ]
 html_js_files = [
     "js/responsive-nav.js",
+    "js/mermaid-interactive.js",
 ]
 
 html_theme_options = {

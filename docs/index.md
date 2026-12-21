@@ -127,7 +127,7 @@ rapidproto run --mode sim
 ## End-to-End Local System Pipeline
 
 ```{mermaid}
-flowchart LR
+flowchart TD
     VOICE[Local Mic / Phone PWA<br/>faster-whisper + Web Speech] --> LLM[Perplexity Portable Computer<br/>Qwen 3.8 27B on GB10]
     LLM -->|"compact JSON CLI"| CAD[Parametric CAD Engine<br/>Watertight STL / STEP / SVG]
     CAD --> DFM[5-Point STL DFM Check]

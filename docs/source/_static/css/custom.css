@@ -1035,7 +1035,8 @@ html[data-theme="dark"] table.docutils thead th {
 .mermaid-container > pre.mermaid,
 pre.mermaid {
   margin: 0 !important;
-  padding: clamp(1rem, 2.5vw, 1.75rem) clamp(0.75rem, 2vw, 1.5rem) !important;
+  padding: clamp(2.85rem, 4vw, 3.25rem) clamp(0.85rem, 2.2vw, 1.5rem)
+    clamp(2.15rem, 3vw, 2.55rem) !important;
   background: transparent !important;
   border: none !important;
   overflow-x: auto;
@@ -1045,18 +1046,54 @@ pre.mermaid {
   align-items: center;
 }
 
+pre.mermaid.mermaid-viewport {
+  overflow: hidden !important;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  min-height: 220px;
+  touch-action: pan-y;
+}
+
+pre.mermaid.mermaid-viewport.is-dragging {
+  cursor: grabbing;
+  touch-action: none;
+}
+
 pre.mermaid > svg,
 .mermaid-container > pre > svg,
 html[data-theme="dark"] pre.mermaid > svg,
 html[data-theme="dark"] .mermaid-container > pre > svg,
 html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid > svg {
   height: auto !important;
-  min-height: 120px;
-  max-height: 540px;
+  min-height: 180px;
+  max-height: 920px;
   width: 100% !important;
   max-width: 100% !important;
   font-family: var(--pst-font-family-base) !important;
   filter: none !important;
+  transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+pre.mermaid.mermaid-viewport.is-dragging > svg {
+  transition: none !important;
+}
+
+.mermaid-fullscreen-modal pre.mermaid > svg,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid > svg {
+  min-height: 45vh;
+  max-height: 78vh !important;
+}
+
+/* Interactive click-to-focus node highlight */
+pre.mermaid svg g.node {
+  cursor: pointer;
+  transition: opacity 0.16s ease;
+}
+
+pre.mermaid svg g.node.rg-node-dim {
+  opacity: 0.28;
 }
 
 /* Dark theme Obsidian Mermaid nodes, edges, labels & clusters
@@ -1088,6 +1125,17 @@ html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .node:hover re
   stroke: var(--brand-accent) !important;
 }
 
+html[data-theme="dark"] #main-content pre.mermaid svg g.node.rg-node-focus rect,
+html[data-theme="dark"] #main-content pre.mermaid svg g.node.rg-node-focus polygon,
+html[data-theme="dark"] #main-content pre.mermaid svg g.node.rg-node-focus path,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg g.node.rg-node-focus rect,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg g.node.rg-node-focus polygon {
+  fill: #171724 !important;
+  stroke: var(--brand-accent) !important;
+  stroke-width: 2.3px !important;
+  filter: drop-shadow(0 0 12px var(--brand-accent-border)) !important;
+}
+
 html[data-theme="dark"] #main-content pre.mermaid svg .nodeLabel,
 html[data-theme="dark"] #main-content pre.mermaid svg .nodeLabel p,
 html[data-theme="dark"] #main-content pre.mermaid svg .nodeLabel span,
@@ -1101,6 +1149,7 @@ html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg text {
   fill: #f4f4f6 !important;
   font-family: var(--pst-font-family-base) !important;
   font-weight: 500 !important;
+  line-height: 1.4 !important;
 }
 
 html[data-theme="dark"] #main-content pre.mermaid svg .flowchart-link,
@@ -1150,13 +1199,13 @@ html[data-theme="dark"] #main-content pre.mermaid svg .edgeLabel p:not(:empty),
 html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .edgeLabel p:not(:empty) {
   display: inline-block !important;
   margin: 0 !important;
-  padding: 3px 10px !important;
+  padding: 4px 11px !important;
   background-color: #0d0d15 !important;
   border: 1px solid var(--brand-accent-border) !important;
   border-radius: 999px !important;
   color: #e4e4f0 !important;
   font-family: var(--pst-font-family-monospace) !important;
-  font-size: 11.5px !important;
+  font-size: 13px !important;
   font-weight: 500 !important;
   line-height: 1.35 !important;
   white-space: nowrap !important;
@@ -1191,6 +1240,14 @@ html[data-theme="light"] #main-content pre.mermaid svg .node:hover polygon {
   stroke: #0284c7 !important;
 }
 
+html[data-theme="light"] #main-content pre.mermaid svg g.node.rg-node-focus rect,
+html[data-theme="light"] #main-content pre.mermaid svg g.node.rg-node-focus polygon,
+html[data-theme="light"] .mermaid-fullscreen-modal pre.mermaid svg g.node.rg-node-focus rect {
+  fill: #f0f9ff !important;
+  stroke: #0284c7 !important;
+  stroke-width: 2.3px !important;
+}
+
 html[data-theme="light"] #main-content pre.mermaid svg .nodeLabel,
 html[data-theme="light"] #main-content pre.mermaid svg .nodeLabel p,
 html[data-theme="light"] #main-content pre.mermaid svg .nodeLabel span,
@@ -1198,6 +1255,7 @@ html[data-theme="light"] #main-content pre.mermaid svg text,
 html[data-theme="light"] .mermaid-fullscreen-modal pre.mermaid svg .nodeLabel {
   color: #0f172a !important;
   fill: #0f172a !important;
+  line-height: 1.4 !important;
 }
 
 html[data-theme="light"] #main-content pre.mermaid svg .flowchart-link,
@@ -1230,16 +1288,127 @@ html[data-theme="light"] #main-content pre.mermaid svg .edgeLabel rect {
 html[data-theme="light"] #main-content pre.mermaid svg .edgeLabel p:not(:empty) {
   display: inline-block !important;
   margin: 0 !important;
-  padding: 3px 10px !important;
+  padding: 4px 11px !important;
   background-color: #ffffff !important;
   border: 1px solid #cbd5e1 !important;
   border-radius: 999px !important;
   color: #0f172a !important;
   font-family: var(--pst-font-family-monospace) !important;
-  font-size: 11.5px !important;
+  font-size: 13px !important;
   font-weight: 500 !important;
   line-height: 1.35 !important;
   white-space: nowrap !important;
+}
+
+/* Interactive Mermaid floating toolbar & hint pill */
+.mermaid-zoom-toolbar {
+  position: absolute;
+  top: 10px;
+  right: 50px;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 32px;
+  padding: 2px 3px;
+  border-radius: 8px;
+  background: rgba(12, 12, 18, 0.9);
+  border: 1px solid #262634;
+  backdrop-filter: blur(8px);
+}
+
+.mermaid-container-fullscreen .mermaid-zoom-toolbar {
+  top: 14px;
+  right: 16px;
+}
+
+.mermaid-zoom-toolbar button {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #c8c8d8;
+  height: 26px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--pst-font-family-monospace);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.mermaid-zoom-toolbar .mzt-btn {
+  width: 26px;
+  font-size: 0.95rem;
+}
+
+.mermaid-zoom-toolbar .mzt-pct {
+  min-width: 44px;
+  padding: 0 5px;
+  color: #9e9eb2;
+}
+
+.mermaid-zoom-toolbar .mzt-fit {
+  padding: 0 7px;
+  margin-left: 2px;
+  border-left: 1px solid #232332;
+  border-radius: 0 6px 6px 0;
+  color: #b4b4c6;
+}
+
+.mermaid-zoom-toolbar button:hover {
+  background: #171722;
+  color: var(--brand-accent);
+  border-color: var(--brand-accent-border);
+}
+
+.mermaid-container.is-zoomed .mermaid-zoom-toolbar .mzt-pct,
+.mermaid-container-fullscreen.is-zoomed .mermaid-zoom-toolbar .mzt-pct {
+  color: var(--brand-accent);
+}
+
+.mermaid-zoom-toolbar .mzt-fit.is-active {
+  background: var(--brand-accent-soft);
+  color: var(--brand-accent);
+  border-color: var(--brand-accent-border);
+}
+
+html[data-theme="light"] .mermaid-zoom-toolbar {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: #cbd5e1;
+}
+
+html[data-theme="light"] .mermaid-zoom-toolbar button {
+  color: #334155;
+}
+
+html[data-theme="light"] .mermaid-zoom-toolbar .mzt-fit {
+  border-left-color: #e2e8f0;
+}
+
+html[data-theme="light"] .mermaid-zoom-toolbar button:hover {
+  background: #f1f5f9;
+  color: #0284c7;
+  border-color: #bae6fd;
+}
+
+.mermaid-zoom-hint {
+  position: absolute;
+  left: 12px;
+  bottom: 8px;
+  z-index: 9;
+  font-size: 0.72rem;
+  line-height: 1.2;
+  color: var(--pst-color-text-muted);
+  opacity: 0.72;
+  pointer-events: none;
+  max-width: calc(100% - 24px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Polished Mermaid fullscreen button & modal */
@@ -1275,6 +1444,23 @@ html[data-theme="light"] .mermaid-fullscreen-btn {
   width: 100vw !important;
   background: rgba(5, 5, 5, 0.94) !important;
   backdrop-filter: blur(10px);
+}
+
+.mermaid-container-fullscreen {
+  position: relative !important;
+  overflow: hidden !important;
+  width: 92vw !important;
+  max-width: 1520px !important;
+  height: 86vh !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.mermaid-container-fullscreen > pre.mermaid {
+  width: 100% !important;
+  height: 100% !important;
+  padding: 3.5rem 1.5rem 2.75rem !important;
 }
 
 .mermaid-container-fullscreen.dark-theme {
