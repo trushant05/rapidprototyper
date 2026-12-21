@@ -1,0 +1,1388 @@
+/* ==========================================================================
+   Modern Pure-Black Obsidian UI for Sphinx Book Theme
+   --------------------------------------------------------------------------
+   Swap the entire site's accent palette by editing the 4 variables below:
+     - Ice Cyan (default):   #38BDF8 / #7DD3FC / rgba(56, 189, 248, 0.12)
+     - NVIDIA Green:         #76B900 / #92D400 / rgba(118, 185, 0, 0.14)
+     - Monochrome Silver:    #E4E4E7 / #FFFFFF / rgba(228, 228, 231, 0.10)
+     - Electric Violet:      #A78BFA / #C4B5FD / rgba(167, 139, 250, 0.12)
+   ========================================================================== */
+
+:root {
+  --brand-accent: #38bdf8;
+  --brand-accent-hover: #7dd3fc;
+  --brand-accent-soft: rgba(56, 189, 248, 0.12);
+  --brand-accent-border: rgba(56, 189, 248, 0.35);
+  --brand-emerald: #76b900;
+  --brand-emerald-soft: rgba(118, 185, 0, 0.14);
+
+  --pst-font-family-base: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --pst-font-family-heading: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --pst-font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* ========================= PURE BLACK DARK THEME ========================= */
+
+html[data-theme="dark"] {
+  --pst-color-background: #050505;
+  --pst-color-on-background: #09090b;
+  --pst-color-surface: #0b0b0e;
+  --pst-color-on-surface: #131318;
+
+  --pst-color-primary: var(--brand-accent);
+  --pst-color-primary-bg: var(--brand-accent-soft);
+  --pst-color-secondary: #a1a1aa;
+  --pst-color-secondary-bg: rgba(161, 161, 170, 0.1);
+  --pst-color-accent: var(--brand-accent);
+  --pst-color-accent-bg: var(--brand-accent-soft);
+
+  --pst-color-text-base: #f4f4f6;
+  --pst-color-text-muted: #8e8e9c;
+  --pst-color-heading-color: #ffffff;
+
+  --pst-color-border: #1e1e26;
+  --pst-color-border-muted: #14141a;
+  --pst-color-shadow: rgba(0, 0, 0, 0.7);
+
+  --pst-color-link: var(--brand-accent);
+  --pst-color-link-hover: var(--brand-accent-hover);
+  --pst-color-inline-code: #e4e4ec;
+  --pst-color-inline-code-links: var(--brand-accent);
+  --pst-color-target: rgba(56, 189, 248, 0.22);
+
+  --pst-color-info: #38bdf8;
+  --pst-color-info-bg: rgba(56, 189, 248, 0.08);
+  --pst-color-success: #76b900;
+  --pst-color-success-bg: rgba(118, 185, 0, 0.1);
+  --pst-color-warning: #f59e0b;
+  --pst-color-warning-bg: rgba(245, 158, 11, 0.09);
+  --pst-color-danger: #ef4444;
+  --pst-color-danger-bg: rgba(239, 68, 68, 0.09);
+  --pst-color-attention: #f59e0b;
+  --pst-color-attention-bg: rgba(245, 158, 11, 0.09);
+
+  --pst-color-table-row-hover-bg: #111116;
+  --pst-color-table-row-zebra-high-bg: #08080a;
+  --pst-color-table-row-zebra-low-bg: #050505;
+  --pst-color-table-inner-border: #1b1b22;
+
+  --sd-color-card-background: #0b0b0e;
+  --sd-color-card-header: #0f0f14;
+  --sd-color-card-footer: #08080b;
+  --sd-color-card-border: #1e1e26;
+  --sd-color-card-border-hover: var(--brand-accent-border);
+  --sd-color-card-text: #f4f4f6;
+  --sd-color-tabs-label-active: var(--brand-accent);
+  --sd-color-tabs-underline-active: var(--brand-accent);
+  --sd-color-tabs-overline: #1e1e26;
+  --sd-color-tabs-underline: #1e1e26;
+}
+
+/* ======================== MINIMAL MONOCHROME LIGHT ======================= */
+
+html[data-theme="light"] {
+  --pst-color-background: #ffffff;
+  --pst-color-on-background: #ffffff;
+  --pst-color-surface: #f8fafc;
+  --pst-color-on-surface: #f1f5f9;
+  --pst-color-primary: #0284c7;
+  --pst-color-secondary: #334155;
+  --pst-color-text-base: #0f172a;
+  --pst-color-text-muted: #64748b;
+  --pst-color-border: #e2e8f0;
+  --pst-color-border-muted: #f1f5f9;
+  --pst-color-shadow: rgba(15, 23, 42, 0.06);
+  --pst-color-link: #0284c7;
+  --pst-color-link-hover: #0369a1;
+  --pst-color-inline-code: #0f172a;
+  --pst-color-table-row-hover-bg: #f8fafc;
+  --sd-color-card-background: #ffffff;
+  --sd-color-card-border: #e2e8f0;
+  --sd-color-card-border-hover: #0284c7;
+}
+
+/* =========================== GLOBAL TYPOGRAPHY =========================== */
+
+html {
+  overflow-x: clip;
+}
+
+html.drawer-open {
+  overflow: hidden;
+}
+
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+.bd-article h1,
+.bd-article h2,
+.bd-article h3,
+.bd-article h4 {
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+.bd-article h1 {
+  font-size: clamp(1.65rem, 3.2vw, 2.15rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.bd-article h2 {
+  font-size: clamp(1.3rem, 2.4vw, 1.65rem);
+  margin-top: 2.25rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--pst-color-border);
+}
+
+.bd-article p,
+.bd-article li {
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+a {
+  text-decoration: none !important;
+  transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+
+/* ===================== SIDEBAR, HEADER & NAVIGATION ====================== */
+
+html[data-theme="dark"] .bd-sidebar-primary,
+html[data-theme="dark"] .bd-sidebar-secondary {
+  background-color: #050505;
+  border-color: #191920;
+}
+
+/* Hide redundant empty PST mobile top bar; article header owns all toggles */
+header#pst-header.bd-header {
+  display: none !important;
+}
+
+html[data-theme="dark"] .bd-header-article {
+  background-color: rgba(5, 5, 5, 0.88) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #16161d;
+}
+
+html[data-theme="light"] .bd-header-article {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Always make the primary sidebar toggle clearly clickable across ALL widths */
+.bd-header-article button.sidebar-toggle.primary-toggle {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  min-height: 38px;
+  border-radius: 8px;
+  color: var(--pst-color-text-base);
+}
+
+.bd-header-article button.sidebar-toggle.primary-toggle:hover,
+.bd-header-article button.sidebar-toggle.secondary-toggle:hover {
+  background-color: var(--pst-color-on-surface);
+  color: var(--brand-accent);
+}
+
+.bd-header-article button.sidebar-toggle.secondary-toggle {
+  min-width: 38px;
+  min-height: 38px;
+  border-radius: 8px;
+}
+
+@media (max-width: 1199.98px) {
+  .bd-header-article button.sidebar-toggle.secondary-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Hide off-canvas desktop sidebar divs below breakpoints so they never peek on mobile */
+@media (max-width: 959.98px) {
+  div#pst-primary-sidebar {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  div#pst-secondary-sidebar {
+    display: none !important;
+  }
+}
+
+/* Align desktop collapse breakpoint with pydata-sphinx-theme (960px) */
+@media (min-width: 960px) {
+  .bd-sidebar-primary.pst-sidebar-hidden {
+    margin-left: -20%;
+    max-width: 0;
+    padding: 0;
+    border-right: 0;
+    visibility: hidden;
+    opacity: 0;
+    overflow: hidden;
+  }
+}
+
+/* ===================== MOBILE SLIDE-OVER DRAWERS ========================= */
+
+dialog.mobile-sidebar-drawer[open],
+dialog#pst-primary-sidebar-modal[open],
+dialog#pst-secondary-sidebar-modal[open] {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(86vw, 320px);
+  max-width: 320px;
+  padding: 0.75rem 1rem 1.5rem;
+  border: none;
+  background-color: var(--pst-color-background);
+  color: var(--pst-color-text-base);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+  z-index: 2000;
+}
+
+dialog#pst-primary-sidebar-modal[open] {
+  margin: 0 auto 0 0;
+  left: 0;
+  border-right: 1px solid var(--pst-color-border);
+  animation: drawerSlideInLeft 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+dialog#pst-secondary-sidebar-modal[open] {
+  margin: 0 0 0 auto;
+  right: 0;
+  left: auto;
+  border-left: 1px solid var(--pst-color-border);
+  animation: drawerSlideInRight 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+dialog#pst-primary-sidebar-modal::backdrop,
+dialog#pst-secondary-sidebar-modal::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+@keyframes drawerSlideInLeft {
+  from {
+    opacity: 0.6;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes drawerSlideInRight {
+  from {
+    opacity: 0.6;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.mobile-drawer-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.35rem 0 0.75rem;
+  border-bottom: 1px solid var(--pst-color-border);
+  flex-shrink: 0;
+}
+
+.mobile-drawer-title {
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--pst-color-text-muted);
+}
+
+.mobile-drawer-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--pst-color-border);
+  background: var(--pst-color-surface);
+  color: var(--pst-color-text-base);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.mobile-drawer-close:hover,
+.mobile-drawer-close:focus-visible {
+  border-color: var(--brand-accent-border);
+  background: var(--brand-accent-soft);
+  color: var(--brand-accent);
+  outline: none;
+}
+
+dialog#pst-primary-sidebar-modal .sidebar-primary-items__start {
+  border-top: none;
+}
+
+dialog#pst-primary-sidebar-modal .bd-links a,
+dialog#pst-secondary-sidebar-modal .page-toc a {
+  padding-top: 0.42rem;
+  padding-bottom: 0.42rem;
+  line-height: 1.4;
+}
+
+.navbar-brand {
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important;
+  gap: 0.65rem;
+}
+
+.navbar-brand img {
+  max-height: 32px !important;
+  width: auto !important;
+  border-radius: 7px;
+}
+
+.navbar-brand .logo__title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-size: 1.05rem;
+}
+
+.navbar-icon-links {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Sidebar captions */
+.bd-sidebar-primary .caption-text,
+nav.bd-links p.caption {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--pst-color-text-muted);
+  margin-top: 1.25rem;
+}
+
+/* Active sidebar item pill */
+html[data-theme="dark"] .bd-sidebar-primary .nav li.active > a,
+html[data-theme="dark"] .bd-sidebar-primary .nav li.current > a {
+  color: #ffffff !important;
+  background: var(--brand-accent-soft);
+  border-left: 2px solid var(--brand-accent);
+  border-radius: 0 7px 7px 0;
+  padding-left: 0.65rem;
+  font-weight: 500;
+}
+
+/* Search bar styling */
+html[data-theme="dark"] .search-button-field,
+html[data-theme="dark"] .bd-search .form-control {
+  background-color: #0b0b0f !important;
+  border: 1px solid #1f1f29 !important;
+  border-radius: 9px !important;
+  color: #f4f4f6 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .search-button-field:hover,
+html[data-theme="dark"] .bd-search .form-control:focus {
+  border-color: var(--brand-accent-border) !important;
+}
+
+/* ============================= HERO BANNER =============================== */
+
+.portfolio-hero {
+  position: relative;
+  padding: clamp(1.35rem, 3.5vw, 2.25rem) clamp(1.15rem, 3vw, 2rem);
+  margin: 0.5rem 0 2rem 0;
+  border-radius: 16px;
+  border: 1px solid var(--pst-color-border);
+  background: radial-gradient(
+      900px circle at 20% -10%,
+      rgba(56, 189, 248, 0.12),
+      transparent 55%
+    ),
+    radial-gradient(
+      700px circle at 90% 110%,
+      rgba(118, 185, 0, 0.08),
+      transparent 50%
+    ),
+    var(--pst-color-surface);
+  overflow: hidden;
+}
+
+.portfolio-hero .hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--brand-accent-border);
+  background: var(--brand-accent-soft);
+  color: var(--brand-accent);
+  margin-bottom: 1rem;
+  max-width: 100%;
+}
+
+.portfolio-hero .hero-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand-emerald);
+  box-shadow: 0 0 8px var(--brand-emerald);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.portfolio-hero h1,
+.portfolio-hero .hero-title {
+  font-size: clamp(1.65rem, 4vw, 2.35rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  margin: 0 0 0.85rem 0;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.portfolio-hero .hero-subtitle {
+  font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+  color: var(--pst-color-text-muted);
+  max-width: 44rem;
+  margin-bottom: 1.4rem;
+}
+
+.portfolio-hero .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.btn-modern-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.58rem 1.15rem;
+  border-radius: 9px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: var(--brand-accent);
+  color: #050505 !important;
+  border: 1px solid transparent;
+}
+
+.btn-modern-primary:hover {
+  background: var(--brand-accent-hover);
+  transform: translateY(-1px);
+}
+
+.btn-modern-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.58rem 1.15rem;
+  border-radius: 9px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--pst-color-text-base) !important;
+  border: 1px solid var(--pst-color-border);
+}
+
+.btn-modern-ghost:hover {
+  border-color: var(--brand-accent-border);
+  background: var(--brand-accent-soft);
+}
+
+/* ====================== CARDS, BADGES & GRIDS ============================ */
+
+.sd-card {
+  border-radius: 13px !important;
+  border: 1px solid var(--pst-color-border) !important;
+  background-color: var(--pst-color-surface) !important;
+  box-shadow: none !important;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s ease,
+    box-shadow 0.2s ease !important;
+}
+
+.sd-card-hover:hover,
+.sd-card.project-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--brand-accent-border) !important;
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.8),
+    0 0 0 1px rgba(56, 189, 248, 0.18) !important;
+}
+
+.sd-card-header {
+  background-color: transparent !important;
+  border-bottom: 1px solid var(--pst-color-border-muted) !important;
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--pst-color-text-muted) !important;
+  padding: 0.7rem 1.1rem !important;
+}
+
+.sd-card-body {
+  padding: 1.15rem 1.15rem !important;
+}
+
+.sd-card-title {
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.45rem !important;
+}
+
+.sd-card-footer {
+  background-color: rgba(255, 255, 255, 0.015) !important;
+  border-top: 1px solid var(--pst-color-border-muted) !important;
+  padding: 0.65rem 1.1rem !important;
+  font-size: 0.82rem;
+  color: var(--pst-color-text-muted);
+}
+
+.sd-badge {
+  border-radius: 999px !important;
+  font-weight: 500 !important;
+  font-size: 0.72rem !important;
+  padding: 0.26em 0.7em !important;
+  letter-spacing: 0.02em;
+}
+
+/* Linear-style translucent dark badges */
+html[data-theme="dark"] .sd-badge.sd-bg-primary {
+  background-color: var(--brand-accent-soft) !important;
+  color: var(--brand-accent-hover) !important;
+  border: 1px solid var(--brand-accent-border) !important;
+}
+
+html[data-theme="dark"] .sd-badge.sd-bg-success {
+  background-color: rgba(118, 185, 0, 0.14) !important;
+  color: #a3e635 !important;
+  border: 1px solid rgba(118, 185, 0, 0.38) !important;
+}
+
+html[data-theme="dark"] .sd-badge.sd-bg-info {
+  background-color: rgba(14, 165, 233, 0.14) !important;
+  color: #7dd3fc !important;
+  border: 1px solid rgba(14, 165, 233, 0.35) !important;
+}
+
+html[data-theme="dark"] .sd-badge.sd-bg-warning {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+  color: #fcd34d !important;
+  border: 1px solid rgba(245, 158, 11, 0.38) !important;
+}
+
+html[data-theme="dark"] .sd-badge.sd-bg-danger {
+  background-color: rgba(239, 68, 68, 0.14) !important;
+  color: #fca5a5 !important;
+  border: 1px solid rgba(239, 68, 68, 0.38) !important;
+}
+
+html[data-theme="dark"] .sd-badge.sd-bg-secondary {
+  background-color: rgba(161, 161, 170, 0.12) !important;
+  color: #d4d4dc !important;
+  border: 1px solid #2b2b38 !important;
+}
+
+/* Sphinx-design buttons */
+.sd-btn {
+  border-radius: 9px !important;
+  font-weight: 600 !important;
+  font-size: 0.88rem !important;
+  padding: 0.48rem 1rem !important;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease !important;
+}
+
+html[data-theme="dark"] .sd-btn-primary {
+  background-color: var(--brand-accent) !important;
+  border-color: var(--brand-accent) !important;
+  color: #050505 !important;
+}
+
+html[data-theme="dark"] .sd-btn-primary:hover {
+  background-color: var(--brand-accent-hover) !important;
+  border-color: var(--brand-accent-hover) !important;
+  transform: translateY(-1px);
+}
+
+html[data-theme="dark"] .sd-btn-outline-primary {
+  background-color: transparent !important;
+  border-color: var(--brand-accent-border) !important;
+  color: var(--brand-accent) !important;
+}
+
+html[data-theme="dark"] .sd-btn-outline-primary:hover {
+  background-color: var(--brand-accent-soft) !important;
+  border-color: var(--brand-accent) !important;
+}
+
+html[data-theme="dark"] .sd-btn-secondary,
+html[data-theme="dark"] .sd-btn-outline-secondary {
+  background-color: #111118 !important;
+  border-color: #272736 !important;
+  color: #e4e4ec !important;
+}
+
+html[data-theme="dark"] .sd-btn-secondary:hover,
+html[data-theme="dark"] .sd-btn-outline-secondary:hover {
+  border-color: var(--brand-accent-border) !important;
+  background-color: #161620 !important;
+}
+
+/* =================== SPHINX BOOK THEME CONTENT BLOCKS ==================== */
+
+/* Admonitions (note, tip, important, warning, danger, seealso) */
+html[data-theme="dark"] .admonition,
+html[data-theme="dark"] div.admonition {
+  border-radius: 11px;
+  border: 1px solid #1e1e28;
+  border-left-width: 3px;
+  background-color: #0b0b10;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+html[data-theme="dark"] .admonition > .admonition-title {
+  background-color: rgba(255, 255, 255, 0.025);
+  border-bottom: 1px solid #181822;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: -0.01em;
+}
+
+html[data-theme="dark"] .admonition.note,
+html[data-theme="dark"] .admonition.seealso {
+  border-left-color: var(--brand-accent);
+}
+
+html[data-theme="dark"] .admonition.tip,
+html[data-theme="dark"] .admonition.hint {
+  border-left-color: var(--brand-emerald);
+}
+
+html[data-theme="dark"] .admonition.important {
+  border-left-color: #a78bfa;
+}
+
+html[data-theme="dark"] .admonition.warning,
+html[data-theme="dark"] .admonition.caution,
+html[data-theme="dark"] .admonition.attention {
+  border-left-color: #f59e0b;
+}
+
+html[data-theme="dark"] .admonition.danger,
+html[data-theme="dark"] .admonition.error {
+  border-left-color: #ef4444;
+}
+
+/* Collapsible Dropdowns (sphinx-design) & Toggle Buttons (sphinx-togglebutton) */
+html[data-theme="dark"] details.sd-dropdown {
+  border-radius: 11px !important;
+  border: 1px solid #1e1e28 !important;
+  background-color: #0b0b10 !important;
+  box-shadow: none !important;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+html[data-theme="dark"] details.sd-dropdown > summary.sd-summary-title {
+  background-color: #0f0f16 !important;
+  color: #f4f4f6 !important;
+  font-weight: 600;
+  padding: 0.78rem 1.05rem !important;
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+html[data-theme="dark"] details.sd-dropdown > summary.sd-summary-title:hover {
+  background-color: #14141e !important;
+  color: var(--brand-accent) !important;
+}
+
+html[data-theme="dark"] details.sd-dropdown[open] > summary.sd-summary-title {
+  border-bottom-color: #1d1d28 !important;
+}
+
+html[data-theme="dark"] details.sd-dropdown .sd-summary-content {
+  background-color: #0a0a0e !important;
+  padding: 1rem 1.1rem !important;
+}
+
+html[data-theme="dark"] details.sd-dropdown .sd-summary-state-marker svg {
+  color: var(--brand-accent) !important;
+}
+
+html[data-theme="dark"] .toggle-details,
+html[data-theme="dark"] .toggle.admonition {
+  border-radius: 11px;
+  border: 1px solid #1e1e28;
+  background-color: #0b0b10;
+}
+
+html[data-theme="dark"] button.toggle-button {
+  color: var(--brand-accent) !important;
+  background: transparent !important;
+}
+
+html[data-theme="dark"] .toggle-details__summary {
+  padding: 0.65rem 1rem;
+  background-color: #0f0f16;
+  border-radius: 10px;
+  color: #f4f4f6;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+html[data-theme="dark"] .toggle-details[open] .toggle-details__summary {
+  border-bottom: 1px solid #1d1d28;
+  border-radius: 10px 10px 0 0;
+}
+
+html[data-theme="dark"] .toggle-details > :not(summary) {
+  padding: 0.85rem 1rem;
+}
+
+/* Synced Tab Sets (sphinx-design) — Framed pill buttons with crisp top highlight */
+.sd-tab-set {
+  margin: 1.25rem 0;
+  gap: 0.4rem;
+}
+
+.sd-tab-set > label.sd-tab-label {
+  border-radius: 9px !important;
+  font-weight: 500 !important;
+  font-size: 0.85rem !important;
+  padding: 0.44rem 0.95rem !important;
+  margin: 0 !important;
+  line-height: 1.35;
+  transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease !important;
+}
+
+.sd-tab-set > .sd-tab-content {
+  margin-top: 0.25rem;
+  border-radius: 12px !important;
+  padding: 1rem 1.15rem !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .sd-tab-set > label.sd-tab-label {
+  background-color: #09090d !important;
+  border: 1px solid #1f1f2a !important;
+  color: var(--pst-color-text-muted) !important;
+}
+
+html[data-theme="dark"] .sd-tab-set > input:not(:checked) + label.sd-tab-label:hover {
+  background-color: #111119 !important;
+  border-color: #343446 !important;
+  border-top-color: var(--brand-accent-border) !important;
+  color: #f4f4f6 !important;
+}
+
+html[data-theme="dark"] .sd-tab-set > input:checked + label.sd-tab-label {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  background: linear-gradient(
+      180deg,
+      var(--brand-accent-soft) 0%,
+      rgba(11, 11, 16, 0.96) 100%
+    ) !important;
+  border: 1px solid var(--brand-accent-border) !important;
+  border-top: 2px solid var(--brand-accent) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 6px 16px -8px var(--brand-accent-border) !important;
+}
+
+html[data-theme="dark"] .sd-tab-set > .sd-tab-content {
+  background-color: #0b0b0f !important;
+  border: 1px solid #1e1e28 !important;
+}
+
+html[data-theme="light"] .sd-tab-set > label.sd-tab-label {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #475569 !important;
+}
+
+html[data-theme="light"] .sd-tab-set > input:not(:checked) + label.sd-tab-label:hover {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  border-top-color: #0284c7 !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="light"] .sd-tab-set > input:checked + label.sd-tab-label {
+  color: #0369a1 !important;
+  font-weight: 600 !important;
+  background: linear-gradient(
+      180deg,
+      rgba(2, 132, 199, 0.08) 0%,
+      #ffffff 100%
+    ) !important;
+  border: 1px solid #7dd3fc !important;
+  border-top: 2px solid #0284c7 !important;
+  box-shadow: 0 4px 12px -6px rgba(2, 132, 199, 0.25) !important;
+}
+
+html[data-theme="light"] .sd-tab-set > .sd-tab-content {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+/* Blockquotes, Epigraphs & Pull-Quotes */
+html[data-theme="dark"] blockquote {
+  background: linear-gradient(
+      90deg,
+      rgba(56, 189, 248, 0.05),
+      transparent 55%
+    ),
+    #0a0a0e;
+  border-left: 3px solid var(--brand-accent);
+  border-top: 1px solid #1a1a23;
+  border-right: 1px solid #1a1a23;
+  border-bottom: 1px solid #1a1a23;
+  border-radius: 0 11px 11px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+  color: #e4e4ee;
+}
+
+html[data-theme="dark"] blockquote.epigraph,
+html[data-theme="dark"] blockquote.pull-quote {
+  font-size: 1.04rem;
+  font-style: italic;
+  border-left-color: var(--brand-accent);
+}
+
+html[data-theme="dark"] blockquote .attribution {
+  font-style: normal;
+  font-size: 0.85rem;
+  color: var(--pst-color-text-muted);
+  margin-top: 0.5rem;
+}
+
+/* Tufte Margin Notes & Boxed Sidebars */
+html[data-theme="dark"] aside.sidebar.margin,
+html[data-theme="dark"] div.margin,
+html[data-theme="dark"] .margin.docutils.container {
+  background-color: #0a0a0f;
+  border: 1px solid #1d1d27;
+  border-left: 2px solid var(--brand-accent-border);
+  border-radius: 10px;
+  padding: 0.8rem 0.95rem;
+  font-size: 0.86rem;
+  color: var(--pst-color-text-muted);
+}
+
+html[data-theme="dark"] aside.sidebar.margin .sidebar-title,
+html[data-theme="dark"] aside.sidebar:not(.margin) .sidebar-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-accent);
+  margin-bottom: 0.45rem;
+}
+
+html[data-theme="dark"] aside.sidebar:not(.margin) {
+  background-color: #0c0c12;
+  border: 1px solid #222230;
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  box-shadow: 0 10px 28px -14px rgba(0, 0, 0, 0.8);
+}
+
+/* Full-width content callout polish */
+.full-width {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Tactile dark keyboard shortcuts */
+html[data-theme="dark"] kbd {
+  background-color: #13131b;
+  color: #e4e4f0;
+  border: 1px solid #2a2a38;
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  padding: 0.12rem 0.42rem;
+  font-family: var(--pst-font-family-monospace);
+  font-size: 0.8em;
+  box-shadow: none;
+}
+
+/* ========================= CODE BLOCKS & TABLES ========================== */
+
+html[data-theme="dark"] div.highlight,
+html[data-theme="dark"] div.literal-block-wrapper {
+  border-radius: 10px;
+  border: 1px solid #1e1e26;
+  background-color: #0a0a0d !important;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+html[data-theme="dark"] div.highlight pre {
+  background-color: #0a0a0d !important;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  padding: 1rem 1.15rem;
+  overflow-x: auto;
+}
+
+html[data-theme="dark"] code.docutils.literal,
+html[data-theme="dark"] p code,
+html[data-theme="dark"] li code,
+html[data-theme="dark"] td code {
+  background-color: #13131a;
+  border: 1px solid #22222d;
+  border-radius: 5px;
+  padding: 0.12em 0.38em;
+  font-size: 0.86em;
+  word-break: break-word;
+}
+
+html[data-theme="dark"] .admonition,
+html[data-theme="dark"] div.admonition {
+  border-radius: 10px;
+  border: 1px solid #1e1e26;
+  border-left-width: 3px;
+  background-color: #0b0b0f;
+  box-shadow: none;
+}
+
+/* Responsive horizontal-scroll wrapper for tables */
+.table-responsive-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.1rem 0;
+  border-radius: 10px;
+}
+
+table.table,
+table.docutils {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--pst-color-border);
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  margin: 0;
+}
+
+html[data-theme="dark"] table.table thead th,
+html[data-theme="dark"] table.docutils thead th {
+  background-color: #0e0e13 !important;
+  color: var(--pst-color-text-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #1f1f28;
+}
+
+/* ==================== MERMAID DIAGRAMS (OBSIDIAN UI) ===================== */
+
+.mermaid-container {
+  position: relative;
+  margin: 1.5rem 0;
+  border-radius: 14px;
+  border: 1px solid var(--pst-color-border);
+  background: radial-gradient(
+      650px circle at 50% -20%,
+      var(--brand-accent-soft),
+      transparent 65%
+    ),
+    var(--pst-color-surface);
+  overflow: hidden;
+}
+
+.mermaid-container > pre.mermaid,
+pre.mermaid {
+  margin: 0 !important;
+  padding: clamp(1rem, 2.5vw, 1.75rem) clamp(0.75rem, 2vw, 1.5rem) !important;
+  background: transparent !important;
+  border: none !important;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+pre.mermaid > svg,
+.mermaid-container > pre > svg,
+html[data-theme="dark"] pre.mermaid > svg,
+html[data-theme="dark"] .mermaid-container > pre > svg,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid > svg {
+  height: auto !important;
+  min-height: 120px;
+  max-height: 540px;
+  width: 100% !important;
+  max-width: 100% !important;
+  font-family: var(--pst-font-family-base) !important;
+  filter: none !important;
+}
+
+/* Dark theme Obsidian Mermaid nodes, edges, labels & clusters
+   Uses #main-content / .mermaid-fullscreen-modal ID-level specificity to beat
+   Mermaid v11's inline #mermaid-<id> stylesheet rules cleanly. */
+html[data-theme="dark"] #main-content pre.mermaid svg .node rect,
+html[data-theme="dark"] #main-content pre.mermaid svg .node polygon,
+html[data-theme="dark"] #main-content pre.mermaid svg .node circle,
+html[data-theme="dark"] #main-content pre.mermaid svg .node ellipse,
+html[data-theme="dark"] #main-content pre.mermaid svg .node path,
+html[data-theme="dark"] #main-content pre.mermaid svg .basic.label-container,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .node rect,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .node polygon,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .basic.label-container {
+  fill: #0e0e15 !important;
+  stroke: var(--brand-accent-border) !important;
+  stroke-width: 1.5px !important;
+  rx: 10px !important;
+  ry: 10px !important;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55));
+  transition: stroke 0.18s ease, fill 0.18s ease;
+}
+
+html[data-theme="dark"] #main-content pre.mermaid svg .node:hover rect,
+html[data-theme="dark"] #main-content pre.mermaid svg .node:hover polygon,
+html[data-theme="dark"] #main-content pre.mermaid svg .node:hover path,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .node:hover rect {
+  fill: #14141f !important;
+  stroke: var(--brand-accent) !important;
+}
+
+html[data-theme="dark"] #main-content pre.mermaid svg .nodeLabel,
+html[data-theme="dark"] #main-content pre.mermaid svg .nodeLabel p,
+html[data-theme="dark"] #main-content pre.mermaid svg .nodeLabel span,
+html[data-theme="dark"] #main-content pre.mermaid svg .nodeLabel div,
+html[data-theme="dark"] #main-content pre.mermaid svg .label text,
+html[data-theme="dark"] #main-content pre.mermaid svg text,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .nodeLabel,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .nodeLabel p,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg text {
+  color: #f4f4f6 !important;
+  fill: #f4f4f6 !important;
+  font-family: var(--pst-font-family-base) !important;
+  font-weight: 500 !important;
+}
+
+html[data-theme="dark"] #main-content pre.mermaid svg .flowchart-link,
+html[data-theme="dark"] #main-content pre.mermaid svg .edgePath .path,
+html[data-theme="dark"] #main-content pre.mermaid svg path.transition,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .flowchart-link,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .edgePath .path {
+  stroke: #52526b !important;
+  stroke-width: 1.75px !important;
+}
+
+html[data-theme="dark"] #main-content pre.mermaid svg marker path,
+html[data-theme="dark"] #main-content pre.mermaid svg .arrowheadPath,
+html[data-theme="dark"] #main-content pre.mermaid svg .marker,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg marker path,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .marker {
+  fill: var(--brand-accent) !important;
+  stroke: var(--brand-accent) !important;
+}
+
+/* Keep empty Mermaid edge labels invisible & style only non-empty label pills */
+pre.mermaid svg foreignObject {
+  overflow: visible !important;
+}
+
+html[data-theme="dark"] #main-content pre.mermaid svg .edgeLabel,
+html[data-theme="dark"] #main-content pre.mermaid svg .edgeLabel .labelBkg,
+html[data-theme="dark"] #main-content pre.mermaid svg .edgeLabel div,
+html[data-theme="dark"] #main-content pre.mermaid svg .edgeLabel span,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .edgeLabel,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .edgeLabel .labelBkg,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .edgeLabel div,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .edgeLabel span {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+html[data-theme="dark"] #main-content pre.mermaid svg .edgeLabel rect,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .edgeLabel rect {
+  fill: transparent !important;
+  stroke: none !important;
+  opacity: 0 !important;
+}
+
+html[data-theme="dark"] #main-content pre.mermaid svg .edgeLabel p:not(:empty),
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .edgeLabel p:not(:empty) {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 3px 10px !important;
+  background-color: #0d0d15 !important;
+  border: 1px solid var(--brand-accent-border) !important;
+  border-radius: 999px !important;
+  color: #e4e4f0 !important;
+  font-family: var(--pst-font-family-monospace) !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.35 !important;
+  white-space: nowrap !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7) !important;
+}
+
+html[data-theme="dark"] #main-content pre.mermaid svg .cluster rect,
+html[data-theme="dark"] .mermaid-fullscreen-modal pre.mermaid svg .cluster rect {
+  fill: #08080c !important;
+  stroke: #252536 !important;
+  stroke-dasharray: 4 3;
+  rx: 12px !important;
+  ry: 12px !important;
+}
+
+/* Light theme cohesive Mermaid styling */
+html[data-theme="light"] #main-content pre.mermaid svg .node rect,
+html[data-theme="light"] #main-content pre.mermaid svg .node polygon,
+html[data-theme="light"] #main-content pre.mermaid svg .node circle,
+html[data-theme="light"] #main-content pre.mermaid svg .node path,
+html[data-theme="light"] #main-content pre.mermaid svg .basic.label-container,
+html[data-theme="light"] .mermaid-fullscreen-modal pre.mermaid svg .node rect {
+  fill: #ffffff !important;
+  stroke: #cbd5e1 !important;
+  stroke-width: 1.5px !important;
+  rx: 10px !important;
+  ry: 10px !important;
+}
+
+html[data-theme="light"] #main-content pre.mermaid svg .node:hover rect,
+html[data-theme="light"] #main-content pre.mermaid svg .node:hover polygon {
+  stroke: #0284c7 !important;
+}
+
+html[data-theme="light"] #main-content pre.mermaid svg .nodeLabel,
+html[data-theme="light"] #main-content pre.mermaid svg .nodeLabel p,
+html[data-theme="light"] #main-content pre.mermaid svg .nodeLabel span,
+html[data-theme="light"] #main-content pre.mermaid svg text,
+html[data-theme="light"] .mermaid-fullscreen-modal pre.mermaid svg .nodeLabel {
+  color: #0f172a !important;
+  fill: #0f172a !important;
+}
+
+html[data-theme="light"] #main-content pre.mermaid svg .flowchart-link,
+html[data-theme="light"] #main-content pre.mermaid svg .edgePath .path {
+  stroke: #64748b !important;
+  stroke-width: 1.65px !important;
+}
+
+html[data-theme="light"] #main-content pre.mermaid svg marker path,
+html[data-theme="light"] #main-content pre.mermaid svg .marker {
+  fill: #0284c7 !important;
+  stroke: #0284c7 !important;
+}
+
+html[data-theme="light"] #main-content pre.mermaid svg .edgeLabel,
+html[data-theme="light"] #main-content pre.mermaid svg .edgeLabel .labelBkg,
+html[data-theme="light"] #main-content pre.mermaid svg .edgeLabel div,
+html[data-theme="light"] #main-content pre.mermaid svg .edgeLabel span {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+html[data-theme="light"] #main-content pre.mermaid svg .edgeLabel rect {
+  fill: transparent !important;
+  stroke: none !important;
+  opacity: 0 !important;
+}
+
+html[data-theme="light"] #main-content pre.mermaid svg .edgeLabel p:not(:empty) {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 3px 10px !important;
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 999px !important;
+  color: #0f172a !important;
+  font-family: var(--pst-font-family-monospace) !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.35 !important;
+  white-space: nowrap !important;
+}
+
+/* Polished Mermaid fullscreen button & modal */
+.mermaid-fullscreen-btn {
+  top: 10px !important;
+  right: 10px !important;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 8px !important;
+  background: rgba(15, 15, 22, 0.85) !important;
+  border: 1px solid #262634 !important;
+  color: #a1a1b5 !important;
+  box-shadow: none !important;
+  opacity: 0.78 !important;
+  backdrop-filter: blur(8px);
+}
+
+.mermaid-fullscreen-btn:hover {
+  opacity: 1 !important;
+  border-color: var(--brand-accent-border) !important;
+  color: var(--brand-accent) !important;
+  background: #12121a !important;
+  transform: none !important;
+}
+
+html[data-theme="light"] .mermaid-fullscreen-btn {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+.mermaid-fullscreen-modal.dark-theme {
+  width: 100vw !important;
+  background: rgba(5, 5, 5, 0.94) !important;
+  backdrop-filter: blur(10px);
+}
+
+.mermaid-container-fullscreen.dark-theme {
+  background: #0b0b0e !important;
+  border: 1px solid #232330 !important;
+  border-radius: 16px !important;
+}
+
+.mermaid-fullscreen-close.dark-theme {
+  background: #121219 !important;
+  border: 1px solid #2a2a38 !important;
+  color: #f4f4f6 !important;
+}
+
+.mermaid-fullscreen-close.dark-theme:hover {
+  border-color: var(--brand-accent-border) !important;
+  color: var(--brand-accent) !important;
+}
+
+/* ======================== RESPONSIVE BREAKPOINTS ========================= */
+
+@media (max-width: 959.98px) {
+  .bd-article-container {
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+  }
+
+  .bd-header-article {
+    padding: 0 0.5rem !important;
+  }
+
+  .bd-header-article .dropdown-menu {
+    right: 0 !important;
+    left: auto !important;
+    transform: none !important;
+    min-width: 11rem;
+  }
+
+  /* Stack Tufte margin notes and boxed sidebars cleanly at full width on phones/tablets */
+  aside.sidebar,
+  aside.sidebar.margin,
+  div.margin,
+  .margin.docutils.container {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 1rem 0 !important;
+    clear: both !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .bd-header-article .btn-fullscreen-button {
+    display: none !important;
+  }
+
+  .bd-header-article .btn {
+    padding-left: 0.35rem;
+    padding-right: 0.35rem;
+    font-size: 1.1rem;
+  }
+
+  .portfolio-hero .hero-eyebrow {
+    font-size: 0.68rem;
+    padding: 0.28rem 0.6rem;
+    border-radius: 10px;
+  }
+
+  .portfolio-hero .hero-actions {
+    flex-direction: column;
+  }
+
+  .portfolio-hero .btn-modern-primary,
+  .portfolio-hero .btn-modern-ghost {
+    width: 100%;
+  }
+
+  .sd-card-body {
+    padding: 0.95rem !important;
+  }
+
+  html[data-theme="dark"] div.highlight pre {
+    font-size: 0.8rem;
+    padding: 0.8rem 0.85rem;
+  }
+}
+
+/* Footer */
+html[data-theme="dark"] .bd-footer-content {
+  border-top: 1px solid #16161d;
+  color: var(--pst-color-text-muted);
+}
+
+/* Subtle dark scrollbar */
+html[data-theme="dark"] ::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+html[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+html[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #23232e;
+  border-radius: 999px;
+}
+
+html[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: #353546;
+}

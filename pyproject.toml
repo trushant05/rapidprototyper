@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-slug"
+version = "0.1.0"
+description = "Short one-sentence description of what this standalone project builds and solves."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [{ name = "Trushant Adeshara" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+project-cli = "project_pkg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
