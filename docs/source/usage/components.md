@@ -88,7 +88,7 @@ Any standard admonition (`note`, `tip`, `warning`) becomes collapsible simply by
 ```
 
 ```{toggle}
-This content block is powered by `sphinx-togglebutton` (`{toggle}`)—handy for hiding reference outputs, proofs, or verbose traces until clicked.
+This content block is powered by `sphinx-togglebutton` (`{toggle}`), which is handy for hiding reference outputs, proofs, or verbose traces until clicked.
 ```
 
 ---

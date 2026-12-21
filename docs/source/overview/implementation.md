@@ -13,7 +13,7 @@ This page documents the full implementation architecture, hardware protocol spec
 :::{admonition} Standalone Guarantee
 :class: note
 
-**RapidPrototyper** runs 100% standalone on any OS without a physical printer, microphone, or external CAD libraries—generating real watertight `.stl`, `.step`, `.obj`, `.svg`, and `.gcode.3mf` artifacts in `--mode sim`.
+**RapidPrototyper** runs 100% standalone on any OS without a physical printer, microphone, or external CAD libraries, generating real watertight `.stl`, `.step`, `.obj`, `.svg`, and `.gcode.3mf` artifacts in `--mode sim`.
 :::
 
 ## Parametric Part & DFM Engineering Specification

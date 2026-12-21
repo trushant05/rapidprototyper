@@ -777,7 +777,7 @@ html[data-theme="dark"] .toggle-details > :not(summary) {
   padding: 0.85rem 1rem;
 }
 
-/* Synced Tab Sets (sphinx-design) — Framed pill buttons with crisp top highlight */
+/* Synced Tab Sets (sphinx-design): Framed pill buttons with crisp top highlight */
 .sd-tab-set {
   margin: 1.25rem 0;
   gap: 0.4rem;

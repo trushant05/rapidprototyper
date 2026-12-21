@@ -2,7 +2,7 @@
 
 ## Hackathon & Ecosystem Context
 
-- **Event:** Dell Pro Precision × NVIDIA × Perplexity Portable Computer Hackathon (Entry #2 — *RapidPrototyper*).
+- **Event:** Dell Pro Precision × NVIDIA × Perplexity Portable Computer Hackathon (Entry #2: *RapidPrototyper*).
 - **Target Local Compute:** Dell Pro Precision with NVIDIA GB10 (128 GB Unified Memory) running **Perplexity Portable Computer** (`Qwen 3.8 27B` / `PPLX 27B`) strictly offline (`0` cloud credits).
 - **Physical Hardware Interfaces:** Bambu Lab P2S (LAN-Only Mode + Developer Mode via MQTTS `:8883` and implicit FTPS `:990`), Stereolabs ZED X Nano, and Seeed reBot Arm.
 - **Physical Synergy Artifact:** Compact `180 × 120 × 28 mm` **3×SFP + 3×SC AI-for-Industry Datacenter Optics Taskboard** with 6-slot pickup staging rail, corner fiducial pads, and M4 clamp tabs.

@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.1.0 — Dell Pro Precision × NVIDIA × Perplexity Portable Computer Hackathon Release
+## v0.1.0: Dell Pro Precision × NVIDIA × Perplexity Portable Computer Hackathon Release
 
 - Added zero-dependency watertight parametric CAD mesh engine (`cad_engine.py`) with binary STL, ISO-10303-21 AP214 faceted STEP, Wavefront OBJ, 4-view Obsidian SVG blueprint generation, custom script execution (`rapidproto build`), and optional `build123d` kernel support.
 - Added three robotics/datacenter parametric generators (`parts.py`): flagship **3×SFP + 3×SC Datacenter Optics Taskboard** (`180 × 120 × 28 mm`), **Stereolabs ZED X Nano Angled Mount**, and **Seeed reBot Arm Textured Gripper Finger**.

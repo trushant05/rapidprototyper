@@ -3,7 +3,7 @@
 ## Prerequisites
 
 - **Runtime:** [Pixi](https://pixi.sh/) `0.63+` (recommended for 1-command cross-platform reproducibility), Docker Engine + Compose, or Python `3.10+`.
-- **Target Workstation:** Dell Pro Precision GB10 (128 GB Unified Memory) running Perplexity Portable Computer (`Qwen 3.8 27B` / `PPLX 27B`) — or any Linux, macOS, or Windows host for zero-hardware `--mode sim`.
+- **Target Workstation:** Dell Pro Precision GB10 (128 GB Unified Memory) running Perplexity Portable Computer (`Qwen 3.8 27B` / `PPLX 27B`), or any Linux, macOS, or Windows host for zero-hardware `--mode sim`.
 - **Optional Physical Hardware:** Bambu Lab P2S on the same local LAN with **LAN-Only Mode** and **Developer Mode** enabled.
 
 :::{admonition} Synced Platform Selector

@@ -11,7 +11,7 @@
   .title { fill: #F8FAFC; font-family: system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; }
 </style>
 <rect class="bg" x="0" y="0" width="1200" height="780" />
-<text class="title" x="28" y="32">RAPIDPROTOTYPER — ORTHOGRAPHIC ENGINEERING BLUEPRINT</text>
+<text class="title" x="28" y="32">RAPIDPROTOTYPER | ORTHOGRAPHIC ENGINEERING BLUEPRINT</text>
 <text class="accent" x="1172" y="32" text-anchor="end">DATACENTER_TASKBOARD · 180.0 × 120.0 × 28.0 mm</text>
 <rect class="panel" x="24" y="54" width="560" height="326" />
 <rect class="panel" x="616" y="54" width="560" height="326" />

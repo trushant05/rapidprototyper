@@ -8,7 +8,7 @@
   </div>
   <div class="hero-title">RapidPrototyper</div>
   <p class="hero-subtitle">
-    Voice-driven, 100% air-gapped parametric CAD, 5-point STL DFM auto-repair, mobile-first 3D PWA Studio, and LAN-Only Bambu Lab P2S orchestration — running locally at <strong>0 cloud credits</strong>.
+    Voice-driven, 100% air-gapped parametric CAD, 5-point STL DFM auto-repair, mobile-first 3D PWA Studio, and LAN-Only Bambu Lab P2S orchestration, running locally at <strong>0 cloud credits</strong>.
   </p>
   <div class="hero-actions">
     <a class="btn-modern-primary" href="source/getting_started/quickstart.html">60-Second Quickstart &rarr;</a>
@@ -27,7 +27,7 @@
 ::::{grid-item-card} Watertight Voice-to-CAD + DFM Repair
 :class-card: project-card
 
-Generates real, strictly 2-manifold binary `.stl`, AP214 `.step`, `.obj`, and 4-view `.svg` blueprints in `< 10 ms` — including the flagship **3×SFP + 3×SC Datacenter Optics Taskboard** (`180 × 120 × 28 mm`). Runs a 5-point STL DFM audit and auto-repairs `v1 (4/5 FAIL) → v2 (5/5 PASS)` automatically.
+Generates real, strictly 2-manifold binary `.stl`, AP214 `.step`, `.obj`, and 4-view `.svg` blueprints in `< 10 ms`, including the flagship **3×SFP + 3×SC Datacenter Optics Taskboard** (`180 × 120 × 28 mm`). Runs a 5-point STL DFM audit and auto-repairs `v1 (4/5 FAIL) → v2 (5/5 PASS)` automatically.
 
 :::{card-footer}
 {bdg-primary}`Watertight STL` {bdg-success}`5/5 DFM Auto-Repair`
@@ -66,7 +66,7 @@ Dispatches locally sliced `.gcode.3mf` packages via implicit **FTPS `:990`** and
 
 ## 60-Second Quickstart (Pixi or Docker)
 
-Select your operating system once—every command block across the documentation updates automatically.
+Select your operating system once, and every command block across the documentation updates automatically.
 
 ::::{tab-set}
 :sync-group: platform
