@@ -1,10 +1,29 @@
 services:
-  sphinx-docs:
+  app:
     build:
-      context: .
-      dockerfile: Dockerfile.docs
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: runtime
+    ports:
+      - "8080:8080"
+    volumes:
+      - ../outputs:/app/outputs
+    environment:
+      - RAPIDPROTO_MODE=${RAPIDPROTO_MODE:-sim}
+      - BAMBU_HOST=${BAMBU_HOST:-}
+      - BAMBU_SERIAL=${BAMBU_SERIAL:-}
+      - BAMBU_ACCESS_CODE=${BAMBU_ACCESS_CODE:-}
+      - BAMBU_MQTT_PORT=${BAMBU_MQTT_PORT:-8883}
+      - BAMBU_FTPS_PORT=${BAMBU_FTPS_PORT:-990}
+    command: ["pixi", "run", "serve"]
+
+  docs:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: docs
     ports:
       - "8000:8000"
     volumes:
-      - ../:/src  # Live sync your local docs with the container
-    command: sphinx-autobuild docs docs/_build/html --host 0.0.0.0 --port 8000
+      - ../:/app
+    command: ["pixi", "run", "-e", "docs", "docs-serve"]
