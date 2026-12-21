@@ -196,7 +196,7 @@ def parse_part_intent(
 
     # 4. Slicing & guarded print dispatch intents
     for mat in ("PETG", "ABS", "PLA"):
-        if mat.lower() in low:
+        if re.search(rf"\b{mat.lower()}\b", low):
             slice_opts["material"] = mat
             break
     m_layer = re.search(r"(\d+\.\d+)\s*mm\s*layer", low)
