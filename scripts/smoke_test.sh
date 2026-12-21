@@ -8,13 +8,13 @@ if [ ! -x "$PYTHON_BIN" ]; then
 fi
 
 echo "==> Checking status (--mode sim)"
-PYTHONPATH="$ROOT_DIR/src" "$PYTHON_BIN" -m project_pkg.cli status --mode sim
+PYTHONPATH="$ROOT_DIR/src" "$PYTHON_BIN" -m rapidprototyper.cli status --mode sim
 
 echo "==> Running workflow (--mode sim)"
-PYTHONPATH="$ROOT_DIR/src" "$PYTHON_BIN" -m project_pkg.cli run --mode sim
+PYTHONPATH="$ROOT_DIR/src" "$PYTHON_BIN" -m rapidprototyper.cli run --mode sim
 
 echo "==> Verifying hardware safety gate blocks without --confirm"
-if PYTHONPATH="$ROOT_DIR/src" "$PYTHON_BIN" -m project_pkg.cli run --mode hardware; then
+if PYTHONPATH="$ROOT_DIR/src" "$PYTHON_BIN" -m rapidprototyper.cli run --mode hardware; then
   echo "ERROR: expected safety gate to block unconfirmed hardware run" >&2
   exit 1
 fi

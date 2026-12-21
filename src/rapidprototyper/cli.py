@@ -1,4 +1,4 @@
-"""Compact JSON CLI for Project Name (friendly to humans and local AI agents)."""
+"""Compact JSON CLI for RapidPrototyper (friendly to humans and local AI agents)."""
 
 from __future__ import annotations
 
@@ -6,14 +6,14 @@ import argparse
 import json
 import sys
 
-from project_pkg.core import execute_workflow, get_status
+from rapidprototyper.core import execute_workflow, get_status
 
 
 def build_parser() -> argparse.ArgumentParser:
     """Construct the top-level CLI argument parser."""
     parser = argparse.ArgumentParser(
-        prog="project-cli",
-        description="Short one-sentence description of what this standalone project builds and solves.",
+        prog="rapidproto",
+        description="Voice-driven, air-gapped parametric CAD, DFM auto-repair, mobile 3D studio, and LAN Bambu Lab P2S orchestration on Dell Pro Precision GB10.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 

@@ -1,8 +1,8 @@
-"""Smoke tests for Project Name."""
+"""Smoke tests for RapidPrototyper."""
 
 from __future__ import annotations
 
-from project_pkg.core import execute_workflow, get_status
+from rapidprototyper.core import execute_workflow, get_status
 
 
 def test_sim_status_ok() -> None:

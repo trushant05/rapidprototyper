@@ -42,8 +42,8 @@ All command blocks across the site share `:sync-group: platform` (`linux`, `maco
 
 ```bash
 source .venv/bin/activate
-project-cli status --mode sim
-project-cli run --mode sim
+rapidproto status --mode sim
+rapidproto run --mode sim
 ```
 :::
 
@@ -52,8 +52,8 @@ project-cli run --mode sim
 
 ```zsh
 source .venv/bin/activate
-project-cli status --mode sim
-project-cli run --mode sim
+rapidproto status --mode sim
+rapidproto run --mode sim
 ```
 :::
 
@@ -62,8 +62,8 @@ project-cli run --mode sim
 
 ```powershell
 .venv\Scripts\Activate.ps1
-project-cli status --mode sim
-project-cli run --mode sim
+rapidproto status --mode sim
+rapidproto run --mode sim
 ```
 :::
 
@@ -117,7 +117,7 @@ Open Quickstart
 ::::{grid-item-card} Keyboard Shortcuts & Inline Code
 :class-card: project-card
 
-Press {kbd}`Ctrl` + {kbd}`K` (or {kbd}`⌘` + {kbd}`K`) anywhere on the site to open instant local search, or inspect `src/project_pkg/cli.py`.
+Press {kbd}`Ctrl` + {kbd}`K` (or {kbd}`⌘` + {kbd}`K`) anywhere on the site to open instant local search, or inspect `src/rapidprototyper/cli.py`.
 
 :::{card-footer}
 {bdg-primary}`Search` {bdg-secondary}`Copybutton`

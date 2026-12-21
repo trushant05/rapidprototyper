@@ -1,11 +1,11 @@
-"""Core domain workflow for Project Name."""
+"""Core domain workflow for RapidPrototyper."""
 
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 from typing import Literal
 
-from project_pkg.drivers import hardware, sim
+from rapidprototyper.drivers import hardware, sim
 
 Mode = Literal["sim", "hardware"]
 
@@ -31,7 +31,7 @@ def get_status(mode: Mode = "sim") -> RunResult:
     driver = sim if mode == "sim" else hardware
     probe = driver.probe()
     return RunResult(
-        project="project-slug",
+        project="rapidprototyper",
         command="status",
         mode=mode,
         status=probe["status"],
@@ -44,7 +44,7 @@ def execute_workflow(mode: Mode = "sim", confirm: bool = False) -> RunResult:
     """Run the primary workflow with a safety confirmation gate for hardware."""
     if mode == "hardware" and not confirm:
         return RunResult(
-            project="project-slug",
+            project="rapidprototyper",
             command="run",
             mode=mode,
             status="blocked",
@@ -55,7 +55,7 @@ def execute_workflow(mode: Mode = "sim", confirm: bool = False) -> RunResult:
     driver = sim if mode == "sim" else hardware
     outcome = driver.execute()
     return RunResult(
-        project="project-slug",
+        project="rapidprototyper",
         command="run",
         mode=mode,
         status=outcome["status"],

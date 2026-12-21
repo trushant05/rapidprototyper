@@ -10,7 +10,7 @@
 
 ```bash
 source .venv/bin/activate
-project-cli run --mode sim
+rapidproto run --mode sim
 ```
 :::
 
@@ -19,7 +19,7 @@ project-cli run --mode sim
 
 ```zsh
 source .venv/bin/activate
-project-cli run --mode sim
+rapidproto run --mode sim
 ```
 :::
 
@@ -28,7 +28,7 @@ project-cli run --mode sim
 
 ```powershell
 .venv\Scripts\Activate.ps1
-project-cli run --mode sim
+rapidproto run --mode sim
 ```
 :::
 
@@ -38,7 +38,7 @@ Expected JSON output:
 
 ```json
 {
-  "project": "project-slug",
+  "project": "rapidprototyper",
   "command": "run",
   "mode": "sim",
   "status": "ok",
@@ -61,8 +61,8 @@ Expected JSON output:
 
 ```bash
 source .venv/bin/activate
-project-cli status --mode hardware
-project-cli run --mode hardware --confirm
+rapidproto status --mode hardware
+rapidproto run --mode hardware --confirm
 ```
 :::
 
@@ -71,8 +71,8 @@ project-cli run --mode hardware --confirm
 
 ```zsh
 source .venv/bin/activate
-project-cli status --mode hardware
-project-cli run --mode hardware --confirm
+rapidproto status --mode hardware
+rapidproto run --mode hardware --confirm
 ```
 :::
 
@@ -81,8 +81,8 @@ project-cli run --mode hardware --confirm
 
 ```powershell
 .venv\Scripts\Activate.ps1
-project-cli status --mode hardware
-project-cli run --mode hardware --confirm
+rapidproto status --mode hardware
+rapidproto run --mode hardware --confirm
 ```
 :::
 

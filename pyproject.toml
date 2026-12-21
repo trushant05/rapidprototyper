@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "project-slug"
+name = "rapidprototyper"
 version = "0.1.0"
-description = "Short one-sentence description of what this standalone project builds and solves."
+description = "Voice-driven, air-gapped parametric CAD, DFM auto-repair, mobile 3D studio, and LAN Bambu Lab P2S orchestration on Dell Pro Precision GB10."
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
@@ -16,7 +16,7 @@ dependencies = []
 dev = ["pytest>=8.0"]
 
 [project.scripts]
-project-cli = "project_pkg.cli:main"
+rapidproto = "rapidprototyper.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

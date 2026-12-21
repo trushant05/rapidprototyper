@@ -9,4 +9,4 @@ fi
 
 .venv/bin/pip install --upgrade pip >/dev/null
 .venv/bin/pip install -e .
-echo "Installed project-slug into .venv. Activate with: source .venv/bin/activate"
+echo "Installed rapidprototyper into .venv. Activate with: source .venv/bin/activate"

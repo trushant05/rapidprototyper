@@ -21,8 +21,8 @@ Picking **Linux**, **macOS**, or **Windows** on any tab below persists in your b
 :sync: linux
 
 ```bash
-git clone https://github.com/trushant05/project-slug.git
-cd project-slug
+git clone https://github.com/trushant05/rapidprototyper.git
+cd rapidprototyper
 bash scripts/install.sh
 source .venv/bin/activate
 ```
@@ -32,8 +32,8 @@ source .venv/bin/activate
 :sync: macos
 
 ```zsh
-git clone https://github.com/trushant05/project-slug.git
-cd project-slug
+git clone https://github.com/trushant05/rapidprototyper.git
+cd rapidprototyper
 bash scripts/install.sh
 source .venv/bin/activate
 ```
@@ -43,8 +43,8 @@ source .venv/bin/activate
 :sync: windows
 
 ```powershell
-git clone https://github.com/trushant05/project-slug.git
-cd project-slug
+git clone https://github.com/trushant05/rapidprototyper.git
+cd rapidprototyper
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -e .

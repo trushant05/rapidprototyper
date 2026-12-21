@@ -1,8 +1,8 @@
-# Project Name
+# RapidPrototyper
 
-> Short one-sentence description of what this standalone project builds and solves.
+> Voice-driven, air-gapped parametric CAD, DFM auto-repair, mobile 3D studio, and LAN Bambu Lab P2S orchestration on Dell Pro Precision GB10.
 
-[![Docs](https://img.shields.io/badge/docs-Sphinx%20Book%20Dark-38bdf8?style=flat-square)](https://trushant05.github.io/project-slug/)
+[![Docs](https://img.shields.io/badge/docs-Sphinx%20Book%20Dark-38bdf8?style=flat-square)](https://trushant05.github.io/rapidprototyper/)
 [![Python](https://img.shields.io/badge/python-3.10%2B-e4e4e7?style=flat-square)](pyproject.toml)
 [![License](https://img.shields.io/badge/license-Apache%202.0-76b900?style=flat-square)](LICENSE)
 
@@ -25,14 +25,14 @@
 This repository is configured to be used as a **standalone GitHub Template** (one dedicated repository per project):
 
 1. Click **Use this template → Create a new repository** on GitHub.
-2. Clone your new repository and run the 1-command hydrator to rename placeholders (`Project Name`, `project-slug`, `project_pkg`, `project-cli`, `skills/project-skill`) and sync the accent theme across code, docs, Mermaid diagrams, and the SVG logo:
+2. Clone your new repository and run the 1-command hydrator to rename placeholders (`RapidPrototyper`, `rapidprototyper`, `rapidprototyper`, `rapidproto`, `skills/rapidprototyper`) and sync the accent theme across code, docs, Mermaid diagrams, and the SVG logo:
 
 ```bash
 python3 scripts/init_project.py \
-  --name "My Project Name" \
+  --name "My RapidPrototyper" \
   --slug "my-project-name" \
   --pkg "my_project_name" \
-  --cli "my-project-cli" \
+  --cli "my-rapidproto" \
   --tagline "Concise one-sentence description of what this project builds and solves." \
   --github-user "trushant05" \
   --accent cyan
@@ -58,8 +58,8 @@ python3 scripts/init_project.py \
 Every project built from this template defaults to a deterministic **zero-hardware simulation path (`--mode sim`)** alongside a guarded **`--mode hardware --confirm`** driver boundary:
 
 ```bash
-git clone https://github.com/trushant05/project-slug.git
-cd project-slug
+git clone https://github.com/trushant05/rapidprototyper.git
+cd rapidprototyper
 bash scripts/install.sh
 bash scripts/smoke_test.sh
 ```
@@ -67,8 +67,8 @@ bash scripts/smoke_test.sh
 To connect real hardware, copy `.env.example` to `.env`, set your device endpoints/secrets (never commit `.env`), and run:
 
 ```bash
-project-cli status --mode hardware
-project-cli run --mode hardware --confirm
+rapidproto status --mode hardware
+rapidproto run --mode hardware --confirm
 ```
 
 ---
@@ -87,7 +87,7 @@ The bundled Sphinx Book Theme site is customized in [docs/source/_static/css/cus
   - **Collapsible Dropdowns & Toggle Buttons** (`{dropdown}`, `:class: dropdown`, and `sphinx-togglebutton` `{toggle}`)
   - **Hover Cards, Responsive Grids, Translucent Dark Badges, Buttons & `{kbd}` Shortcuts**
   - **Tufte Margin Notes (`{margin}`), Boxed Sidebars (`{sidebar}`), Epigraphs (`{epigraph}`), and `:class: full-width` Callouts**
-  - **Live Python API Autodoc** wired directly to `src/project_pkg/` (`docs/source/api/index.md`)
+  - **Live Python API Autodoc** wired directly to `src/rapidprototyper/` (`docs/source/api/index.md`)
 
 ---
 
@@ -149,8 +149,8 @@ Read **[AGENTS.md](AGENTS.md)** first when using a coding agent (Antigravity, Cl
 │   ├── init_project.py                 # 1-command template hydrator
 │   ├── install.sh                      # 1-command local virtual environment setup
 │   └── smoke_test.sh                   # Zero-hardware CLI & safety-gate smoke test
-├── src/project_pkg/                    # Core Python package, compact JSON CLI & sim/hardware drivers
-├── skills/project-skill/SKILL.md       # Optional local AI harness skill template
+├── src/rapidprototyper/                    # Core Python package, compact JSON CLI & sim/hardware drivers
+├── skills/rapidprototyper/SKILL.md       # Optional local AI harness skill template
 ├── brief/one_page_brief.md             # Optional 1-page executive/hackathon brief template
 ├── tests/test_smoke.py                 # Pytest smoke suite
 └── docs/
@@ -163,7 +163,7 @@ Read **[AGENTS.md](AGENTS.md)** first when using a coding agent (Antigravity, Cl
         ├── overview/                   # Problem statement, benchmarks, architecture & changelog
         ├── getting_started/            # Multi-OS installation, quickstart & troubleshooting
         ├── usage/                      # CLI reference, examples & Obsidian UI Components showcase
-        ├── api/                        # Auto-generated Python API docs (`src/project_pkg`)
+        ├── api/                        # Auto-generated Python API docs (`src/rapidprototyper`)
         └── references/                 # BibTeX citation & licenses
 ```
 
@@ -174,10 +174,10 @@ Read **[AGENTS.md](AGENTS.md)** first when using a coding agent (Antigravity, Cl
 Released under the [Apache License 2.0](LICENSE). Third-party documentation theme licenses are archived under [docs/licenses](docs/licenses).
 
 ```bibtex
-@misc{adeshara2026projectslug,
+@misc{adeshara2026rapidprototyper,
   author = {Trushant Adeshara},
-  title  = {Project Name},
+  title  = {RapidPrototyper},
   year   = {2026},
-  url    = {https://github.com/trushant05/project-slug}
+  url    = {https://github.com/trushant05/rapidprototyper}
 }
 ```
