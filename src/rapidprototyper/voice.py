@@ -1,6 +1,7 @@
 """100% local conversational voice pipeline (ASR + TTS + deterministic CAD intent parser).
 
 Zero cloud voice APIs:
+
 - Local ASR: ``faster-whisper`` when installed (graceful text fallback otherwise).
 - Local TTS: ``piper`` -> ``kokoro-onnx`` -> macOS ``say`` -> Linux ``espeak-ng``.
 - Deterministic Natural-Language CAD Spec Parser: turns spoken instructions such

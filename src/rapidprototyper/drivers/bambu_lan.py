@@ -109,6 +109,7 @@ class ImplicitFTP_TLS(ftplib.FTP_TLS):
         self._sock = value
 
     def ntransfercmd(self, cmd: str, rest: Any = None) -> tuple[Any, Any]:
+        """Open a protected passive FTPS data socket reusing the control TLS session."""
         conn, size = ftplib.FTP.ntransfercmd(self, cmd, rest)
         if self._prot_p:
             session = getattr(self.sock, "session", None)
