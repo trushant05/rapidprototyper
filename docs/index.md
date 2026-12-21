@@ -4,15 +4,16 @@
 <div class="portfolio-hero">
   <div class="hero-eyebrow">
     <span class="hero-dot"></span>
-    Standalone Project · v0.1.0 · Apache 2.0
+    Dell Pro Precision GB10 · Perplexity Portable Computer · v0.1.0 · Apache 2.0
   </div>
   <div class="hero-title">RapidPrototyper</div>
   <p class="hero-subtitle">
-    Voice-driven, air-gapped parametric CAD, DFM auto-repair, mobile 3D studio, and LAN Bambu Lab P2S orchestration on Dell Pro Precision GB10.
+    Voice-driven, 100% air-gapped parametric CAD, 5-point STL DFM auto-repair, mobile-first 3D PWA Studio, and LAN-Only Bambu Lab P2S orchestration — running locally at <strong>0 cloud credits</strong>.
   </p>
   <div class="hero-actions">
-    <a class="btn-modern-primary" href="source/getting_started/quickstart.html">Quickstart &rarr;</a>
+    <a class="btn-modern-primary" href="source/getting_started/quickstart.html">60-Second Quickstart &rarr;</a>
     <a class="btn-modern-ghost" href="source/overview/architecture.html">Architecture</a>
+    <a class="btn-modern-ghost" href="source/usage/examples.html">Worked Examples</a>
     <a class="btn-modern-ghost" href="source/api/index.html">API Reference</a>
   </div>
 </div>
@@ -23,39 +24,47 @@
 :::::{grid} 1 1 3 3
 :gutter: 3
 
-::::{grid-item-card} Core Capability 01
+::::{grid-item-card} Watertight Voice-to-CAD + DFM Repair
 :class-card: project-card
 
-Replace with the primary technical capability, algorithm, or workflow that makes **RapidPrototyper** unique.
+Generates real, strictly 2-manifold binary `.stl`, AP214 `.step`, `.obj`, and 4-view `.svg` blueprints in `< 10 ms` — including the flagship **3×SFP + 3×SC Datacenter Optics Taskboard** (`180 × 120 × 28 mm`). Runs a 5-point STL DFM audit and auto-repairs `v1 (4/5 FAIL) → v2 (5/5 PASS)` automatically.
 
 :::{card-footer}
-{bdg-primary}`Core` {bdg-success}`Local-First`
+{bdg-primary}`Watertight STL` {bdg-success}`5/5 DFM Auto-Repair`
 :::
 ::::
 
-::::{grid-item-card} Zero-Hardware Verification
+::::{grid-item-card} Air-Gapped Mobile 3D PWA Studio
 :class-card: project-card
 
-Ships with a deterministic `--mode sim` backend so reviewers and CI can verify the full pipeline without physical hardware.
+Zero-CDN, installable mobile & desktop PWA served over local LAN (`0.0.0.0:8080`). Features an interactive HTML5 Canvas 3D STL viewer, push-to-talk microphone & local TTS replies, real-time parametric sliders, and one-tap DFM repair.
 
 :::{card-footer}
-{bdg-primary}`Reproducible` {bdg-secondary}`--mode sim`
+{bdg-primary}`Mobile PWA` {bdg-secondary}`0 External CDNs`
 :::
 ::::
 
-::::{grid-item-card} Guarded Hardware Execution
+::::{grid-item-card} Bambu Lab P2S LAN-Only + Fault Watch
 :class-card: project-card
 
-Clean driver boundary (`--mode hardware`) with explicit `--confirm` safety gating and compact JSON CLI output.
+Dispatches locally sliced `.gcode.3mf` packages via implicit **FTPS `:990`** and monitors live **MQTTS `:8883`** telemetry with zero Bambu Cloud traffic. Enforces mandatory `--confirm` gating and triggers autonomous safe pause + `qa_report.md` on thermal drift or extrusion stall.
 
 :::{card-footer}
-{bdg-primary}`Hardware Ready` {bdg-secondary}`Safety Gate`
+{bdg-primary}`MQTTS :8883` {bdg-secondary}`--confirm Gate`
 :::
 ::::
 
 :::::
 
-## 60-Second Quickstart
+## Flagship Synergy Artifact: 3×SFP + 3×SC Optics Taskboard
+
+```{image} source/_static/images/taskboard_blueprint.svg
+:alt: Auto-generated 4-view orthographic SVG blueprint of the 180x120x28 mm 3xSFP + 3xSC Datacenter Optics Taskboard
+:width: 100%
+:align: center
+```
+
+## 60-Second Quickstart (Pixi or Docker)
 
 Select your operating system once—every command block across the documentation updates automatically.
 
@@ -68,8 +77,13 @@ Select your operating system once—every command block across the documentation
 ```bash
 git clone https://github.com/trushant05/rapidprototyper.git
 cd rapidprototyper
-bash scripts/install.sh
-bash scripts/smoke_test.sh
+
+# Option A: Self-contained Pixi workspace (recommended on Dell Pro Precision GB10)
+pixi run smoke-test
+pixi run serve          # Mobile & desktop 3D PWA Studio on http://<lan-ip>:8080
+
+# Option B: Docker Compose (zero host Python install)
+cd docker && docker compose up --build app
 ```
 :::
 
@@ -79,7 +93,12 @@ bash scripts/smoke_test.sh
 ```zsh
 git clone https://github.com/trushant05/rapidprototyper.git
 cd rapidprototyper
-bash scripts/install.sh
+
+# Option A: Self-contained Pixi workspace
+pixi run smoke-test
+pixi run serve          # Mobile & desktop 3D PWA Studio on http://<lan-ip>:8080
+
+# Option B: Pure Python stdlib quick run
 bash scripts/smoke_test.sh
 ```
 :::
@@ -90,26 +109,32 @@ bash scripts/smoke_test.sh
 ```powershell
 git clone https://github.com/trushant05/rapidprototyper.git
 cd rapidprototyper
+
+# Option A: Pixi workspace
+pixi run demo-taskboard
+pixi run serve          # Mobile & desktop 3D PWA Studio on http://localhost:8080
+
+# Option B: Local Python virtual environment
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -e .
-rapidproto status --mode sim
 rapidproto run --mode sim
 ```
 :::
 
 ::::
 
-## System Overview
+## End-to-End Local System Pipeline
 
 ```{mermaid}
 flowchart LR
-    IN[User / Agent Prompt] --> CLI[rapidproto<br/>Compact JSON CLI]
-    CLI --> CORE[rapidprototyper.core<br/>Workflow + Safety Gate]
-    CORE --> SIM[drivers.sim<br/>Zero-Hardware Mode]
-    CORE --> HW[drivers.hardware<br/>Physical Hardware Mode]
-    SIM --> OUT[Structured JSON & Reports]
-    HW --> OUT
+    VOICE[Local Mic / Phone PWA<br/>faster-whisper + Web Speech] --> LLM[Perplexity Portable Computer<br/>Qwen 3.8 27B on GB10]
+    LLM -->|"compact JSON CLI"| CAD[Parametric CAD Engine<br/>Watertight STL / STEP / SVG]
+    CAD --> DFM[5-Point STL DFM Check]
+    DFM -->|"v1 FAIL -> fix_hints"| CAD
+    DFM -->|"5/5 PASS"| SLICE[Local Bambu P2S Slicer<br/>.gcode.3mf + Manifest]
+    SLICE -->|"--confirm Safety Gate"| LAN[Bambu Lab P2S<br/>FTPS :990 + MQTTS :8883]
+    LAN -->|"Thermal / Stall Fault"| PAUSE[Autonomous Safe Pause<br/>+ outputs/qa_report.md]
 ```
 
 ```{toctree}
