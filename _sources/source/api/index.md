@@ -1,21 +1,49 @@
 # API Reference
 
-Auto-generated Python API documentation for `project_pkg`.
+Auto-generated Python API documentation for `rapidprototyper`.
 
 ```{eval-rst}
-.. automodule:: project_pkg.core
+.. automodule:: rapidprototyper.cad_engine
    :members:
    :undoc-members:
 
-.. automodule:: project_pkg.cli
+.. automodule:: rapidprototyper.parts
    :members:
    :undoc-members:
 
-.. automodule:: project_pkg.drivers.sim
+.. automodule:: rapidprototyper.dfm
    :members:
    :undoc-members:
 
-.. automodule:: project_pkg.drivers.hardware
+.. automodule:: rapidprototyper.slicer
+   :members:
+   :undoc-members:
+
+.. automodule:: rapidprototyper.voice
+   :members:
+   :undoc-members:
+
+.. automodule:: rapidprototyper.webapp
+   :members:
+   :undoc-members:
+
+.. automodule:: rapidprototyper.core
+   :members:
+   :undoc-members:
+
+.. automodule:: rapidprototyper.cli
+   :members:
+   :undoc-members:
+
+.. automodule:: rapidprototyper.drivers.bambu_lan
+   :members:
+   :undoc-members:
+
+.. automodule:: rapidprototyper.drivers.sim
+   :members:
+   :undoc-members:
+
+.. automodule:: rapidprototyper.drivers.hardware
    :members:
    :undoc-members:
 ```

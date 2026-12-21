@@ -6,7 +6,7 @@
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Search - Project Name Documentation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Search - RapidPrototyper Documentation</title>
   
   
   
@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=203abdac" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=a9165dc5" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
@@ -379,7 +379,7 @@ const load = async () => {
             darkTheme = newDarkTheme;
             console.log("Theme change detected, re-running mermaid with", darkTheme ? "dark" : "neutral", "theme");
             await mermaid.initialize(
-                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
                 ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
                 }
             );
@@ -405,7 +405,7 @@ const load = async () => {
 
 console.log("Initializing mermaid with", darkTheme ? "dark" : "neutral", "theme");
 mermaid.initialize(
-    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
     ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
     }
 );
@@ -415,6 +415,7 @@ window.runMermaid = runMermaid;</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'search';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="_static/js/responsive-nav.js?v=421567d3"></script>
+    <script src="_static/js/mermaid-interactive.js?v=8202828b"></script>
   <script src="_static/searchtools.js"></script>
   <script src="_static/language_data.js"></script>
   <script src="searchindex.js"></script>
@@ -550,7 +551,7 @@ window.runMermaid = runMermaid;</script>
     <img src="_static/logo.svg" class="logo__image only-light pst-js-only" alt=""/>
   
   
-    <p class="title logo__title">Project Name</p>
+    <p class="title logo__title">RapidPrototyper</p>
   
 </a></div>
         <div class="sidebar-primary-item"><ul class="navbar-icon-links"
@@ -564,7 +565,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
         <li class="nav-item">
           
@@ -575,7 +576,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
         </li>
 </ul></div>
         <div class="sidebar-primary-item">
@@ -591,7 +592,7 @@ window.runMermaid = runMermaid;</script>
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1">
                 <a class="reference internal" href="index.html">
-                    Project Name
+                    RapidPrototyper
                 </a>
             </li>
         </ul>
@@ -599,6 +600,7 @@ window.runMermaid = runMermaid;</script>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="source/overview/index.html">Overview</a></li>
 <li class="toctree-l1"><a class="reference internal" href="source/overview/architecture.html">Architecture</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source/overview/implementation.html">Implementation Blueprint &amp; Trilogy Context</a></li>
 <li class="toctree-l1"><a class="reference internal" href="source/overview/changelog.html">Changelog</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
@@ -613,7 +615,7 @@ window.runMermaid = runMermaid;</script>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Usage &amp; Examples</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="source/usage/index.html">Usage &amp; Examples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="source/usage/examples.html">Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source/usage/examples.html">Worked Examples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="source/usage/components.html">UI Components</a></li>
 </ul>
 </details></li>
@@ -681,7 +683,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -698,7 +700,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/issues/new?title=Issue%20on%20page%20%2Fsearch.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/issues/new?title=Issue%20on%20page%20%2Fsearch.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"

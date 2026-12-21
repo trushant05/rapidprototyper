@@ -7,7 +7,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>project_pkg.drivers.hardware &#8212; Project Name Documentation</title>
+    <title>rapidprototyper.drivers.hardware &#8212; RapidPrototyper Documentation</title>
   
   
   
@@ -35,7 +35,7 @@
     <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=203abdac" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=a9165dc5" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
@@ -380,7 +380,7 @@ const load = async () => {
             darkTheme = newDarkTheme;
             console.log("Theme change detected, re-running mermaid with", darkTheme ? "dark" : "neutral", "theme");
             await mermaid.initialize(
-                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
                 ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
                 }
             );
@@ -406,16 +406,17 @@ const load = async () => {
 
 console.log("Initializing mermaid with", darkTheme ? "dark" : "neutral", "theme");
 mermaid.initialize(
-    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
     ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
     }
 );
 
 window.addEventListener("load", load);
 window.runMermaid = runMermaid;</script>
-    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/project_pkg/drivers/hardware';</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/rapidprototyper/drivers/hardware';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="../../../_static/js/responsive-nav.js?v=421567d3"></script>
+    <script src="../../../_static/js/mermaid-interactive.js?v=8202828b"></script>
     <link rel="icon" href="../../../_static/logo.svg"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
@@ -551,7 +552,7 @@ window.runMermaid = runMermaid;</script>
     <img src="../../../_static/logo.svg" class="logo__image only-light pst-js-only" alt=""/>
   
   
-    <p class="title logo__title">Project Name</p>
+    <p class="title logo__title">RapidPrototyper</p>
   
 </a></div>
         <div class="sidebar-primary-item"><ul class="navbar-icon-links"
@@ -565,7 +566,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
         <li class="nav-item">
           
@@ -576,7 +577,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
         </li>
 </ul></div>
         <div class="sidebar-primary-item">
@@ -592,7 +593,7 @@ window.runMermaid = runMermaid;</script>
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1">
                 <a class="reference internal" href="../../../index.html">
-                    Project Name
+                    RapidPrototyper
                 </a>
             </li>
         </ul>
@@ -600,6 +601,7 @@ window.runMermaid = runMermaid;</script>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../../../source/overview/index.html">Overview</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../source/overview/architecture.html">Architecture</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../source/overview/implementation.html">Implementation Blueprint &amp; Trilogy Context</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../source/overview/changelog.html">Changelog</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
@@ -614,7 +616,7 @@ window.runMermaid = runMermaid;</script>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Usage &amp; Examples</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../source/usage/index.html">Usage &amp; Examples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../source/usage/examples.html">Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../source/usage/examples.html">Worked Examples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../source/usage/components.html">UI Components</a></li>
 </ul>
 </details></li>
@@ -682,7 +684,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -699,7 +701,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/issues/new?title=Issue%20on%20page%20%2F_modules/project_pkg/drivers/hardware.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/issues/new?title=Issue%20on%20page%20%2F_modules/rapidprototyper/drivers/hardware.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -776,42 +778,211 @@ window.runMermaid = runMermaid;</script>
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <h1>Source code for project_pkg.drivers.hardware</h1><div class="highlight"><pre>
-<span></span><span class="sd">"""Physical hardware driver placeholder — replace with real device SDK integration."""</span>
+  <h1>Source code for rapidprototyper.drivers.hardware</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Physical Bambu Lab P2S hardware driver (LAN-Only Mode + Developer Mode).</span>
+
+<span class="sd">Wraps :mod:`rapidprototyper.drivers.bambu_lan` with strict ``--confirm`` safety</span>
+<span class="sd">gating, implicit FTPS ``:990`` job upload, MQTTS ``:8883`` telemetry watch, and</span>
+<span class="sd">autonomous pause on thermal drift or HMS faults. Zero Bambu Cloud calls.</span>
+<span class="sd">"""</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
 
-<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">rapidprototyper.drivers.bambu_lan</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">BambuLanClient</span><span class="p">,</span>
+    <span class="n">BambuLanConfig</span><span class="p">,</span>
+    <span class="n">evaluate_telemetry_fault</span><span class="p">,</span>
+    <span class="n">has_paho_mqtt</span><span class="p">,</span>
+    <span class="n">write_qa_incident_report</span><span class="p">,</span>
+<span class="p">)</span>
 
 
 <div class="viewcode-block" id="probe">
-<a class="viewcode-back" href="../../../source/api/index.html#project_pkg.drivers.hardware.probe">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">probe</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">"""Check whether required hardware environment variables are configured."""</span>
-    <span class="n">host</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"DEVICE_HOST"</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span>
-    <span class="k">if</span> <span class="ow">not</span> <span class="n">host</span><span class="p">:</span>
+<a class="viewcode-back" href="../../../source/api/index.html#rapidprototyper.drivers.hardware.probe">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">probe</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Check whether Bambu Lab P2S LAN credentials and transport deps are ready."""</span>
+    <span class="n">cfg</span> <span class="o">=</span> <span class="n">BambuLanConfig</span><span class="o">.</span><span class="n">from_env</span><span class="p">()</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">cfg</span><span class="o">.</span><span class="n">is_configured</span><span class="p">:</span>
         <span class="k">return</span> <span class="p">{</span>
             <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"not_configured"</span><span class="p">,</span>
-            <span class="s2">"summary"</span><span class="p">:</span> <span class="s2">"Set DEVICE_HOST in .env before running in --mode hardware."</span><span class="p">,</span>
-            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">},</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="p">(</span>
+                <span class="s2">"Set BAMBU_HOST, BAMBU_SERIAL, and BAMBU_ACCESS_CODE in .env "</span>
+                <span class="s2">"(enable LAN-Only Mode + Developer Mode on the Bambu Lab P2S LCD)."</span>
+            <span class="p">),</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span>
+                <span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span>
+                <span class="s2">"protocol"</span><span class="p">:</span> <span class="s2">"MQTTS :8883 + FTPS :990 (LAN-Only)"</span><span class="p">,</span>
+                <span class="s2">"paho_mqtt_installed"</span><span class="p">:</span> <span class="n">has_paho_mqtt</span><span class="p">(),</span>
+                <span class="s2">"cloud_credits_used"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+            <span class="p">},</span>
         <span class="p">}</span>
     <span class="k">return</span> <span class="p">{</span>
         <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"ok"</span><span class="p">,</span>
-        <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Hardware target configured at </span><span class="si">{</span><span class="n">host</span><span class="si">}</span><span class="s2">."</span><span class="p">,</span>
-        <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span> <span class="s2">"host"</span><span class="p">:</span> <span class="n">host</span><span class="p">},</span>
+        <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Bambu Lab P2S LAN target configured at </span><span class="si">{</span><span class="n">cfg</span><span class="o">.</span><span class="n">host</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="n">cfg</span><span class="o">.</span><span class="n">mqtt_port</span><span class="si">}</span><span class="s2"> (serial </span><span class="si">{</span><span class="n">cfg</span><span class="o">.</span><span class="n">serial</span><span class="si">}</span><span class="s2">)."</span><span class="p">,</span>
+        <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span>
+            <span class="s2">"host"</span><span class="p">:</span> <span class="n">cfg</span><span class="o">.</span><span class="n">host</span><span class="p">,</span>
+            <span class="s2">"serial"</span><span class="p">:</span> <span class="n">cfg</span><span class="o">.</span><span class="n">serial</span><span class="p">,</span>
+            <span class="s2">"mqtt_port"</span><span class="p">:</span> <span class="n">cfg</span><span class="o">.</span><span class="n">mqtt_port</span><span class="p">,</span>
+            <span class="s2">"ftps_port"</span><span class="p">:</span> <span class="n">cfg</span><span class="o">.</span><span class="n">ftps_port</span><span class="p">,</span>
+            <span class="s2">"paho_mqtt_installed"</span><span class="p">:</span> <span class="n">has_paho_mqtt</span><span class="p">(),</span>
+            <span class="s2">"cloud_credits_used"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+        <span class="p">},</span>
     <span class="p">}</span></div>
+
+
+
+<div class="viewcode-block" id="dispatch">
+<a class="viewcode-back" href="../../../source/api/index.html#rapidprototyper.drivers.hardware.dispatch">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">dispatch</span><span class="p">(</span>
+    <span class="n">artifact_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">,</span>
+    <span class="n">confirm</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="n">out_dir</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">=</span> <span class="s2">"outputs"</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Upload a sliced ``.gcode.3mf`` over FTPS :990 and start print over MQTTS :8883."""</span>
+    <span class="n">_</span> <span class="o">=</span> <span class="n">out_dir</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">confirm</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"blocked"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="s2">"Hardware dispatch to Bambu Lab P2S requires explicit --confirm."</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span> <span class="s2">"safety_gate"</span><span class="p">:</span> <span class="s2">"active"</span><span class="p">},</span>
+        <span class="p">}</span>
+    <span class="n">cfg</span> <span class="o">=</span> <span class="n">BambuLanConfig</span><span class="o">.</span><span class="n">from_env</span><span class="p">()</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">cfg</span><span class="o">.</span><span class="n">is_configured</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"not_configured"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="s2">"Missing BAMBU_HOST, BAMBU_SERIAL, or BAMBU_ACCESS_CODE in .env."</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span> <span class="s2">"safety_gate"</span><span class="p">:</span> <span class="s2">"confirmed"</span><span class="p">},</span>
+        <span class="p">}</span>
+    <span class="n">src</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">artifact_path</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">src</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"error"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Sliced artifact not found: </span><span class="si">{</span><span class="n">src</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">},</span>
+        <span class="p">}</span>
+
+    <span class="n">client</span> <span class="o">=</span> <span class="n">BambuLanClient</span><span class="p">(</span><span class="n">cfg</span><span class="p">)</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">remote_name</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">upload_ftps</span><span class="p">(</span><span class="n">src</span><span class="p">)</span>
+        <span class="n">client</span><span class="o">.</span><span class="n">start_print</span><span class="p">(</span><span class="n">remote_name</span><span class="p">,</span> <span class="n">subtask_name</span><span class="o">=</span><span class="n">src</span><span class="o">.</span><span class="n">stem</span><span class="p">)</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"ok"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Uploaded </span><span class="si">{</span><span class="n">remote_name</span><span class="si">}</span><span class="s2"> via FTPS :990 and started print on Bambu P2S (</span><span class="si">{</span><span class="n">cfg</span><span class="o">.</span><span class="n">host</span><span class="si">}</span><span class="s2">)."</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span>
+                <span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span>
+                <span class="s2">"host"</span><span class="p">:</span> <span class="n">cfg</span><span class="o">.</span><span class="n">host</span><span class="p">,</span>
+                <span class="s2">"remote_file"</span><span class="p">:</span> <span class="n">remote_name</span><span class="p">,</span>
+                <span class="s2">"protocol"</span><span class="p">:</span> <span class="s2">"FTPS :990 + MQTTS :8883"</span><span class="p">,</span>
+                <span class="s2">"cloud_credits_used"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+            <span class="p">},</span>
+        <span class="p">}</span>
+    <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"error"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Bambu P2S LAN dispatch failed: </span><span class="si">{</span><span class="n">exc</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span> <span class="s2">"host"</span><span class="p">:</span> <span class="n">cfg</span><span class="o">.</span><span class="n">host</span><span class="p">,</span> <span class="s2">"cloud_credits_used"</span><span class="p">:</span> <span class="mi">0</span><span class="p">},</span>
+        <span class="p">}</span></div>
+
+
+
+<div class="viewcode-block" id="watch">
+<a class="viewcode-back" href="../../../source/api/index.html#rapidprototyper.drivers.hardware.watch">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">watch</span><span class="p">(</span>
+    <span class="n">cycles</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">3</span><span class="p">,</span>
+    <span class="n">inject_fault</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"none"</span><span class="p">,</span>
+    <span class="n">out_dir</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">=</span> <span class="s2">"outputs"</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Poll live Bambu Lab P2S MQTTS :8883 telemetry and auto-pause on critical faults."""</span>
+    <span class="n">_</span> <span class="o">=</span> <span class="n">inject_fault</span>
+    <span class="n">cfg</span> <span class="o">=</span> <span class="n">BambuLanConfig</span><span class="o">.</span><span class="n">from_env</span><span class="p">()</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">cfg</span><span class="o">.</span><span class="n">is_configured</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"not_configured"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="s2">"Missing BAMBU_HOST, BAMBU_SERIAL, or BAMBU_ACCESS_CODE in .env."</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">},</span>
+        <span class="p">}</span>
+
+    <span class="n">client</span> <span class="o">=</span> <span class="n">BambuLanClient</span><span class="p">(</span><span class="n">cfg</span><span class="p">)</span>
+    <span class="n">latest</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">cycles</span><span class="p">)):</span>
+            <span class="n">latest</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">poll_telemetry</span><span class="p">(</span><span class="n">timeout_s</span><span class="o">=</span><span class="mf">4.0</span><span class="p">)</span>
+            <span class="n">fault</span> <span class="o">=</span> <span class="n">evaluate_telemetry_fault</span><span class="p">(</span><span class="n">latest</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">fault</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">client</span><span class="o">.</span><span class="n">pause_print</span><span class="p">()</span>
+                <span class="n">latest</span><span class="p">[</span><span class="s2">"gcode_state"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"PAUSE"</span>
+                <span class="n">qa_path</span> <span class="o">=</span> <span class="n">write_qa_incident_report</span><span class="p">(</span>
+                    <span class="n">Path</span><span class="p">(</span><span class="n">out_dir</span><span class="p">)</span> <span class="o">/</span> <span class="s2">"qa_report.md"</span><span class="p">,</span>
+                    <span class="n">latest</span><span class="p">,</span>
+                    <span class="n">fault</span><span class="p">,</span>
+                    <span class="n">action_taken</span><span class="o">=</span><span class="s2">"Autonomous MQTTS :8883 print.pause executed"</span><span class="p">,</span>
+                    <span class="n">mode</span><span class="o">=</span><span class="s2">"hardware"</span><span class="p">,</span>
+                <span class="p">)</span>
+                <span class="k">return</span> <span class="p">{</span>
+                    <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"paused_on_fault"</span><span class="p">,</span>
+                    <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Fault detected (</span><span class="si">{</span><span class="n">fault</span><span class="p">[</span><span class="s1">'fault_type'</span><span class="p">]</span><span class="si">}</span><span class="s2">); paused Bambu P2S and wrote </span><span class="si">{</span><span class="n">qa_path</span><span class="si">}</span><span class="s2">."</span><span class="p">,</span>
+                    <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span>
+                        <span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span>
+                        <span class="s2">"fault"</span><span class="p">:</span> <span class="n">fault</span><span class="p">,</span>
+                        <span class="s2">"telemetry"</span><span class="p">:</span> <span class="n">latest</span><span class="p">,</span>
+                        <span class="s2">"qa_report"</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">qa_path</span><span class="p">),</span>
+                        <span class="s2">"cloud_credits_used"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+                    <span class="p">},</span>
+                <span class="p">}</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"ok"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Bambu P2S nominal (</span><span class="si">{</span><span class="n">latest</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'gcode_state'</span><span class="p">,</span><span class="w"> </span><span class="s1">'IDLE'</span><span class="p">)</span><span class="si">}</span><span class="s2">, nozzle </span><span class="si">{</span><span class="n">latest</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'nozzle_temp_c'</span><span class="p">,</span><span class="w"> </span><span class="mf">0.0</span><span class="p">)</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">°C)."</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span>
+                <span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span>
+                <span class="s2">"telemetry"</span><span class="p">:</span> <span class="n">latest</span><span class="p">,</span>
+                <span class="s2">"cloud_credits_used"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+            <span class="p">},</span>
+        <span class="p">}</span>
+    <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"error"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Bambu P2S LAN telemetry poll failed: </span><span class="si">{</span><span class="n">exc</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span> <span class="s2">"host"</span><span class="p">:</span> <span class="n">cfg</span><span class="o">.</span><span class="n">host</span><span class="p">},</span>
+        <span class="p">}</span></div>
+
+
+
+<div class="viewcode-block" id="pause">
+<a class="viewcode-back" href="../../../source/api/index.html#rapidprototyper.drivers.hardware.pause">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">pause</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Send an immediate LAN Developer Mode pause command to the Bambu Lab P2S."""</span>
+    <span class="n">cfg</span> <span class="o">=</span> <span class="n">BambuLanConfig</span><span class="o">.</span><span class="n">from_env</span><span class="p">()</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">cfg</span><span class="o">.</span><span class="n">is_configured</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"not_configured"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="s2">"Missing Bambu LAN credentials in .env."</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">},</span>
+        <span class="p">}</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">BambuLanClient</span><span class="p">(</span><span class="n">cfg</span><span class="p">)</span><span class="o">.</span><span class="n">pause_print</span><span class="p">()</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"ok"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Sent safe MQTTS pause command to Bambu Lab P2S (</span><span class="si">{</span><span class="n">cfg</span><span class="o">.</span><span class="n">host</span><span class="si">}</span><span class="s2">)."</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span> <span class="s2">"gcode_state"</span><span class="p">:</span> <span class="s2">"PAUSE"</span><span class="p">},</span>
+        <span class="p">}</span>
+    <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"error"</span><span class="p">,</span>
+            <span class="s2">"summary"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"Failed to pause Bambu P2S: </span><span class="si">{</span><span class="n">exc</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+            <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">},</span>
+        <span class="p">}</span></div>
 
 
 
 <div class="viewcode-block" id="execute">
-<a class="viewcode-back" href="../../../source/api/index.html#project_pkg.drivers.hardware.execute">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">execute</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">"""Replace this stub with guarded hardware execution logic."""</span>
-    <span class="k">return</span> <span class="p">{</span>
-        <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"ok"</span><span class="p">,</span>
-        <span class="s2">"summary"</span><span class="p">:</span> <span class="s2">"Hardware driver placeholder executed (implement real SDK call here)."</span><span class="p">,</span>
-        <span class="s2">"metrics"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"backend"</span><span class="p">:</span> <span class="s2">"hardware"</span><span class="p">,</span> <span class="s2">"cloud_credits_used"</span><span class="p">:</span> <span class="mi">0</span><span class="p">},</span>
-    <span class="p">}</span></div>
+<a class="viewcode-back" href="../../../source/api/index.html#rapidprototyper.drivers.hardware.execute">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">execute</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Run a safe read-only LAN hardware status check for generic workflow execution."""</span>
+    <span class="k">return</span> <span class="n">probe</span><span class="p">()</span></div>
 
 </pre></div>
 

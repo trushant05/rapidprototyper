@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Changelog &#8212; Project Name Documentation</title>
+    <title>Changelog &#8212; RapidPrototyper Documentation</title>
   
   
   
@@ -36,7 +36,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=203abdac" />
+    <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=a9165dc5" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
@@ -59,11 +59,12 @@
     <script>DOCUMENTATION_OPTIONS.pagename = 'source/overview/changelog';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="../../_static/js/responsive-nav.js?v=421567d3"></script>
+    <script src="../../_static/js/mermaid-interactive.js?v=8202828b"></script>
     <link rel="icon" href="../../_static/logo.svg"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Getting Started" href="../getting_started/index.html" />
-    <link rel="prev" title="Architecture" href="architecture.html" />
+    <link rel="prev" title="Implementation Blueprint &amp; Trilogy Context" href="implementation.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="0.1.0" />
@@ -198,7 +199,7 @@
     <img src="../../_static/logo.svg" class="logo__image only-light pst-js-only" alt=""/>
   
   
-    <p class="title logo__title">Project Name</p>
+    <p class="title logo__title">RapidPrototyper</p>
   
 </a></div>
         <div class="sidebar-primary-item"><ul class="navbar-icon-links"
@@ -212,7 +213,7 @@
           
           
           
-          <a href="https://github.com/trushant05/project-slug" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
         <li class="nav-item">
           
@@ -223,7 +224,7 @@
           
           
           
-          <a href="https://github.com/trushant05/project-slug/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
         </li>
 </ul></div>
         <div class="sidebar-primary-item">
@@ -239,7 +240,7 @@
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1">
                 <a class="reference internal" href="../../index.html">
-                    Project Name
+                    RapidPrototyper
                 </a>
             </li>
         </ul>
@@ -247,6 +248,7 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="index.html">Overview</a></li>
 <li class="toctree-l1"><a class="reference internal" href="architecture.html">Architecture</a></li>
+<li class="toctree-l1"><a class="reference internal" href="implementation.html">Implementation Blueprint &amp; Trilogy Context</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Changelog</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
@@ -261,7 +263,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Usage &amp; Examples</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../usage/index.html">Usage &amp; Examples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../usage/examples.html">Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../usage/examples.html">Worked Examples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../usage/components.html">UI Components</a></li>
 </ul>
 </details></li>
@@ -329,7 +331,7 @@
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -346,7 +348,7 @@
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/edit/main/docs/source/overview/changelog.md" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/edit/main/docs/source/overview/changelog.md" target="_blank"
    class="btn btn-sm btn-source-edit-button dropdown-item"
    title="Suggest edit"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -363,7 +365,7 @@
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/issues/new?title=Issue%20on%20page%20%2Fsource/overview/changelog.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/issues/new?title=Issue%20on%20page%20%2Fsource/overview/changelog.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -486,7 +488,7 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#v0-1-0-initial-release">v0.1.0 — Initial Release</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#v0-1-0-dell-pro-precision-nvidia-perplexity-portable-computer-hackathon-release">v0.1.0: Dell Pro Precision × NVIDIA × Perplexity Portable Computer Hackathon Release</a></li>
 </ul>
             </nav>
         </div>
@@ -500,11 +502,16 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="changelog">
 <h1>Changelog<a class="headerlink" href="#changelog" title="Link to this heading">#</a></h1>
-<section id="v0-1-0-initial-release">
-<span id="v010--initial-release"></span><h2>v0.1.0 — Initial Release<a class="headerlink" href="#v0-1-0-initial-release" title="Link to this heading">#</a></h2>
+<section id="v0-1-0-dell-pro-precision-nvidia-perplexity-portable-computer-hackathon-release">
+<span id="v010-dell-pro-precision--nvidia--perplexity-portable-computer-hackathon-release"></span><h2>v0.1.0: Dell Pro Precision × NVIDIA × Perplexity Portable Computer Hackathon Release<a class="headerlink" href="#v0-1-0-dell-pro-precision-nvidia-perplexity-portable-computer-hackathon-release" title="Link to this heading">#</a></h2>
 <ul class="simple">
-<li><p>Initialized standalone project repository from the pure-black Sphinx Book template.</p></li>
-<li><p>Added core package (<code class="docutils literal notranslate"><span class="pre">project_pkg</span></code>), compact JSON CLI (<code class="docutils literal notranslate"><span class="pre">project-cli</span></code>), dual <code class="docutils literal notranslate"><span class="pre">--mode</span> <span class="pre">sim|hardware</span></code> drivers, smoke tests, and automated GitHub Pages documentation workflow.</p></li>
+<li><p>Added zero-dependency watertight parametric CAD mesh engine (<code class="docutils literal notranslate"><span class="pre">cad_engine.py</span></code>) with binary STL, ISO-10303-21 AP214 faceted STEP, Wavefront OBJ, 4-view Obsidian SVG blueprint generation, custom script execution (<code class="docutils literal notranslate"><span class="pre">rapidproto</span> <span class="pre">build</span></code>), and optional <code class="docutils literal notranslate"><span class="pre">build123d</span></code> kernel support.</p></li>
+<li><p>Added three robotics/datacenter parametric generators (<code class="docutils literal notranslate"><span class="pre">parts.py</span></code>): flagship <strong>3×SFP + 3×SC Datacenter Optics Taskboard</strong> (<code class="docutils literal notranslate"><span class="pre">180</span> <span class="pre">×</span> <span class="pre">120</span> <span class="pre">×</span> <span class="pre">28</span> <span class="pre">mm</span></code>), <strong>Stereolabs ZED X Nano Angled Mount</strong>, and <strong>Seeed reBot Arm Textured Gripper Finger</strong>.</p></li>
+<li><p>Added 5-point deterministic STL DFM validator and closed-loop <code class="docutils literal notranslate"><span class="pre">v1</span> <span class="pre">→</span> <span class="pre">v2</span></code> auto-repair (<code class="docutils literal notranslate"><span class="pre">dfm.py</span></code>).</p></li>
+<li><p>Added local Bambu Lab P2S slicer (<code class="docutils literal notranslate"><span class="pre">slicer.py</span></code>) generating valid ZIP <code class="docutils literal notranslate"><span class="pre">.gcode.3mf</span></code> packages and JSON print manifests with OrcaSlicer / PrusaSlicer CLI auto-detection.</p></li>
+<li><p>Added Bambu Lab P2S LAN-Only + Developer Mode driver (<code class="docutils literal notranslate"><span class="pre">bambu_lan.py</span></code>, <code class="docutils literal notranslate"><span class="pre">hardware.py</span></code>) over local MQTTS <code class="docutils literal notranslate"><span class="pre">:8883</span></code> + implicit FTPS <code class="docutils literal notranslate"><span class="pre">:990</span></code> and digital-twin fault-watch simulator (<code class="docutils literal notranslate"><span class="pre">sim.py</span></code>) writing <code class="docutils literal notranslate"><span class="pre">outputs/qa_report.md</span></code>.</p></li>
+<li><p>Added local conversational voice pipeline (<code class="docutils literal notranslate"><span class="pre">voice.py</span></code>) and zero-CDN mobile-first 3D PWA Studio (<code class="docutils literal notranslate"><span class="pre">webapp.py</span></code>).</p></li>
+<li><p>Added self-contained <code class="docutils literal notranslate"><span class="pre">pixi.toml</span></code> (Pixi 0.63), multi-target <code class="docutils literal notranslate"><span class="pre">docker/Dockerfile</span></code> (<code class="docutils literal notranslate"><span class="pre">runtime</span></code> + <code class="docutils literal notranslate"><span class="pre">docs</span></code>), Perplexity Portable Computer <code class="docutils literal notranslate"><span class="pre">skills/rapidprototyper/SKILL.md</span></code>, 16 unit tests, and strict zero-warning Sphinx Book documentation.</p></li>
 </ul>
 </section>
 </section>
@@ -521,12 +528,12 @@
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="architecture.html"
+       href="implementation.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Architecture</p>
+        <p class="prev-next-title">Implementation Blueprint &amp; Trilogy Context</p>
       </div>
     </a>
     <a class="right-next"
@@ -556,7 +563,7 @@
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#v0-1-0-initial-release">v0.1.0 — Initial Release</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#v0-1-0-dell-pro-precision-nvidia-perplexity-portable-computer-hackathon-release">v0.1.0: Dell Pro Precision × NVIDIA × Perplexity Portable Computer Hackathon Release</a></li>
 </ul>
   </nav></div>
 

@@ -7,7 +7,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Index &#8212; Project Name Documentation</title>
+    <title>Index &#8212; RapidPrototyper Documentation</title>
   
   
   
@@ -35,7 +35,7 @@
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=203abdac" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=a9165dc5" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
@@ -380,7 +380,7 @@ const load = async () => {
             darkTheme = newDarkTheme;
             console.log("Theme change detected, re-running mermaid with", darkTheme ? "dark" : "neutral", "theme");
             await mermaid.initialize(
-                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
                 ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
                 }
             );
@@ -406,7 +406,7 @@ const load = async () => {
 
 console.log("Initializing mermaid with", darkTheme ? "dark" : "neutral", "theme");
 mermaid.initialize(
-    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
     ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
     }
 );
@@ -416,6 +416,7 @@ window.runMermaid = runMermaid;</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'genindex';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="_static/js/responsive-nav.js?v=421567d3"></script>
+    <script src="_static/js/mermaid-interactive.js?v=8202828b"></script>
     <link rel="icon" href="_static/logo.svg"/>
     <link rel="index" title="Index" href="#" />
     <link rel="search" title="Search" href="search.html" />
@@ -551,7 +552,7 @@ window.runMermaid = runMermaid;</script>
     <img src="_static/logo.svg" class="logo__image only-light pst-js-only" alt=""/>
   
   
-    <p class="title logo__title">Project Name</p>
+    <p class="title logo__title">RapidPrototyper</p>
   
 </a></div>
         <div class="sidebar-primary-item"><ul class="navbar-icon-links"
@@ -565,7 +566,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
         <li class="nav-item">
           
@@ -576,7 +577,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
         </li>
 </ul></div>
         <div class="sidebar-primary-item">
@@ -592,7 +593,7 @@ window.runMermaid = runMermaid;</script>
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1">
                 <a class="reference internal" href="index.html">
-                    Project Name
+                    RapidPrototyper
                 </a>
             </li>
         </ul>
@@ -600,6 +601,7 @@ window.runMermaid = runMermaid;</script>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="source/overview/index.html">Overview</a></li>
 <li class="toctree-l1"><a class="reference internal" href="source/overview/architecture.html">Architecture</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source/overview/implementation.html">Implementation Blueprint &amp; Trilogy Context</a></li>
 <li class="toctree-l1"><a class="reference internal" href="source/overview/changelog.html">Changelog</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
@@ -614,7 +616,7 @@ window.runMermaid = runMermaid;</script>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Usage &amp; Examples</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="source/usage/index.html">Usage &amp; Examples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="source/usage/examples.html">Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source/usage/examples.html">Worked Examples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="source/usage/components.html">UI Components</a></li>
 </ul>
 </details></li>
@@ -682,7 +684,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -699,7 +701,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/issues/new?title=Issue%20on%20page%20%2Fgenindex.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/issues/new?title=Issue%20on%20page%20%2Fgenindex.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -781,21 +783,79 @@ window.runMermaid = runMermaid;</script>
 
 <div class="genindex-jumpbox">
  <a href="#_"><strong>_</strong></a>
+ | <a href="#A"><strong>A</strong></a>
  | <a href="#B"><strong>B</strong></a>
  | <a href="#C"><strong>C</strong></a>
+ | <a href="#D"><strong>D</strong></a>
  | <a href="#E"><strong>E</strong></a>
+ | <a href="#F"><strong>F</strong></a>
  | <a href="#G"><strong>G</strong></a>
+ | <a href="#H"><strong>H</strong></a>
+ | <a href="#I"><strong>I</strong></a>
+ | <a href="#L"><strong>L</strong></a>
  | <a href="#M"><strong>M</strong></a>
+ | <a href="#N"><strong>N</strong></a>
  | <a href="#P"><strong>P</strong></a>
+ | <a href="#Q"><strong>Q</strong></a>
  | <a href="#R"><strong>R</strong></a>
  | <a href="#S"><strong>S</strong></a>
  | <a href="#T"><strong>T</strong></a>
+ | <a href="#U"><strong>U</strong></a>
+ | <a href="#V"><strong>V</strong></a>
+ | <a href="#W"><strong>W</strong></a>
+ | <a href="#X"><strong>X</strong></a>
+ | <a href="#Y"><strong>Y</strong></a>
+ | <a href="#Z"><strong>Z</strong></a>
  
 </div>
 <h2 id="_">_</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult.__init__">__init__() (project_pkg.core.RunResult method)</a>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.__init__">__init__() (rapidprototyper.cad_engine.BoxOp method)</a>
+
+      <ul>
+        <li><a href="source/api/index.html#rapidprototyper.cad_engine.GridSolid.__init__">(rapidprototyper.cad_engine.GridSolid method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.__init__">(rapidprototyper.cad_engine.Mesh method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.core.RunResult.__init__">(rapidprototyper.core.RunResult method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.dfm.CheckResult.__init__">(rapidprototyper.dfm.CheckResult method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.__init__">(rapidprototyper.dfm.DfmReport method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.dfm.FixHint.__init__">(rapidprototyper.dfm.FixHint method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanClient.__init__">(rapidprototyper.drivers.bambu_lan.BambuLanClient method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.__init__">(rapidprototyper.drivers.bambu_lan.BambuLanConfig method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.ImplicitFTP_TLS.__init__">(rapidprototyper.drivers.bambu_lan.ImplicitFTP_TLS method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.__init__">(rapidprototyper.slicer.SliceManifest method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.__init__">(rapidprototyper.voice.VoiceIntent method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState.__init__">(rapidprototyper.webapp.StudioState method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="A">A</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.access_code">access_code (rapidprototyper.drivers.bambu_lan.BambuLanConfig attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.action">action (rapidprototyper.voice.VoiceIntent attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.GridSolid.add_box">add_box() (rapidprototyper.cad_engine.GridSolid method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.GridSolid.add_split_planes">add_split_planes() (rapidprototyper.cad_engine.GridSolid method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.auto_repair_part">auto_repair_part() (in module rapidprototyper.dfm)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -803,7 +863,25 @@ window.runMermaid = runMermaid;</script>
 <h2 id="B">B</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.cli.build_parser">build_parser() (in module project_pkg.cli)</a>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanClient">BambuLanClient (class in rapidprototyper.drivers.bambu_lan)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig">BambuLanConfig (class in rapidprototyper.drivers.bambu_lan)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.bbox">bbox() (rapidprototyper.cad_engine.Mesh method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.bbox_mm">bbox_mm (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.bed_temp_c">bed_temp_c (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp">BoxOp (class in rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cli.build_parser">build_parser() (in module rapidprototyper.cli)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.parts.build_part">build_part() (in module rapidprototyper.parts)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.build_script">build_script() (in module rapidprototyper.core)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -811,7 +889,53 @@ window.runMermaid = runMermaid;</script>
 <h2 id="C">C</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult.command">command (project_pkg.core.RunResult attribute)</a>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.check_dfm">check_dfm() (in module rapidprototyper.dfm)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.CheckResult">CheckResult (class in rapidprototyper.dfm)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.checks">checks (rapidprototyper.dfm.DfmReport attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.RunResult.command">command (rapidprototyper.core.RunResult attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.confidence">confidence (rapidprototyper.voice.VoiceIntent attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.core.converse_and_build">converse_and_build() (in module rapidprototyper.core)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.create_server">create_server() (in module rapidprototyper.webapp)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.FixHint.current">current (rapidprototyper.dfm.FixHint attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.GridSolid.cut_box">cut_box() (rapidprototyper.cad_engine.GridSolid method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.GridSolid.cut_hole_y">cut_hole_y() (rapidprototyper.cad_engine.GridSolid method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.GridSolid.cut_hole_z">cut_hole_z() (rapidprototyper.cad_engine.GridSolid method)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="D">D</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.CheckResult.detail">detail (rapidprototyper.dfm.CheckResult attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.detect_external_slicer">detect_external_slicer() (in module rapidprototyper.slicer)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.detect_voice_backends">detect_voice_backends() (in module rapidprototyper.voice)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport">DfmReport (class in rapidprototyper.dfm)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.hardware.dispatch">dispatch() (in module rapidprototyper.drivers.hardware)</a>
+
+      <ul>
+        <li><a href="source/api/index.html#rapidprototyper.drivers.sim.dispatch">(in module rapidprototyper.drivers.sim)</a>
+</li>
+      </ul></li>
+      <li><a href="source/api/index.html#rapidprototyper.core.dispatch_print">dispatch_print() (in module rapidprototyper.core)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -819,15 +943,55 @@ window.runMermaid = runMermaid;</script>
 <h2 id="E">E</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.drivers.hardware.execute">execute() (in module project_pkg.drivers.hardware)</a>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.estimated_cost_usd">estimated_cost_usd (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.estimated_print_min">estimated_print_min (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.evaluate_telemetry_fault">evaluate_telemetry_fault() (in module rapidprototyper.drivers.bambu_lan)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.hardware.execute">execute() (in module rapidprototyper.drivers.hardware)</a>
 
       <ul>
-        <li><a href="source/api/index.html#project_pkg.drivers.sim.execute">(in module project_pkg.drivers.sim)</a>
+        <li><a href="source/api/index.html#rapidprototyper.drivers.sim.execute">(in module rapidprototyper.drivers.sim)</a>
 </li>
       </ul></li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.core.execute_workflow">execute_workflow() (in module project_pkg.core)</a>
+      <li><a href="source/api/index.html#rapidprototyper.core.execute_workflow">execute_workflow() (in module rapidprototyper.core)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.export_all_formats">export_all_formats() (in module rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.export_blueprint_svg">export_blueprint_svg() (in module rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.export_obj">export_obj() (in module rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.export_step">export_step() (in module rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.export_stl">export_stl() (in module rapidprototyper.cad_engine)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="F">F</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.faces">faces (rapidprototyper.cad_engine.Mesh attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.feature_edges">feature_edges() (rapidprototyper.cad_engine.Mesh method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.filament_length_m">filament_length_m (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.filament_mass_g">filament_mass_g (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.fix_hints">fix_hints (rapidprototyper.dfm.DfmReport attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.FixHint">FixHint (class in rapidprototyper.dfm)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.from_env">from_env() (rapidprototyper.drivers.bambu_lan.BambuLanConfig class method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.ftps_port">ftps_port (rapidprototyper.drivers.bambu_lan.BambuLanConfig attribute)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -835,7 +999,69 @@ window.runMermaid = runMermaid;</script>
 <h2 id="G">G</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.core.get_status">get_status() (in module project_pkg.core)</a>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.gcode_3mf_path">gcode_3mf_path (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.generate_part">generate_part() (in module rapidprototyper.core)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.core.get_status">get_status() (in module rapidprototyper.core)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.GridSolid">GridSolid (class in rapidprototyper.cad_engine)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="H">H</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState.handle_dispatch">handle_dispatch() (rapidprototyper.webapp.StudioState method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState.handle_pause">handle_pause() (rapidprototyper.webapp.StudioState method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState.handle_voice">handle_voice() (rapidprototyper.webapp.StudioState method)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState.handle_watch">handle_watch() (rapidprototyper.webapp.StudioState method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.has_build123d">has_build123d() (in module rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.has_paho_mqtt">has_paho_mqtt() (in module rapidprototyper.drivers.bambu_lan)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.host">host (rapidprototyper.drivers.bambu_lan.BambuLanConfig attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="I">I</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.ImplicitFTP_TLS">ImplicitFTP_TLS (class in rapidprototyper.drivers.bambu_lan)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.infill_ratio">infill_ratio (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.is_configured">is_configured (rapidprototyper.drivers.bambu_lan.BambuLanConfig property)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="L">L</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.layer_count">layer_count (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.layer_height_mm">layer_height_mm (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.parts.list_parts">list_parts() (in module rapidprototyper.parts)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.load_dotenv">load_dotenv() (in module rapidprototyper.drivers.bambu_lan)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.sim.load_sim_state">load_sim_state() (in module rapidprototyper.drivers.sim)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -843,76 +1069,245 @@ window.runMermaid = runMermaid;</script>
 <h2 id="M">M</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.cli.main">main() (in module project_pkg.cli)</a>
+      <li><a href="source/api/index.html#rapidprototyper.cli.main">main() (in module rapidprototyper.cli)</a>
 </li>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult.metrics">metrics (project_pkg.core.RunResult attribute)</a>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.make_handler">make_handler() (in module rapidprototyper.webapp)</a>
 </li>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult.mode">mode (project_pkg.core.RunResult attribute)</a>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.manifest_path">manifest_path (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.material">material (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.CheckResult.measured">measured (rapidprototyper.dfm.CheckResult attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh">Mesh (class in rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.metadata">metadata (rapidprototyper.cad_engine.Mesh attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.RunResult.metrics">metrics (rapidprototyper.core.RunResult attribute)</a>
+
+      <ul>
+        <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.metrics">(rapidprototyper.dfm.DfmReport attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="source/api/index.html#rapidprototyper.core.RunResult.mode">mode (rapidprototyper.core.RunResult attribute)</a>
 </li>
       <li>
     module
 
       <ul>
-        <li><a href="source/api/index.html#module-project_pkg.cli">project_pkg.cli</a>
+        <li><a href="source/api/index.html#module-rapidprototyper.cad_engine">rapidprototyper.cad_engine</a>
 </li>
-        <li><a href="source/api/index.html#module-project_pkg.core">project_pkg.core</a>
+        <li><a href="source/api/index.html#module-rapidprototyper.cli">rapidprototyper.cli</a>
 </li>
-        <li><a href="source/api/index.html#module-project_pkg.drivers.hardware">project_pkg.drivers.hardware</a>
+        <li><a href="source/api/index.html#module-rapidprototyper.core">rapidprototyper.core</a>
 </li>
-        <li><a href="source/api/index.html#module-project_pkg.drivers.sim">project_pkg.drivers.sim</a>
+        <li><a href="source/api/index.html#module-rapidprototyper.dfm">rapidprototyper.dfm</a>
+</li>
+        <li><a href="source/api/index.html#module-rapidprototyper.drivers.bambu_lan">rapidprototyper.drivers.bambu_lan</a>
+</li>
+        <li><a href="source/api/index.html#module-rapidprototyper.drivers.hardware">rapidprototyper.drivers.hardware</a>
+</li>
+        <li><a href="source/api/index.html#module-rapidprototyper.drivers.sim">rapidprototyper.drivers.sim</a>
+</li>
+        <li><a href="source/api/index.html#module-rapidprototyper.parts">rapidprototyper.parts</a>
+</li>
+        <li><a href="source/api/index.html#module-rapidprototyper.slicer">rapidprototyper.slicer</a>
+</li>
+        <li><a href="source/api/index.html#module-rapidprototyper.voice">rapidprototyper.voice</a>
+</li>
+        <li><a href="source/api/index.html#module-rapidprototyper.webapp">rapidprototyper.webapp</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.mqtt_port">mqtt_port (rapidprototyper.drivers.bambu_lan.BambuLanConfig attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="N">N</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.name">name (rapidprototyper.cad_engine.Mesh attribute)</a>
+
+      <ul>
+        <li><a href="source/api/index.html#rapidprototyper.dfm.CheckResult.name">(rapidprototyper.dfm.CheckResult attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.normalized">normalized() (rapidprototyper.cad_engine.BoxOp method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.nozzle_temp_c">nozzle_temp_c (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.ImplicitFTP_TLS.ntransfercmd">ntransfercmd() (rapidprototyper.drivers.bambu_lan.ImplicitFTP_TLS method)</a>
+</li>
   </ul></td>
 </tr></table>
 
 <h2 id="P">P</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.drivers.hardware.probe">probe() (in module project_pkg.drivers.hardware)</a>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.FixHint.parameter">parameter (rapidprototyper.dfm.FixHint attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.parse_part_intent">parse_part_intent() (in module rapidprototyper.voice)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.parse_stl">parse_stl() (in module rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.part">part (rapidprototyper.dfm.DfmReport attribute)</a>
 
       <ul>
-        <li><a href="source/api/index.html#project_pkg.drivers.sim.probe">(in module project_pkg.drivers.sim)</a>
+        <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.part">(rapidprototyper.voice.VoiceIntent attribute)</a>
 </li>
       </ul></li>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult.project">project (project_pkg.core.RunResult attribute)</a>
-</li>
-      <li>
-    project_pkg.cli
+      <li><a href="source/api/index.html#rapidprototyper.dfm.CheckResult.passed">passed (rapidprototyper.dfm.CheckResult attribute)</a>
 
       <ul>
-        <li><a href="source/api/index.html#module-project_pkg.cli">module</a>
+        <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.passed">(rapidprototyper.dfm.DfmReport attribute)</a>
 </li>
       </ul></li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.passed_count">passed_count (rapidprototyper.dfm.DfmReport attribute)</a>
+</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li>
-    project_pkg.core
+      <li><a href="source/api/index.html#rapidprototyper.drivers.hardware.pause">pause() (in module rapidprototyper.drivers.hardware)</a>
 
       <ul>
-        <li><a href="source/api/index.html#module-project_pkg.core">module</a>
+        <li><a href="source/api/index.html#rapidprototyper.drivers.sim.pause">(in module rapidprototyper.drivers.sim)</a>
 </li>
       </ul></li>
-      <li>
-    project_pkg.drivers.hardware
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanClient.pause_print">pause_print() (rapidprototyper.drivers.bambu_lan.BambuLanClient method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanClient.poll_telemetry">poll_telemetry() (rapidprototyper.drivers.bambu_lan.BambuLanClient method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.printer_profile">printer_profile (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.hardware.probe">probe() (in module rapidprototyper.drivers.hardware)</a>
 
       <ul>
-        <li><a href="source/api/index.html#module-project_pkg.drivers.hardware">module</a>
+        <li><a href="source/api/index.html#rapidprototyper.drivers.sim.probe">(in module rapidprototyper.drivers.sim)</a>
 </li>
       </ul></li>
-      <li>
-    project_pkg.drivers.sim
+      <li><a href="source/api/index.html#rapidprototyper.core.RunResult.project">project (rapidprototyper.core.RunResult attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
 
-      <ul>
-        <li><a href="source/api/index.html#module-project_pkg.drivers.sim">module</a>
+<h2 id="Q">Q</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.quads">quads (rapidprototyper.cad_engine.Mesh attribute)</a>
 </li>
-      </ul></li>
   </ul></td>
 </tr></table>
 
 <h2 id="R">R</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult">RunResult (class in project_pkg.core)</a>
+      <li>
+    rapidprototyper.cad_engine
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.cad_engine">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.cli
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.cli">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.core
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.core">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.dfm
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.dfm">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.drivers.bambu_lan
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.drivers.bambu_lan">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.drivers.hardware
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.drivers.hardware">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.drivers.sim
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.drivers.sim">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.parts
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.parts">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.slicer
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.slicer">module</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li>
+    rapidprototyper.voice
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.voice">module</a>
+</li>
+      </ul></li>
+      <li>
+    rapidprototyper.webapp
+
+      <ul>
+        <li><a href="source/api/index.html#module-rapidprototyper.webapp">module</a>
+</li>
+      </ul></li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.FixHint.reason">reason (rapidprototyper.dfm.FixHint attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState.rebuild">rebuild() (rapidprototyper.webapp.StudioState method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.FixHint.recommended">recommended (rapidprototyper.dfm.FixHint attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.report_topic">report_topic (rapidprototyper.drivers.bambu_lan.BambuLanConfig property)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.request_topic">request_topic (rapidprototyper.drivers.bambu_lan.BambuLanConfig property)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.requires_confirm">requires_confirm (rapidprototyper.voice.VoiceIntent attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.parts.resolve_params">resolve_params() (in module rapidprototyper.parts)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.run_auto_repair">run_auto_repair() (in module rapidprototyper.core)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.run_dfm_check">run_dfm_check() (in module rapidprototyper.core)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState.run_repair">run_repair() (rapidprototyper.webapp.StudioState method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.run_slice">run_slice() (in module rapidprototyper.core)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.run_user_script">run_user_script() (in module rapidprototyper.cad_engine)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.RunResult">RunResult (class in rapidprototyper.core)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -920,11 +1315,49 @@ window.runMermaid = runMermaid;</script>
 <h2 id="S">S</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult.status">status (project_pkg.core.RunResult attribute)</a>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.sim.save_sim_state">save_sim_state() (in module rapidprototyper.drivers.sim)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.score">score (rapidprototyper.dfm.DfmReport attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.serial">serial (rapidprototyper.drivers.bambu_lan.BambuLanConfig attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.serve_studio">serve_studio() (in module rapidprototyper.webapp)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.slice_options">slice_options (rapidprototyper.voice.VoiceIntent attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.slice_stl">slice_stl() (in module rapidprototyper.slicer)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest">SliceManifest (class in rapidprototyper.slicer)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.slicer_engine">slicer_engine (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState.snapshot">snapshot() (rapidprototyper.webapp.StudioState method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.ImplicitFTP_TLS.sock">sock (rapidprototyper.drivers.bambu_lan.ImplicitFTP_TLS property)</a>
 </li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult.summary">summary (project_pkg.core.RunResult attribute)</a>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.solid">solid (rapidprototyper.cad_engine.BoxOp attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.speak_local">speak_local() (in module rapidprototyper.voice)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.spoken_reply">spoken_reply (rapidprototyper.voice.VoiceIntent attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanClient.start_print">start_print() (rapidprototyper.drivers.bambu_lan.BambuLanClient method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.stats">stats() (rapidprototyper.cad_engine.Mesh method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.RunResult.status">status (rapidprototyper.core.RunResult attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.stl_path">stl_path (rapidprototyper.dfm.DfmReport attribute)</a>
+
+      <ul>
+        <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.stl_path">(rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="source/api/index.html#rapidprototyper.webapp.StudioState">StudioState (class in rapidprototyper.webapp)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.RunResult.summary">summary (rapidprototyper.core.RunResult attribute)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -932,7 +1365,111 @@ window.runMermaid = runMermaid;</script>
 <h2 id="T">T</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="source/api/index.html#project_pkg.core.RunResult.to_dict">to_dict() (project_pkg.core.RunResult method)</a>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.CheckResult.threshold">threshold (rapidprototyper.dfm.CheckResult attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.core.RunResult.to_dict">to_dict() (rapidprototyper.core.RunResult method)</a>
+
+      <ul>
+        <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.to_dict">(rapidprototyper.dfm.DfmReport method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.to_dict">(rapidprototyper.slicer.SliceManifest method)</a>
+</li>
+        <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.to_dict">(rapidprototyper.voice.VoiceIntent method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.GridSolid.to_mesh">to_mesh() (rapidprototyper.cad_engine.GridSolid method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.to_viewer_json">to_viewer_json() (rapidprototyper.cad_engine.Mesh method)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.dfm.DfmReport.total_checks">total_checks (rapidprototyper.dfm.DfmReport attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.transcribe_audio">transcribe_audio() (in module rapidprototyper.voice)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="U">U</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.updates">updates (rapidprototyper.voice.VoiceIntent attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanClient.upload_ftps">upload_ftps() (rapidprototyper.drivers.bambu_lan.BambuLanClient method)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.BambuLanConfig.username">username (rapidprototyper.drivers.bambu_lan.BambuLanConfig attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent.utterance">utterance (rapidprototyper.voice.VoiceIntent attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="V">V</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.Mesh.vertices">vertices (rapidprototyper.cad_engine.Mesh attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.voice.VoiceIntent">VoiceIntent (class in rapidprototyper.voice)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="W">W</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.slicer.SliceManifest.wall_loops">wall_loops (rapidprototyper.slicer.SliceManifest attribute)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.hardware.watch">watch() (in module rapidprototyper.drivers.hardware)</a>
+
+      <ul>
+        <li><a href="source/api/index.html#rapidprototyper.drivers.sim.watch">(in module rapidprototyper.drivers.sim)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.core.watch_print">watch_print() (in module rapidprototyper.core)</a>
+</li>
+      <li><a href="source/api/index.html#rapidprototyper.drivers.bambu_lan.write_qa_incident_report">write_qa_incident_report() (in module rapidprototyper.drivers.bambu_lan)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="X">X</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.x0">x0 (rapidprototyper.cad_engine.BoxOp attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.x1">x1 (rapidprototyper.cad_engine.BoxOp attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="Y">Y</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.y0">y0 (rapidprototyper.cad_engine.BoxOp attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.y1">y1 (rapidprototyper.cad_engine.BoxOp attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="Z">Z</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.z0">z0 (rapidprototyper.cad_engine.BoxOp attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="source/api/index.html#rapidprototyper.cad_engine.BoxOp.z1">z1 (rapidprototyper.cad_engine.BoxOp attribute)</a>
 </li>
   </ul></td>
 </tr></table>

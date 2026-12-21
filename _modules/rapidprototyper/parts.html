@@ -1,0 +1,1391 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" data-theme="dark">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rapidprototyper.parts &#8212; RapidPrototyper Documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "dark";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+    <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=a9165dc5" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="../../_static/documentation_options.js?v=a1637f0b"></script>
+    <script src="../../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=de5a9c30"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script type="module">import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.12.1/dist/mermaid.esm.min.mjs";
+
+
+
+
+
+const initStyles = () => {
+    const defaultStyle = document.createElement('style');
+    defaultStyle.textContent = "pre.mermaid {\n    /* Same as .mermaid-container > pre */\n    display: block;\n    width: 100%;\n}\n\npre.mermaid > svg {\n    /* Same as .mermaid-container > pre > svg */\n    height: auto;\n    width: 100%;\n    max-width: 100% !important;\n}";
+    document.head.appendChild(defaultStyle);
+
+    const fullscreenStyle = document.createElement('style');
+    fullscreenStyle.textContent = ".mermaid-container {\n    position: relative;\n    display: flex;\n    flex-direction: row;\n    width: 100%;\n}\n\n.mermaid-container > pre {\n    display: block;\n    width: 100%;\n}\n\n.mermaid-container > pre > svg {\n    height: auto;\n    width: 100%;\n    max-width: 100% !important;\n}\n\n.mermaid-fullscreen-btn {\n    position: absolute;\n    width: 28px;\n    height: 28px;\n    background: rgba(255, 255, 255, 0.95);\n    border: 1px solid rgba(0, 0, 0, 0.3);\n    border-radius: 4px;\n    cursor: pointer;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    transition: all 0.2s;\n    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);\n    font-size: 14px;\n    line-height: 1;\n    padding: 0;\n    color: #333;\n}\n\n.mermaid-fullscreen-btn:hover {\n    opacity: 100% !important;\n    background: rgba(255, 255, 255, 1);\n    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);\n    transform: scale(1.1);\n}\n\n.mermaid-fullscreen-btn.dark-theme {\n    background: rgba(50, 50, 50, 0.95);\n    border: 1px solid rgba(255, 255, 255, 0.3);\n    color: #e0e0e0;\n}\n\n.mermaid-fullscreen-btn.dark-theme:hover {\n    background: rgba(60, 60, 60, 1);\n    box-shadow: 0 3px 10px rgba(255, 255, 255, 0.2);\n}\n\n.mermaid-fullscreen-modal {\n    display: none;\n    position: fixed !important;\n    top: 0 !important;\n    left: 0 !important;\n    width: 95vw;\n    height: 100vh;\n    background: rgba(255, 255, 255, 0.98);\n    z-index: 9999;\n    padding: 20px;\n    overflow: auto;\n}\n\n.mermaid-fullscreen-modal.dark-theme {\n    background: rgba(0, 0, 0, 0.98);\n}\n\n.mermaid-fullscreen-modal.active {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}\n\n.mermaid-container-fullscreen {\n    position: relative;\n    width: 95vw;\n    height: 90vh;\n    max-width: 95vw;\n    max-height: 90vh;\n    background: white;\n    border-radius: 8px;\n    padding: 20px;\n    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);\n    overflow: auto;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}\n\n.mermaid-container-fullscreen.dark-theme {\n    background: #1a1a1a;\n    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);\n}\n\n.mermaid-container-fullscreen pre.mermaid {\n    width: 100%;\n    height: 100%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}\n\n.mermaid-container-fullscreen .mermaid svg {\n    height: 100% !important;\n    width: 100% !important;\n    cursor: grab;\n}\n\n.mermaid-fullscreen-close {\n    position: fixed !important;\n    top: 20px !important;\n    right: 20px !important;\n    width: 40px;\n    height: 40px;\n    background: rgba(255, 255, 255, 0.95);\n    border: 1px solid rgba(0, 0, 0, 0.2);\n    border-radius: 50%;\n    cursor: pointer;\n    z-index: 10000;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);\n    transition: all 0.2s;\n    font-size: 24px;\n    line-height: 1;\n    color: #333;\n}\n\n.mermaid-fullscreen-close:hover {\n    background: white;\n    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);\n    transform: scale(1.1);\n}\n\n.mermaid-fullscreen-close.dark-theme {\n    background: rgba(50, 50, 50, 0.95);\n    border: 1px solid rgba(255, 255, 255, 0.2);\n    color: #e0e0e0;\n}\n\n.mermaid-fullscreen-close.dark-theme:hover {\n    background: rgba(60, 60, 60, 1);\n    box-shadow: 0 6px 16px rgba(255, 255, 255, 0.2);\n}\n\n.mermaid-fullscreen-modal .mermaid-fullscreen-btn {\n    display: none !important;\n}";
+    document.head.appendChild(fullscreenStyle);
+}
+
+// Detect if page has dark background
+const isDarkTheme = () => {
+    // We use a set of heuristics:
+    // 1. Check for common dark mode classes or attributes
+    // 2. Check computed background color brightness
+    if (document.documentElement.classList.contains('dark') ||
+        document.documentElement.getAttribute('data-theme') === 'dark' ||
+        document.body.classList.contains('dark') ||
+        document.body.getAttribute('data-theme') === 'dark') {
+        // console.log("Dark theme detected via class/attribute");
+        return true;
+    }
+    if (document.documentElement.classList.contains('light') ||
+        document.documentElement.getAttribute('data-theme') === 'light' ||
+        document.body.classList.contains('light') ||
+        document.body.getAttribute('data-theme') === 'light') {
+        // console.log("Light theme detected via class/attribute");
+        return false;
+    }
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        // console.log("Dark theme detected via prefers-color-scheme");
+        return true;
+    }
+    const bgColor = window.getComputedStyle(document.body).backgroundColor;
+    const match = bgColor.match(/rgb\((\d+),\s*(\d+),\s*(\d+)/);
+    if (match) {
+        const r = parseInt(match[1]);
+        const g = parseInt(match[2]);
+        const b = parseInt(match[3]);
+        const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+        // console.log("Background color brightness:", brightness);
+        return brightness < 128;
+    }
+    // console.log("No dark or light theme detected, defaulting to light theme");
+    return false;
+};
+
+let darkTheme = isDarkTheme();
+let modal = null;
+let modalContent = null;
+let previousScrollOffset = [window.scrollX, window.scrollY];
+let _lazyObserver = null;
+let _renderQueue = Promise.resolve();
+let closeModal = () => {};
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal?.classList.contains('active')) {
+        closeModal();
+    }
+});
+
+// Apply d3 zoom to each SVG. Idempotent: an SVG already wrapped is skipped,
+// so this is safe to call both for the initial batch and for diagrams that
+// render lazily once they become visible.
+const addZoomToSvgs = (svgs) => {
+    svgs.each(function() {
+        if (this.getAttribute('data-zoom-applied') === 'true') return;
+        var svg = d3.select(this);
+        svg.html("<g class='wrapper'>" + svg.html() + "</g>");
+        var inner = svg.select("g");
+        var zoom = d3.zoom().on("zoom", function(event) {
+            inner.attr("transform", event.transform);
+        });
+        svg.call(zoom);
+        this.setAttribute('data-zoom-applied', 'true');
+    });
+};
+
+const runMermaid = async (rerun) => {
+    console.log("Running mermaid diagrams, rerun =", rerun);
+    // clear all existing mermaid charts
+    let all_mermaids = document.querySelectorAll(".mermaid");
+
+    if (rerun) {
+        // Disconnect any previous lazy rendering observer
+        if (_lazyObserver) {
+            _lazyObserver.disconnect();
+            _lazyObserver = null;
+        }
+
+        all_mermaids.forEach((el) => {
+            el.removeAttribute('data-mermaid-deferred');
+            el.removeAttribute('data-mermaid-render-failed');
+            if(!el.hasAttribute("data-original-code")) {
+                // store original code
+                // console.log(`Storing original code for first run: `, el.innerHTML);
+                el.setAttribute('data-original-code', el.innerHTML);
+            }
+            if(el.getAttribute("data-processed") === "true") {
+                // remove and restore original
+                el.removeAttribute("data-processed");
+                // console.log(`Restoring original code for re-run: `, el.getAttribute('data-original-code'));
+                el.innerHTML = el.getAttribute('data-original-code');
+            } else {
+                // store original code
+                // console.log(`Storing original code for re-run: `, el.innerHTML);
+                el.setAttribute('data-original-code', el.innerHTML);
+            }
+        });
+
+        // Separate visible and hidden elements. Mermaid's layout engine measures
+        // text dimensions via the DOM, which fails for elements hidden by a parent
+        // (e.g., Reveal.js non-active slides, sphinx-design unopened tabs),
+        // producing broken SVGs. Render visible elements now, defer hidden ones.
+        const visible = [];
+        const hidden = [];
+        all_mermaids.forEach((el) => {
+            // offsetParent is null for display:none ancestors.
+            // getClientRects().length > 0 catches position:fixed elements
+            // (which also have null offsetParent but are still visible).
+            if (el.offsetParent !== null || el.getClientRects().length > 0) {
+                visible.push(el);
+            } else {
+                hidden.push(el);
+                el.setAttribute('data-mermaid-deferred', 'true');
+            }
+        });
+
+        if (visible.length > 0) {
+            try {
+                await mermaid.run({ nodes: visible });
+            } catch (e) {
+                console.error("Mermaid rendering failed:", e);
+            }
+        }
+
+        // Lazily render hidden elements when they become visible.
+        // Uses a promise chain (_renderQueue) to serialize rendering,
+        // since IntersectionObserver may report multiple entries at once
+        // and mermaid.run() is not safe to call concurrently.
+        if (hidden.length > 0) {
+            if (typeof IntersectionObserver === 'undefined') {
+                console.warn("IntersectionObserver not available; hidden mermaid diagrams will not render.");
+            } else {
+                _renderQueue = Promise.resolve();
+                _lazyObserver = new IntersectionObserver((entries) => {
+                    for (const entry of entries) {
+                        if (entry.isIntersecting && entry.target.getAttribute("data-processed") !== "true") {
+                            _lazyObserver.unobserve(entry.target);
+                            const el = entry.target;
+                            _renderQueue = _renderQueue.then(async () => {
+                                try {
+                                    await mermaid.run({ nodes: [el] });
+                                    el.removeAttribute('data-mermaid-deferred');
+                                    // Apply zoom to the now-rendered diagram, matching
+                                    // the decoration visible diagrams receive.
+                                    if (false) {
+                                        addZoomToSvgs(d3.selectAll("").select(function() {
+                                            return this.querySelector("svg");
+                                        }));
+                                    }
+                                } catch (e) {
+                                    console.error("Mermaid deferred rendering failed:", e);
+                                    el.removeAttribute('data-mermaid-deferred');
+                                    el.setAttribute('data-mermaid-render-failed', 'true');
+                                }
+                            });
+                        }
+                    }
+                });
+                hidden.forEach((el) => _lazyObserver.observe(el));
+            }
+        }
+    }
+
+    all_mermaids = document.querySelectorAll(".mermaid");
+    // Exclude deferred (hidden) and render-failed elements from completion checks
+    const mermaids_active = document.querySelectorAll(".mermaid:not([data-mermaid-deferred]):not([data-mermaid-render-failed])");
+    const mermaids_processed = document.querySelectorAll(".mermaid:not([data-mermaid-deferred]):not([data-mermaid-render-failed])[data-processed='true']");
+
+    if (false) {
+        const mermaids_to_add_zoom = 0 === -1 ? mermaids_active.length : 0;
+        if(mermaids_to_add_zoom > 0) {
+            var svgs = d3.selectAll("").select(function() {
+                return this.querySelector("svg");
+            });
+            // Wait until every active (visible) diagram has rendered. Deferred
+            // diagrams are excluded, so a fixed d3_node_count that counts a
+            // hidden diagram no longer loops forever waiting for its SVG.
+            if(mermaids_active.length !== mermaids_processed.length) {
+                setTimeout(() => runMermaid(false), 200);
+                return;
+            }
+            addZoomToSvgs(svgs);
+        }
+    } else if(mermaids_active.length !== mermaids_processed.length) {
+        // Wait for mermaid to process all diagrams
+        setTimeout(() => runMermaid(false), 200);
+        return;
+    }
+
+    // Stop here if not adding fullscreen capability
+    if (!true) return;
+
+    if (modal !== null ) {
+        // Destroy existing modal
+        modal.remove();
+        modal = null;
+        modalContent = null;
+    }
+
+    modal = document.createElement('div');
+    modal.className = 'mermaid-fullscreen-modal' + (darkTheme ? ' dark-theme' : '');
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-label', 'Fullscreen diagram viewer');
+    modal.innerHTML = `
+        <button class="mermaid-fullscreen-close${darkTheme ? ' dark-theme' : ''}" aria-label="Close fullscreen">✕</button>
+        <div class="mermaid-container-fullscreen${darkTheme ? ' dark-theme' : ''}"></div>
+    `;
+    document.body.appendChild(modal);
+
+    modalContent = modal.querySelector('.mermaid-container-fullscreen');
+    const closeBtn = modal.querySelector('.mermaid-fullscreen-close');
+
+    closeModal = () => {
+        modal.classList.remove('active');
+        modalContent.innerHTML = '';
+        document.body.style.overflow = ''
+        window.scrollTo({left: previousScrollOffset[0], top: previousScrollOffset[1], behavior: 'instant'});
+    };
+
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+    });
+    document.querySelectorAll('.mermaid').forEach((mermaidDiv) => {
+        if (mermaidDiv.parentNode.classList.contains('mermaid-container') ||
+            mermaidDiv.closest('.mermaid-fullscreen-modal')) {
+            // Already processed, adjust button class if needed
+            const existingBtn = mermaidDiv.parentNode.querySelector('.mermaid-fullscreen-btn');
+            if (existingBtn) {
+                existingBtn.className = 'mermaid-fullscreen-btn' + (darkTheme ? ' dark-theme' : '');
+            }
+            return;
+        }
+
+        const container = document.createElement('div');
+        container.className = 'mermaid-container';
+        mermaidDiv.parentNode.insertBefore(container, mermaidDiv);
+        container.appendChild(mermaidDiv);
+
+        const fullscreenBtn = document.createElement('button');
+        fullscreenBtn.className = 'mermaid-fullscreen-btn' + (darkTheme ? ' dark-theme' : '');
+        fullscreenBtn.setAttribute('aria-label', 'View diagram in fullscreen');
+        fullscreenBtn.textContent = "\u26f6";
+        fullscreenBtn.style.opacity = "50%";
+
+        // Calculate dynamic position based on diagram's margin and padding
+        const diagramStyle = window.getComputedStyle(mermaidDiv);
+        const marginTop = parseFloat(diagramStyle.marginTop) || 0;
+        const marginRight = parseFloat(diagramStyle.marginRight) || 0;
+        const paddingTop = parseFloat(diagramStyle.paddingTop) || 0;
+        const paddingRight = parseFloat(diagramStyle.paddingRight) || 0;
+        fullscreenBtn.style.top = `${marginTop + paddingTop + 4}px`;
+        fullscreenBtn.style.right = `${marginRight + paddingRight + 4}px`;
+
+        fullscreenBtn.addEventListener('click', () => {
+            previousScrollOffset = [window.scrollX, window.scrollY];
+            const clone = mermaidDiv.cloneNode(true);
+            modalContent.innerHTML = '';
+            modalContent.appendChild(clone);
+
+            const svg = clone.querySelector('svg');
+            if (svg) {
+                svg.removeAttribute('width');
+                svg.removeAttribute('height');
+                svg.style.width = '100%';
+                svg.style.height = 'auto';
+                svg.style.maxWidth = '100%';
+                svg.style.display = 'block';
+
+                if (false) {
+                    setTimeout(() => {
+                        const g = svg.querySelector('g');
+                        if (g) {
+                            var svgD3 = d3.select(svg);
+                            svgD3.html("<g class='wrapper'>" + svgD3.html() + "</g>");
+                            var inner = svgD3.select("g");
+                            var zoom = d3.zoom().on("zoom", function(event) {
+                                inner.attr("transform", event.transform);
+                            });
+                            svgD3.call(zoom);
+                        }
+                    }, 100);
+                }
+            }
+
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+        container.appendChild(fullscreenBtn);
+    });
+};
+
+
+
+const load = async () => {
+    initStyles();
+
+
+    await runMermaid(true);
+
+    const reRunIfThemeChanges = async () => {
+        const newDarkTheme = isDarkTheme();
+        if (newDarkTheme !== darkTheme) {
+            darkTheme = newDarkTheme;
+            console.log("Theme change detected, re-running mermaid with", darkTheme ? "dark" : "neutral", "theme");
+            await mermaid.initialize(
+                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
+                ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
+                }
+            );
+            await runMermaid(true);
+        }
+    };
+
+    // Update theme classes when theme changes
+    const themeObserver = new MutationObserver(reRunIfThemeChanges);
+    themeObserver.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['class', 'style', 'data-theme']
+    });
+    themeObserver.observe(document.body, {
+        attributes: true,
+        attributeFilter: ['class', 'style', 'data-theme']
+    });
+};
+
+
+
+
+
+console.log("Initializing mermaid with", darkTheme ? "dark" : "neutral", "theme");
+mermaid.initialize(
+    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
+    ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
+    }
+);
+
+window.addEventListener("load", load);
+window.runMermaid = runMermaid;</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/rapidprototyper/parts';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../_static/js/responsive-nav.js?v=421567d3"></script>
+    <script src="../../_static/js/mermaid-interactive.js?v=8202828b"></script>
+    <link rel="icon" href="../../_static/logo.svg"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0" />
+    <meta name="docbuild:last-update" content="Dec 21, 2026"/>
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="dark">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+    
+    <img src="../../_static/logo.svg" class="logo__image only-dark" alt=""/>
+    <img src="../../_static/logo.svg" class="logo__image only-light pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">RapidPrototyper</p>
+  
+</a></div>
+        <div class="sidebar-primary-item"><ul class="navbar-icon-links"
+    aria-label="Project Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/trushant05/rapidprototyper" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/trushant05/rapidprototyper/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
+        </li>
+</ul></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../index.html">
+                    RapidPrototyper
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../source/overview/index.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../source/overview/architecture.html">Architecture</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../source/overview/implementation.html">Implementation Blueprint &amp; Trilogy Context</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../source/overview/changelog.html">Changelog</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../source/getting_started/index.html">Getting Started</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../source/getting_started/installation.html">Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../source/getting_started/quickstart.html">Quickstart</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../source/getting_started/troubleshooting.html">Troubleshooting &amp; FAQ</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Usage &amp; Examples</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../source/usage/index.html">Usage &amp; Examples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../source/usage/examples.html">Worked Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../source/usage/components.html">UI Components</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">API &amp; References</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../source/api/index.html">API Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../source/references/index.html">References &amp; License</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/trushant05/rapidprototyper" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/trushant05/rapidprototyper/issues/new?title=Issue%20on%20page%20%2F_modules/rapidprototyper/parts.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for rapidprototyper.parts</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Parametric CAD part generators for RapidPrototyper.</span>
+
+<span class="sd">Ships three robotics- and datacenter-ready parametric assemblies with real named</span>
+<span class="sd">engineering dimensions (``wall_mm``, ``clearance_mm``, ``sfp_bays``, ``sc_bays``,</span>
+<span class="sd">``tilt_deg``, ``fillet_mm``, ``mount_hole_mm``):</span>
+
+<span class="sd">1. ``datacenter_taskboard`` — Flagship compact 3×SFP + 3×SC AI-for-Industry</span>
+<span class="sd">   Datacenter Optics Taskboard (``180 × 120 × 28 mm``) with 6-slot pickup</span>
+<span class="sd">   staging rail, 4 corner optical fiducial pads, and M4 clamp tabs.</span>
+<span class="sd">2. ``zed_camera_mount`` — Angled Stereolabs ZED X Nano bracket with M3 mounting</span>
+<span class="sd">   bosses, stiffening gussets, and rear GMSL2/USB cable slot.</span>
+<span class="sd">3. ``rebot_gripper_finger`` — Custom textured parallel-jaw finger pad for the</span>
+<span class="sd">   Seeed reBot Arm with serrated grip teeth and center connector relief channel.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">rapidprototyper.cad_engine</span><span class="w"> </span><span class="kn">import</span> <span class="n">GridSolid</span><span class="p">,</span> <span class="n">Mesh</span><span class="p">,</span> <span class="n">has_build123d</span><span class="p">,</span> <span class="n">parse_stl</span>
+
+<span class="n">PART_SPECS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"datacenter_taskboard"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"title"</span><span class="p">:</span> <span class="s2">"3×SFP + 3×SC Datacenter Optics Taskboard"</span><span class="p">,</span>
+        <span class="s2">"description"</span><span class="p">:</span> <span class="p">(</span>
+            <span class="s2">"Compact 180×120×28 mm AI-for-Industry datacenter optics taskboard with "</span>
+            <span class="s2">"SFP cages (13.9×9.2 mm + clearance), keyed SC bulkhead ports (9.4×9.4 mm), "</span>
+            <span class="s2">"6-slot transceiver pickup staging rail, corner fiducial pads, and M4 clamp tabs."</span>
+        <span class="p">),</span>
+        <span class="s2">"defaults"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"length_mm"</span><span class="p">:</span> <span class="mf">180.0</span><span class="p">,</span>
+            <span class="s2">"width_mm"</span><span class="p">:</span> <span class="mf">120.0</span><span class="p">,</span>
+            <span class="s2">"height_mm"</span><span class="p">:</span> <span class="mf">28.0</span><span class="p">,</span>
+            <span class="s2">"wall_mm"</span><span class="p">:</span> <span class="mf">2.4</span><span class="p">,</span>
+            <span class="s2">"clearance_mm"</span><span class="p">:</span> <span class="mf">0.30</span><span class="p">,</span>
+            <span class="s2">"sfp_bays"</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span>
+            <span class="s2">"sc_bays"</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span>
+            <span class="s2">"tilt_deg"</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span>
+            <span class="s2">"fillet_mm"</span><span class="p">:</span> <span class="mf">1.2</span><span class="p">,</span>
+            <span class="s2">"mount_hole_mm"</span><span class="p">:</span> <span class="mf">4.4</span><span class="p">,</span>
+            <span class="s2">"clamp_tabs"</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span>
+        <span class="p">},</span>
+        <span class="s2">"defect_preset"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"wall_mm"</span><span class="p">:</span> <span class="mf">0.9</span><span class="p">,</span>
+            <span class="s2">"clearance_mm"</span><span class="p">:</span> <span class="mf">0.05</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">},</span>
+    <span class="s2">"zed_camera_mount"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"title"</span><span class="p">:</span> <span class="s2">"Stereolabs ZED X Nano Angled Mount"</span><span class="p">,</span>
+        <span class="s2">"description"</span><span class="p">:</span> <span class="p">(</span>
+            <span class="s2">"Angled stereo camera mount bracket with M3 base &amp; cradle mounting bosses, "</span>
+            <span class="s2">"twin side gussets, and a rear GMSL2/USB-C cable routing slot."</span>
+        <span class="p">),</span>
+        <span class="s2">"defaults"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"length_mm"</span><span class="p">:</span> <span class="mf">84.0</span><span class="p">,</span>
+            <span class="s2">"width_mm"</span><span class="p">:</span> <span class="mf">52.0</span><span class="p">,</span>
+            <span class="s2">"height_mm"</span><span class="p">:</span> <span class="mf">44.0</span><span class="p">,</span>
+            <span class="s2">"wall_mm"</span><span class="p">:</span> <span class="mf">3.0</span><span class="p">,</span>
+            <span class="s2">"clearance_mm"</span><span class="p">:</span> <span class="mf">0.30</span><span class="p">,</span>
+            <span class="s2">"tilt_deg"</span><span class="p">:</span> <span class="mf">20.0</span><span class="p">,</span>
+            <span class="s2">"fillet_mm"</span><span class="p">:</span> <span class="mf">1.2</span><span class="p">,</span>
+            <span class="s2">"mount_hole_mm"</span><span class="p">:</span> <span class="mf">3.4</span><span class="p">,</span>
+        <span class="p">},</span>
+        <span class="s2">"defect_preset"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"wall_mm"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"tilt_deg"</span><span class="p">:</span> <span class="mf">56.0</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">},</span>
+    <span class="s2">"rebot_gripper_finger"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"title"</span><span class="p">:</span> <span class="s2">"Seeed reBot Arm Textured Gripper Finger"</span><span class="p">,</span>
+        <span class="s2">"description"</span><span class="p">:</span> <span class="p">(</span>
+            <span class="s2">"Ergonomic tapered parallel-jaw finger pad with dual M3 jaw bolts, "</span>
+            <span class="s2">"stiffening spine rib, and serrated SFP/SC gripping teeth."</span>
+        <span class="p">),</span>
+        <span class="s2">"defaults"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"length_mm"</span><span class="p">:</span> <span class="mf">68.0</span><span class="p">,</span>
+            <span class="s2">"width_mm"</span><span class="p">:</span> <span class="mf">22.0</span><span class="p">,</span>
+            <span class="s2">"height_mm"</span><span class="p">:</span> <span class="mf">18.0</span><span class="p">,</span>
+            <span class="s2">"wall_mm"</span><span class="p">:</span> <span class="mf">2.6</span><span class="p">,</span>
+            <span class="s2">"clearance_mm"</span><span class="p">:</span> <span class="mf">0.25</span><span class="p">,</span>
+            <span class="s2">"tilt_deg"</span><span class="p">:</span> <span class="mf">8.0</span><span class="p">,</span>
+            <span class="s2">"fillet_mm"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"mount_hole_mm"</span><span class="p">:</span> <span class="mf">3.3</span><span class="p">,</span>
+            <span class="s2">"grip_teeth"</span><span class="p">:</span> <span class="mi">7</span><span class="p">,</span>
+        <span class="p">},</span>
+        <span class="s2">"defect_preset"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"wall_mm"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"clearance_mm"</span><span class="p">:</span> <span class="mf">0.05</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">},</span>
+<span class="p">}</span>
+
+
+<div class="viewcode-block" id="list_parts">
+<a class="viewcode-back" href="../../source/api/index.html#rapidprototyper.parts.list_parts">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">list_parts</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Return all supported built-in parametric part names."""</span>
+    <span class="k">return</span> <span class="nb">list</span><span class="p">(</span><span class="n">PART_SPECS</span><span class="o">.</span><span class="n">keys</span><span class="p">())</span></div>
+
+
+
+<div class="viewcode-block" id="resolve_params">
+<a class="viewcode-back" href="../../source/api/index.html#rapidprototyper.parts.resolve_params">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">resolve_params</span><span class="p">(</span>
+    <span class="n">part</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">overrides</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">preset</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"nominal"</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Merge default parameters, optional preset, and explicit user overrides."""</span>
+    <span class="k">if</span> <span class="n">part</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">PART_SPECS</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Unknown part '</span><span class="si">{</span><span class="n">part</span><span class="si">}</span><span class="s2">'. Available parts: </span><span class="si">{</span><span class="s1">', '</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">list_parts</span><span class="p">())</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">params</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">PART_SPECS</span><span class="p">[</span><span class="n">part</span><span class="p">][</span><span class="s2">"defaults"</span><span class="p">])</span>
+    <span class="k">if</span> <span class="n">preset</span> <span class="o">==</span> <span class="s2">"defect"</span><span class="p">:</span>
+        <span class="n">params</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">PART_SPECS</span><span class="p">[</span><span class="n">part</span><span class="p">][</span><span class="s2">"defect_preset"</span><span class="p">])</span>
+    <span class="k">if</span> <span class="n">overrides</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">overrides</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="k">if</span> <span class="n">v</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">params</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="n">v</span>
+    <span class="c1"># Normalize numeric types cleanly</span>
+    <span class="k">for</span> <span class="n">int_key</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"sfp_bays"</span><span class="p">,</span> <span class="s2">"sc_bays"</span><span class="p">,</span> <span class="s2">"clamp_tabs"</span><span class="p">,</span> <span class="s2">"grip_teeth"</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">int_key</span> <span class="ow">in</span> <span class="n">params</span><span class="p">:</span>
+            <span class="n">params</span><span class="p">[</span><span class="n">int_key</span><span class="p">]</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="n">int_key</span><span class="p">]))))</span>
+    <span class="k">for</span> <span class="n">float_key</span> <span class="ow">in</span> <span class="p">(</span>
+        <span class="s2">"length_mm"</span><span class="p">,</span>
+        <span class="s2">"width_mm"</span><span class="p">,</span>
+        <span class="s2">"height_mm"</span><span class="p">,</span>
+        <span class="s2">"wall_mm"</span><span class="p">,</span>
+        <span class="s2">"clearance_mm"</span><span class="p">,</span>
+        <span class="s2">"tilt_deg"</span><span class="p">,</span>
+        <span class="s2">"fillet_mm"</span><span class="p">,</span>
+        <span class="s2">"mount_hole_mm"</span><span class="p">,</span>
+    <span class="p">):</span>
+        <span class="k">if</span> <span class="n">float_key</span> <span class="ow">in</span> <span class="n">params</span><span class="p">:</span>
+            <span class="n">params</span><span class="p">[</span><span class="n">float_key</span><span class="p">]</span> <span class="o">=</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="n">float_key</span><span class="p">]),</span> <span class="mi">3</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">params</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_build_datacenter_taskboard</span><span class="p">(</span><span class="n">params</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Mesh</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Build the 180×120×28 mm 3×SFP + 3×SC AI-for-Industry Datacenter Optics Taskboard."""</span>
+    <span class="n">L</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"length_mm"</span><span class="p">])</span>
+    <span class="n">W</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"width_mm"</span><span class="p">])</span>
+    <span class="n">H</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"height_mm"</span><span class="p">])</span>
+    <span class="n">wall</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"wall_mm"</span><span class="p">]))</span>
+    <span class="n">clr</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"clearance_mm"</span><span class="p">]))</span>
+    <span class="n">sfp_n</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"sfp_bays"</span><span class="p">])))</span>
+    <span class="n">sc_n</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"sc_bays"</span><span class="p">])))</span>
+    <span class="n">tilt_deg</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"tilt_deg"</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">))</span>
+    <span class="n">fillet</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mf">3.0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"fillet_mm"</span><span class="p">,</span> <span class="mf">1.2</span><span class="p">))))</span>
+    <span class="n">hole_d</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">2.2</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"mount_hole_mm"</span><span class="p">,</span> <span class="mf">4.4</span><span class="p">)))</span>
+    <span class="n">clamp_tabs</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"clamp_tabs"</span><span class="p">,</span> <span class="mi">4</span><span class="p">))))</span>
+
+    <span class="n">tab_w</span> <span class="o">=</span> <span class="mf">10.0</span>  <span class="c1"># Left &amp; right M4 clamp flange overhang inside total L</span>
+    <span class="n">body_x0</span> <span class="o">=</span> <span class="n">tab_w</span>
+    <span class="n">body_x1</span> <span class="o">=</span> <span class="n">L</span> <span class="o">-</span> <span class="n">tab_w</span>
+    <span class="n">body_len</span> <span class="o">=</span> <span class="n">body_x1</span> <span class="o">-</span> <span class="n">body_x0</span>
+
+    <span class="c1"># Base thickness mirrors wall_mm directly on thin-wall tests so geometric STL DFM catches it</span>
+    <span class="n">base_h</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mf">6.0</span><span class="p">,</span> <span class="n">wall</span> <span class="o">*</span> <span class="mf">2.2</span><span class="p">))</span> <span class="k">if</span> <span class="n">wall</span> <span class="o">&gt;=</span> <span class="mf">1.6</span> <span class="k">else</span> <span class="n">wall</span>
+    <span class="n">tab_h</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mf">6.5</span><span class="p">,</span> <span class="n">base_h</span> <span class="o">+</span> <span class="mf">1.2</span><span class="p">))</span> <span class="k">if</span> <span class="n">wall</span> <span class="o">&gt;=</span> <span class="mf">1.6</span> <span class="k">else</span> <span class="n">wall</span>
+
+    <span class="n">solid</span> <span class="o">=</span> <span class="n">GridSolid</span><span class="p">(</span><span class="s2">"datacenter_taskboard"</span><span class="p">)</span>
+
+    <span class="c1"># 1. Main chassis base plate</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">body_x0</span><span class="p">,</span> <span class="n">body_x1</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">base_h</span><span class="p">)</span>
+
+    <span class="c1"># 2. Rear bulkhead port housing block (houses SFP cages + SC keyed ports)</span>
+    <span class="n">bulk_y0</span> <span class="o">=</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.56</span>  <span class="c1"># ~67.2 mm -&gt; ~52.8 mm deep rear bulkhead</span>
+    <span class="n">bulk_y1</span> <span class="o">=</span> <span class="n">W</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">body_x0</span><span class="p">,</span> <span class="n">body_x1</span><span class="p">,</span> <span class="n">bulk_y0</span><span class="p">,</span> <span class="n">bulk_y1</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+
+    <span class="c1"># Subtle stepped top chamfer along the bulkhead crest (represents fillet_mm relief)</span>
+    <span class="k">if</span> <span class="n">fillet</span> <span class="o">&gt;=</span> <span class="mf">0.4</span> <span class="ow">and</span> <span class="n">H</span> <span class="o">-</span> <span class="n">base_h</span> <span class="o">&gt;</span> <span class="mf">6.0</span><span class="p">:</span>
+        <span class="n">ch</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">fillet</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">)</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span><span class="n">body_x0</span><span class="p">,</span> <span class="n">body_x1</span><span class="p">,</span> <span class="n">bulk_y0</span><span class="p">,</span> <span class="n">bulk_y0</span> <span class="o">+</span> <span class="n">ch</span><span class="p">,</span> <span class="n">H</span> <span class="o">-</span> <span class="n">ch</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span><span class="n">body_x0</span><span class="p">,</span> <span class="n">body_x1</span><span class="p">,</span> <span class="n">bulk_y1</span> <span class="o">-</span> <span class="n">ch</span><span class="p">,</span> <span class="n">bulk_y1</span><span class="p">,</span> <span class="n">H</span> <span class="o">-</span> <span class="n">ch</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+
+    <span class="c1"># 3. Cut SFP cages (13.9 x 9.2 mm + clearance) on the left half of the bulkhead</span>
+    <span class="n">sfp_w</span> <span class="o">=</span> <span class="mf">13.9</span> <span class="o">+</span> <span class="n">clr</span>
+    <span class="n">sfp_h</span> <span class="o">=</span> <span class="mf">9.2</span> <span class="o">+</span> <span class="n">clr</span>
+    <span class="n">sfp_depth</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="mf">34.0</span><span class="p">,</span> <span class="p">(</span><span class="n">bulk_y1</span> <span class="o">-</span> <span class="n">bulk_y0</span><span class="p">)</span> <span class="o">-</span> <span class="n">wall</span><span class="p">)</span>
+    <span class="n">sc_w</span> <span class="o">=</span> <span class="mf">9.4</span> <span class="o">+</span> <span class="n">clr</span>
+    <span class="n">sc_h</span> <span class="o">=</span> <span class="mf">9.4</span> <span class="o">+</span> <span class="n">clr</span>
+    <span class="n">sc_depth</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="mf">24.0</span><span class="p">,</span> <span class="p">(</span><span class="n">bulk_y1</span> <span class="o">-</span> <span class="n">bulk_y0</span><span class="p">)</span> <span class="o">-</span> <span class="n">wall</span><span class="p">)</span>
+
+    <span class="c1"># Lay out SFP bays on left zone, SC keyed bays on right zone with real wall_mm ribs</span>
+    <span class="n">usable_x</span> <span class="o">=</span> <span class="n">body_len</span> <span class="o">-</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">)</span>
+    <span class="n">sfp_zone_w</span> <span class="o">=</span> <span class="n">usable_x</span> <span class="o">*</span> <span class="mf">0.54</span>
+    <span class="n">sc_zone_w</span> <span class="o">=</span> <span class="n">usable_x</span> <span class="o">*</span> <span class="mf">0.42</span>
+    <span class="n">sfp_start</span> <span class="o">=</span> <span class="n">body_x0</span> <span class="o">+</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">)</span>
+    <span class="n">sc_start</span> <span class="o">=</span> <span class="n">sfp_start</span> <span class="o">+</span> <span class="n">sfp_zone_w</span> <span class="o">+</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="mf">5.0</span><span class="p">)</span>
+
+    <span class="n">sfp_pitch</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">sfp_w</span> <span class="o">+</span> <span class="n">wall</span><span class="p">,</span> <span class="n">sfp_zone_w</span> <span class="o">/</span> <span class="n">sfp_n</span><span class="p">)</span>
+    <span class="n">port_z0</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">base_h</span> <span class="o">+</span> <span class="mf">3.0</span><span class="p">,</span> <span class="n">H</span> <span class="o">-</span> <span class="n">sfp_h</span> <span class="o">-</span> <span class="n">wall</span> <span class="o">-</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="n">port_z0</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="n">port_z0</span><span class="p">)</span>
+
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">sfp_n</span><span class="p">):</span>
+        <span class="n">cx</span> <span class="o">=</span> <span class="n">sfp_start</span> <span class="o">+</span> <span class="p">(</span><span class="n">i</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="n">sfp_zone_w</span> <span class="o">/</span> <span class="n">sfp_n</span><span class="p">)</span>
+        <span class="n">x0</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">body_x0</span> <span class="o">+</span> <span class="n">wall</span><span class="p">,</span> <span class="n">cx</span> <span class="o">-</span> <span class="n">sfp_w</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">)</span>
+        <span class="n">x1</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">body_x1</span> <span class="o">-</span> <span class="n">wall</span><span class="p">,</span> <span class="n">x0</span> <span class="o">+</span> <span class="n">sfp_w</span><span class="p">)</span>
+        <span class="c1"># Keep inter-bay wall exact when multiple bays are tight</span>
+        <span class="k">if</span> <span class="n">i</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">sfp_pitch</span> <span class="o">==</span> <span class="n">sfp_w</span> <span class="o">+</span> <span class="n">wall</span><span class="p">:</span>
+            <span class="n">x0</span> <span class="o">=</span> <span class="n">sfp_start</span> <span class="o">+</span> <span class="n">i</span> <span class="o">*</span> <span class="p">(</span><span class="n">sfp_w</span> <span class="o">+</span> <span class="n">wall</span><span class="p">)</span>
+            <span class="n">x1</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">body_x1</span> <span class="o">-</span> <span class="n">wall</span><span class="p">,</span> <span class="n">x0</span> <span class="o">+</span> <span class="n">sfp_w</span><span class="p">)</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span><span class="n">x0</span><span class="p">,</span> <span class="n">x1</span><span class="p">,</span> <span class="n">bulk_y0</span><span class="p">,</span> <span class="n">bulk_y0</span> <span class="o">+</span> <span class="n">sfp_depth</span><span class="p">,</span> <span class="n">port_z0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="n">H</span> <span class="o">-</span> <span class="n">wall</span><span class="p">,</span> <span class="n">port_z0</span> <span class="o">+</span> <span class="n">sfp_h</span><span class="p">))</span>
+
+    <span class="c1"># 4. Cut SC keyed bulkhead ports (9.4 x 9.4 mm + clearance + top alignment key notch)</span>
+    <span class="n">sc_z0</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="n">base_h</span> <span class="o">+</span> <span class="mf">3.0</span><span class="p">,</span> <span class="n">H</span> <span class="o">-</span> <span class="n">sc_h</span> <span class="o">-</span> <span class="mf">2.2</span> <span class="o">-</span> <span class="n">wall</span><span class="p">))</span>
+    <span class="n">key_w</span> <span class="o">=</span> <span class="mf">2.4</span> <span class="o">+</span> <span class="n">clr</span> <span class="o">*</span> <span class="mf">0.5</span>
+    <span class="n">key_h</span> <span class="o">=</span> <span class="mf">1.6</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">sc_n</span><span class="p">):</span>
+        <span class="n">cx</span> <span class="o">=</span> <span class="n">sc_start</span> <span class="o">+</span> <span class="p">(</span><span class="n">i</span> <span class="o">+</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="n">sc_zone_w</span> <span class="o">/</span> <span class="n">sc_n</span><span class="p">)</span>
+        <span class="n">x0</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">body_x0</span> <span class="o">+</span> <span class="n">wall</span><span class="p">,</span> <span class="n">cx</span> <span class="o">-</span> <span class="n">sc_w</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">)</span>
+        <span class="n">x1</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">body_x1</span> <span class="o">-</span> <span class="n">wall</span><span class="p">,</span> <span class="n">x0</span> <span class="o">+</span> <span class="n">sc_w</span><span class="p">)</span>
+        <span class="n">z_top</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">H</span> <span class="o">-</span> <span class="n">wall</span> <span class="o">-</span> <span class="n">key_h</span><span class="p">,</span> <span class="n">sc_z0</span> <span class="o">+</span> <span class="n">sc_h</span><span class="p">)</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span><span class="n">x0</span><span class="p">,</span> <span class="n">x1</span><span class="p">,</span> <span class="n">bulk_y0</span><span class="p">,</span> <span class="n">bulk_y0</span> <span class="o">+</span> <span class="n">sc_depth</span><span class="p">,</span> <span class="n">sc_z0</span><span class="p">,</span> <span class="n">z_top</span><span class="p">)</span>
+        <span class="c1"># Keyed SC alignment notch at top center</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span>
+            <span class="n">cx</span> <span class="o">-</span> <span class="n">key_w</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span>
+            <span class="n">cx</span> <span class="o">+</span> <span class="n">key_w</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span>
+            <span class="n">bulk_y0</span><span class="p">,</span>
+            <span class="n">bulk_y0</span> <span class="o">+</span> <span class="n">sc_depth</span><span class="p">,</span>
+            <span class="n">z_top</span><span class="p">,</span>
+            <span class="nb">min</span><span class="p">(</span><span class="n">H</span> <span class="o">-</span> <span class="n">wall</span><span class="p">,</span> <span class="n">z_top</span> <span class="o">+</span> <span class="n">key_h</span><span class="p">),</span>
+        <span class="p">)</span>
+
+    <span class="c1"># 5. Front 6-slot pickup staging rail (stages SFP + SC connectors for robot pick)</span>
+    <span class="n">total_slots</span> <span class="o">=</span> <span class="n">sfp_n</span> <span class="o">+</span> <span class="n">sc_n</span>
+    <span class="n">rail_x0</span> <span class="o">=</span> <span class="n">body_x0</span> <span class="o">+</span> <span class="mf">18.0</span>
+    <span class="n">rail_x1</span> <span class="o">=</span> <span class="n">body_x1</span> <span class="o">-</span> <span class="mf">18.0</span>
+    <span class="n">rail_y0</span> <span class="o">=</span> <span class="mf">10.0</span>
+    <span class="n">rail_y1</span> <span class="o">=</span> <span class="n">bulk_y0</span> <span class="o">-</span> <span class="mf">12.0</span>
+    <span class="n">rail_h</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">base_h</span> <span class="o">+</span> <span class="mf">7.5</span><span class="p">,</span> <span class="n">H</span> <span class="o">*</span> <span class="mf">0.48</span><span class="p">)</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">rail_x0</span><span class="p">,</span> <span class="n">rail_x1</span><span class="p">,</span> <span class="n">rail_y0</span><span class="p">,</span> <span class="n">rail_y1</span><span class="p">,</span> <span class="n">base_h</span><span class="p">,</span> <span class="n">rail_h</span><span class="p">)</span>
+
+    <span class="n">rail_inner_len</span> <span class="o">=</span> <span class="p">(</span><span class="n">rail_x1</span> <span class="o">-</span> <span class="n">rail_x0</span><span class="p">)</span> <span class="o">-</span> <span class="p">(</span><span class="n">total_slots</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="n">wall</span>
+    <span class="n">slot_w</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">8.0</span><span class="p">,</span> <span class="n">rail_inner_len</span> <span class="o">/</span> <span class="n">total_slots</span><span class="p">)</span>
+    <span class="n">pocket_floor</span> <span class="o">=</span> <span class="n">wall</span>  <span class="c1"># Exact floor thickness = wall_mm (DFM measurable!)</span>
+    <span class="k">for</span> <span class="n">idx</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">total_slots</span><span class="p">):</span>
+        <span class="n">sx0</span> <span class="o">=</span> <span class="n">rail_x0</span> <span class="o">+</span> <span class="n">wall</span> <span class="o">+</span> <span class="n">idx</span> <span class="o">*</span> <span class="p">(</span><span class="n">slot_w</span> <span class="o">+</span> <span class="n">wall</span><span class="p">)</span>
+        <span class="n">sx1</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">rail_x1</span> <span class="o">-</span> <span class="n">wall</span><span class="p">,</span> <span class="n">sx0</span> <span class="o">+</span> <span class="n">slot_w</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">sx1</span> <span class="o">-</span> <span class="n">sx0</span> <span class="o">&gt;</span> <span class="mf">2.0</span><span class="p">:</span>
+            <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span><span class="n">sx0</span><span class="p">,</span> <span class="n">sx1</span><span class="p">,</span> <span class="n">rail_y0</span> <span class="o">+</span> <span class="n">wall</span><span class="p">,</span> <span class="n">rail_y1</span> <span class="o">-</span> <span class="n">wall</span><span class="p">,</span> <span class="n">pocket_floor</span><span class="p">,</span> <span class="n">rail_h</span><span class="p">)</span>
+
+    <span class="c1"># 6. Four corner optical fiducial pads (AprilTag / ChArUco alignment targets)</span>
+    <span class="n">fid_s</span> <span class="o">=</span> <span class="mf">13.0</span>
+    <span class="n">fid_h</span> <span class="o">=</span> <span class="n">base_h</span> <span class="o">+</span> <span class="mf">2.4</span>
+    <span class="n">fid_corners</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="p">(</span><span class="n">body_x0</span> <span class="o">+</span> <span class="mf">2.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">),</span>
+        <span class="p">(</span><span class="n">body_x1</span> <span class="o">-</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">fid_s</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">),</span>
+        <span class="p">(</span><span class="n">body_x0</span> <span class="o">+</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">bulk_y0</span> <span class="o">-</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">fid_s</span><span class="p">),</span>
+        <span class="p">(</span><span class="n">body_x1</span> <span class="o">-</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">fid_s</span><span class="p">,</span> <span class="n">bulk_y0</span> <span class="o">-</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="n">fid_s</span><span class="p">),</span>
+    <span class="p">]</span>
+    <span class="k">for</span> <span class="n">fx</span><span class="p">,</span> <span class="n">fy</span> <span class="ow">in</span> <span class="n">fid_corners</span><span class="p">:</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">fx</span><span class="p">,</span> <span class="n">fx</span> <span class="o">+</span> <span class="n">fid_s</span><span class="p">,</span> <span class="n">fy</span><span class="p">,</span> <span class="n">fy</span> <span class="o">+</span> <span class="n">fid_s</span><span class="p">,</span> <span class="n">base_h</span><span class="p">,</span> <span class="n">fid_h</span><span class="p">)</span>
+        <span class="c1"># Recessed inner target square (1.0 mm deep)</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span><span class="n">fx</span> <span class="o">+</span> <span class="mf">2.2</span><span class="p">,</span> <span class="n">fx</span> <span class="o">+</span> <span class="n">fid_s</span> <span class="o">-</span> <span class="mf">2.2</span><span class="p">,</span> <span class="n">fy</span> <span class="o">+</span> <span class="mf">2.2</span><span class="p">,</span> <span class="n">fy</span> <span class="o">+</span> <span class="n">fid_s</span> <span class="o">-</span> <span class="mf">2.2</span><span class="p">,</span> <span class="n">fid_h</span> <span class="o">-</span> <span class="mf">1.0</span><span class="p">,</span> <span class="n">fid_h</span><span class="p">)</span>
+
+    <span class="c1"># 7. M4 workbench clamp tabs on left &amp; right edges (exact outer span = L)</span>
+    <span class="n">per_side</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">(</span><span class="n">clamp_tabs</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>
+    <span class="n">tab_len_y</span> <span class="o">=</span> <span class="mf">18.0</span>
+    <span class="k">if</span> <span class="n">per_side</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="n">y_centers</span> <span class="o">=</span> <span class="p">[</span><span class="n">W</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">]</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">y_centers</span> <span class="o">=</span> <span class="p">[</span><span class="mf">18.0</span> <span class="o">+</span> <span class="n">i</span> <span class="o">*</span> <span class="p">((</span><span class="n">W</span> <span class="o">-</span> <span class="mf">36.0</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">per_side</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">per_side</span><span class="p">)]</span>
+
+    <span class="n">tabs_placed</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">yc</span> <span class="ow">in</span> <span class="n">y_centers</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">side</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"left"</span><span class="p">,</span> <span class="s2">"right"</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">tabs_placed</span> <span class="o">&gt;=</span> <span class="n">clamp_tabs</span><span class="p">:</span>
+                <span class="k">break</span>
+            <span class="n">tx0</span><span class="p">,</span> <span class="n">tx1</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">body_x0</span><span class="p">)</span> <span class="k">if</span> <span class="n">side</span> <span class="o">==</span> <span class="s2">"left"</span> <span class="k">else</span> <span class="p">(</span><span class="n">body_x1</span><span class="p">,</span> <span class="n">L</span><span class="p">)</span>
+            <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">tx0</span><span class="p">,</span> <span class="n">tx1</span><span class="p">,</span> <span class="n">yc</span> <span class="o">-</span> <span class="n">tab_len_y</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">yc</span> <span class="o">+</span> <span class="n">tab_len_y</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">tab_h</span><span class="p">)</span>
+            <span class="n">solid</span><span class="o">.</span><span class="n">cut_hole_z</span><span class="p">(</span><span class="mf">0.5</span> <span class="o">*</span> <span class="p">(</span><span class="n">tx0</span> <span class="o">+</span> <span class="n">tx1</span><span class="p">),</span> <span class="n">yc</span><span class="p">,</span> <span class="n">hole_d</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">tab_h</span><span class="p">)</span>
+            <span class="n">tabs_placed</span> <span class="o">+=</span> <span class="mi">1</span>
+
+    <span class="c1"># Optional ergonomic tilt shear on upper bulkhead above base_h</span>
+    <span class="n">transform</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="k">if</span> <span class="nb">abs</span><span class="p">(</span><span class="n">tilt_deg</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.1</span><span class="p">:</span>
+        <span class="n">tan_t</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">tan</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">radians</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="o">-</span><span class="mf">58.0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mf">58.0</span><span class="p">,</span> <span class="n">tilt_deg</span><span class="p">))))</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">add_split_planes</span><span class="p">(</span><span class="n">zs</span><span class="o">=</span><span class="p">[</span><span class="n">base_h</span><span class="p">])</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">_tilt</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+            <span class="k">if</span> <span class="n">z</span> <span class="o">&gt;</span> <span class="n">base_h</span> <span class="ow">and</span> <span class="n">y</span> <span class="o">&gt;=</span> <span class="n">bulk_y0</span> <span class="o">-</span> <span class="mf">0.5</span><span class="p">:</span>
+                <span class="k">return</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">-</span> <span class="p">(</span><span class="n">z</span> <span class="o">-</span> <span class="n">base_h</span><span class="p">)</span> <span class="o">*</span> <span class="n">tan_t</span><span class="p">,</span> <span class="n">z</span><span class="p">)</span>
+            <span class="k">return</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">z</span><span class="p">)</span>
+
+        <span class="n">transform</span> <span class="o">=</span> <span class="n">_tilt</span>
+
+    <span class="k">return</span> <span class="n">solid</span><span class="o">.</span><span class="n">to_mesh</span><span class="p">(</span>
+        <span class="n">transform</span><span class="o">=</span><span class="n">transform</span><span class="p">,</span>
+        <span class="n">metadata</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"part"</span><span class="p">:</span> <span class="s2">"datacenter_taskboard"</span><span class="p">,</span>
+            <span class="s2">"cad_kernel"</span><span class="p">:</span> <span class="s2">"builtin"</span><span class="p">,</span>
+            <span class="s2">"sfp_aperture_mm"</span><span class="p">:</span> <span class="p">[</span><span class="nb">round</span><span class="p">(</span><span class="n">sfp_w</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">sfp_h</span><span class="p">,</span> <span class="mi">2</span><span class="p">)],</span>
+            <span class="s2">"sc_aperture_mm"</span><span class="p">:</span> <span class="p">[</span><span class="nb">round</span><span class="p">(</span><span class="n">sc_w</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">sc_h</span><span class="p">,</span> <span class="mi">2</span><span class="p">)],</span>
+            <span class="s2">"staging_slots"</span><span class="p">:</span> <span class="n">total_slots</span><span class="p">,</span>
+            <span class="s2">"clamp_tabs"</span><span class="p">:</span> <span class="n">clamp_tabs</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_build_zed_camera_mount</span><span class="p">(</span><span class="n">params</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Mesh</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Build an angled Stereolabs ZED X Nano bracket with M3 bosses &amp; cable slot."""</span>
+    <span class="n">L</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"length_mm"</span><span class="p">])</span>
+    <span class="n">W</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"width_mm"</span><span class="p">])</span>
+    <span class="n">H</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"height_mm"</span><span class="p">])</span>
+    <span class="n">wall</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.6</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"wall_mm"</span><span class="p">]))</span>
+    <span class="n">clr</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"clearance_mm"</span><span class="p">]))</span>
+    <span class="n">tilt_deg</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"tilt_deg"</span><span class="p">,</span> <span class="mf">20.0</span><span class="p">))</span>
+    <span class="n">hole_d</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">2.2</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"mount_hole_mm"</span><span class="p">,</span> <span class="mf">3.4</span><span class="p">)))</span>
+
+    <span class="n">base_h</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">)</span> <span class="k">if</span> <span class="n">wall</span> <span class="o">&gt;=</span> <span class="mf">1.6</span> <span class="k">else</span> <span class="n">wall</span>
+    <span class="n">riser_y0</span> <span class="o">=</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.42</span>
+    <span class="n">riser_y1</span> <span class="o">=</span> <span class="n">riser_y0</span> <span class="o">+</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span> <span class="o">*</span> <span class="mf">2.2</span><span class="p">,</span> <span class="mf">6.5</span><span class="p">)</span> <span class="k">if</span> <span class="n">wall</span> <span class="o">&gt;=</span> <span class="mf">1.6</span> <span class="k">else</span> <span class="n">riser_y0</span> <span class="o">+</span> <span class="n">wall</span>
+
+    <span class="n">solid</span> <span class="o">=</span> <span class="n">GridSolid</span><span class="p">(</span><span class="s2">"zed_camera_mount"</span><span class="p">)</span>
+    <span class="c1"># 1. Base mounting flange with 4 M3 corner bolt holes</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">L</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">base_h</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">hx</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">L</span> <span class="o">-</span> <span class="mf">10.0</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">hy</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">9.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">-</span> <span class="mf">9.0</span><span class="p">):</span>
+            <span class="n">solid</span><span class="o">.</span><span class="n">cut_hole_z</span><span class="p">(</span><span class="n">hx</span><span class="p">,</span> <span class="n">hy</span><span class="p">,</span> <span class="n">hole_d</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">base_h</span><span class="p">)</span>
+
+    <span class="c1"># 2. Upright camera cradle plate (sheared by tilt_deg above base_h)</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">L</span><span class="p">,</span> <span class="n">riser_y0</span><span class="p">,</span> <span class="n">riser_y1</span><span class="p">,</span> <span class="n">base_h</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+
+    <span class="c1"># Twin side stiffening gussets connecting base to riser</span>
+    <span class="n">gusset_w</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="mf">3.2</span><span class="p">)</span> <span class="k">if</span> <span class="n">wall</span> <span class="o">&gt;=</span> <span class="mf">1.6</span> <span class="k">else</span> <span class="n">wall</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">gusset_w</span><span class="p">,</span> <span class="mf">6.0</span><span class="p">,</span> <span class="n">riser_y0</span><span class="p">,</span> <span class="n">base_h</span><span class="p">,</span> <span class="n">base_h</span> <span class="o">+</span> <span class="p">(</span><span class="n">H</span> <span class="o">-</span> <span class="n">base_h</span><span class="p">)</span> <span class="o">*</span> <span class="mf">0.55</span><span class="p">)</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">L</span> <span class="o">-</span> <span class="n">gusset_w</span><span class="p">,</span> <span class="n">L</span><span class="p">,</span> <span class="mf">6.0</span><span class="p">,</span> <span class="n">riser_y0</span><span class="p">,</span> <span class="n">base_h</span><span class="p">,</span> <span class="n">base_h</span> <span class="o">+</span> <span class="p">(</span><span class="n">H</span> <span class="o">-</span> <span class="n">base_h</span><span class="p">)</span> <span class="o">*</span> <span class="mf">0.55</span><span class="p">)</span>
+
+    <span class="c1"># 3. ZED X Nano rear cable routing slot (GMSL2 / USB-C relief)</span>
+    <span class="n">slot_w</span> <span class="o">=</span> <span class="mf">18.0</span> <span class="o">+</span> <span class="n">clr</span>
+    <span class="n">slot_h</span> <span class="o">=</span> <span class="mf">11.0</span> <span class="o">+</span> <span class="n">clr</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span>
+        <span class="n">L</span> <span class="o">*</span> <span class="mf">0.5</span> <span class="o">-</span> <span class="n">slot_w</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span>
+        <span class="n">L</span> <span class="o">*</span> <span class="mf">0.5</span> <span class="o">+</span> <span class="n">slot_w</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span>
+        <span class="n">riser_y0</span><span class="p">,</span>
+        <span class="n">riser_y1</span><span class="p">,</span>
+        <span class="n">base_h</span> <span class="o">+</span> <span class="mf">5.0</span><span class="p">,</span>
+        <span class="nb">min</span><span class="p">(</span><span class="n">H</span> <span class="o">-</span> <span class="n">wall</span><span class="p">,</span> <span class="n">base_h</span> <span class="o">+</span> <span class="mf">5.0</span> <span class="o">+</span> <span class="n">slot_h</span><span class="p">),</span>
+    <span class="p">)</span>
+
+    <span class="c1"># 4. Twin M3 camera mounting bosses &amp; through-holes (52 mm pitch)</span>
+    <span class="n">boss_z</span> <span class="o">=</span> <span class="n">base_h</span> <span class="o">+</span> <span class="p">(</span><span class="n">H</span> <span class="o">-</span> <span class="n">base_h</span><span class="p">)</span> <span class="o">*</span> <span class="mf">0.68</span>
+    <span class="k">for</span> <span class="n">bx</span> <span class="ow">in</span> <span class="p">(</span><span class="n">L</span> <span class="o">*</span> <span class="mf">0.5</span> <span class="o">-</span> <span class="mf">26.0</span><span class="p">,</span> <span class="n">L</span> <span class="o">*</span> <span class="mf">0.5</span> <span class="o">+</span> <span class="mf">26.0</span><span class="p">):</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">bx</span> <span class="o">-</span> <span class="mf">5.0</span><span class="p">,</span> <span class="n">bx</span> <span class="o">+</span> <span class="mf">5.0</span><span class="p">,</span> <span class="n">riser_y1</span><span class="p">,</span> <span class="n">riser_y1</span> <span class="o">+</span> <span class="mf">2.4</span><span class="p">,</span> <span class="n">boss_z</span> <span class="o">-</span> <span class="mf">5.0</span><span class="p">,</span> <span class="n">boss_z</span> <span class="o">+</span> <span class="mf">5.0</span><span class="p">)</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">cut_hole_y</span><span class="p">(</span><span class="n">bx</span><span class="p">,</span> <span class="n">boss_z</span><span class="p">,</span> <span class="n">hole_d</span><span class="p">,</span> <span class="n">riser_y0</span><span class="p">,</span> <span class="n">riser_y1</span> <span class="o">+</span> <span class="mf">2.4</span><span class="p">)</span>
+
+    <span class="n">tan_t</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">tan</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">radians</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="o">-</span><span class="mf">62.0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mf">62.0</span><span class="p">,</span> <span class="n">tilt_deg</span><span class="p">))))</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_split_planes</span><span class="p">(</span><span class="n">zs</span><span class="o">=</span><span class="p">[</span><span class="n">base_h</span><span class="p">])</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_tilt</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+        <span class="k">if</span> <span class="n">z</span> <span class="o">&gt;</span> <span class="n">base_h</span><span class="p">:</span>
+            <span class="k">return</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">+</span> <span class="p">(</span><span class="n">z</span> <span class="o">-</span> <span class="n">base_h</span><span class="p">)</span> <span class="o">*</span> <span class="n">tan_t</span><span class="p">,</span> <span class="n">z</span><span class="p">)</span>
+        <span class="k">return</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">z</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">solid</span><span class="o">.</span><span class="n">to_mesh</span><span class="p">(</span>
+        <span class="n">transform</span><span class="o">=</span><span class="n">_tilt</span><span class="p">,</span>
+        <span class="n">metadata</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"part"</span><span class="p">:</span> <span class="s2">"zed_camera_mount"</span><span class="p">,</span>
+            <span class="s2">"cad_kernel"</span><span class="p">:</span> <span class="s2">"builtin"</span><span class="p">,</span>
+            <span class="s2">"tilt_deg"</span><span class="p">:</span> <span class="n">tilt_deg</span><span class="p">,</span>
+            <span class="s2">"mount_hole_mm"</span><span class="p">:</span> <span class="n">hole_d</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_build_rebot_gripper_finger</span><span class="p">(</span><span class="n">params</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Mesh</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Build a custom textured gripper finger pad for the Seeed reBot Arm."""</span>
+    <span class="n">L</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"length_mm"</span><span class="p">])</span>
+    <span class="n">W</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"width_mm"</span><span class="p">])</span>
+    <span class="n">H</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"height_mm"</span><span class="p">])</span>
+    <span class="n">wall</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.6</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"wall_mm"</span><span class="p">]))</span>
+    <span class="n">clr</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"clearance_mm"</span><span class="p">]))</span>
+    <span class="n">tilt_deg</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"tilt_deg"</span><span class="p">,</span> <span class="mf">8.0</span><span class="p">))</span>
+    <span class="n">hole_d</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">2.2</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"mount_hole_mm"</span><span class="p">,</span> <span class="mf">3.3</span><span class="p">)))</span>
+    <span class="n">teeth</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">params</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"grip_teeth"</span><span class="p">,</span> <span class="mi">7</span><span class="p">))))</span>
+
+    <span class="n">mount_len</span> <span class="o">=</span> <span class="mf">22.0</span>
+    <span class="n">solid</span> <span class="o">=</span> <span class="n">GridSolid</span><span class="p">(</span><span class="s2">"rebot_gripper_finger"</span><span class="p">)</span>
+
+    <span class="c1"># 1. Servo jaw mounting block with dual M3 through-holes + alignment slot</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">mount_len</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">cut_hole_z</span><span class="p">(</span><span class="mf">7.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">hole_d</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">cut_hole_z</span><span class="p">(</span><span class="mf">16.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">hole_d</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+    <span class="n">key_w</span> <span class="o">=</span> <span class="mf">4.2</span> <span class="o">+</span> <span class="n">clr</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">mount_len</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.5</span> <span class="o">-</span> <span class="n">key_w</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.5</span> <span class="o">+</span> <span class="n">key_w</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">)</span>
+
+    <span class="c1"># 2. Main finger beam + stiffening spine rib</span>
+    <span class="n">beam_y1</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span> <span class="o">*</span> <span class="mf">3.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.62</span><span class="p">)</span> <span class="k">if</span> <span class="n">wall</span> <span class="o">&gt;=</span> <span class="mf">1.6</span> <span class="k">else</span> <span class="n">wall</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">mount_len</span><span class="p">,</span> <span class="n">L</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">beam_y1</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+    <span class="c1"># Recessed weight-reduction pocket on back side leaving wall_mm structural web</span>
+    <span class="n">pocket_x0</span> <span class="o">=</span> <span class="n">mount_len</span> <span class="o">+</span> <span class="mf">4.0</span>
+    <span class="n">pocket_x1</span> <span class="o">=</span> <span class="n">L</span> <span class="o">-</span> <span class="mf">6.0</span>
+    <span class="k">if</span> <span class="n">pocket_x1</span> <span class="o">&gt;</span> <span class="n">pocket_x0</span> <span class="o">+</span> <span class="mf">4.0</span> <span class="ow">and</span> <span class="n">H</span> <span class="o">&gt;</span> <span class="n">wall</span> <span class="o">*</span> <span class="mf">2.5</span><span class="p">:</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span><span class="n">pocket_x0</span><span class="p">,</span> <span class="n">pocket_x1</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">beam_y1</span> <span class="o">-</span> <span class="n">wall</span><span class="p">),</span> <span class="n">wall</span><span class="p">,</span> <span class="n">H</span> <span class="o">-</span> <span class="n">wall</span><span class="p">)</span>
+
+    <span class="c1"># 3. Serrated gripping teeth along contact face (+Y side) with center V-groove</span>
+    <span class="n">tooth_zone_x0</span> <span class="o">=</span> <span class="n">mount_len</span> <span class="o">+</span> <span class="mf">3.0</span>
+    <span class="n">tooth_zone_x1</span> <span class="o">=</span> <span class="n">L</span> <span class="o">-</span> <span class="mf">2.0</span>
+    <span class="n">pitch</span> <span class="o">=</span> <span class="p">(</span><span class="n">tooth_zone_x1</span> <span class="o">-</span> <span class="n">tooth_zone_x0</span><span class="p">)</span> <span class="o">/</span> <span class="n">teeth</span>
+    <span class="n">tooth_depth</span> <span class="o">=</span> <span class="mf">2.0</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">teeth</span><span class="p">):</span>
+        <span class="n">tx0</span> <span class="o">=</span> <span class="n">tooth_zone_x0</span> <span class="o">+</span> <span class="n">i</span> <span class="o">*</span> <span class="n">pitch</span>
+        <span class="n">tx1</span> <span class="o">=</span> <span class="n">tx0</span> <span class="o">+</span> <span class="n">pitch</span> <span class="o">*</span> <span class="mf">0.56</span>
+        <span class="n">solid</span><span class="o">.</span><span class="n">add_box</span><span class="p">(</span><span class="n">tx0</span><span class="p">,</span> <span class="n">tx1</span><span class="p">,</span> <span class="n">beam_y1</span><span class="p">,</span> <span class="n">beam_y1</span> <span class="o">+</span> <span class="n">tooth_depth</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
+    <span class="c1"># Horizontal optical-boot centering groove across teeth</span>
+    <span class="n">groove_h</span> <span class="o">=</span> <span class="mf">3.2</span> <span class="o">+</span> <span class="n">clr</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">cut_box</span><span class="p">(</span>
+        <span class="n">tooth_zone_x0</span><span class="p">,</span>
+        <span class="n">tooth_zone_x1</span><span class="p">,</span>
+        <span class="n">beam_y1</span> <span class="o">+</span> <span class="mf">0.6</span><span class="p">,</span>
+        <span class="n">beam_y1</span> <span class="o">+</span> <span class="n">tooth_depth</span><span class="p">,</span>
+        <span class="n">H</span> <span class="o">*</span> <span class="mf">0.5</span> <span class="o">-</span> <span class="n">groove_h</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span>
+        <span class="n">H</span> <span class="o">*</span> <span class="mf">0.5</span> <span class="o">+</span> <span class="n">groove_h</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="c1"># Continuous smooth ergonomic tip taper along +X (det &gt; 0 everywhere)</span>
+    <span class="n">taper_tan</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">tan</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">radians</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mf">22.0</span><span class="p">,</span> <span class="n">tilt_deg</span><span class="p">))))</span>
+    <span class="n">solid</span><span class="o">.</span><span class="n">add_split_planes</span><span class="p">(</span><span class="n">xs</span><span class="o">=</span><span class="p">[</span><span class="n">mount_len</span><span class="p">])</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_taper</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+        <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="n">mount_len</span><span class="p">:</span>
+            <span class="n">frac</span> <span class="o">=</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">mount_len</span><span class="p">)</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">L</span> <span class="o">-</span> <span class="n">mount_len</span><span class="p">)</span>
+            <span class="n">z_mid</span> <span class="o">=</span> <span class="n">H</span> <span class="o">*</span> <span class="mf">0.5</span>
+            <span class="n">z_scale</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.55</span><span class="p">,</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">frac</span> <span class="o">*</span> <span class="n">taper_tan</span> <span class="o">*</span> <span class="mf">1.4</span><span class="p">)</span>
+            <span class="n">z_new</span> <span class="o">=</span> <span class="n">z_mid</span> <span class="o">+</span> <span class="p">(</span><span class="n">z</span> <span class="o">-</span> <span class="n">z_mid</span><span class="p">)</span> <span class="o">*</span> <span class="n">z_scale</span>
+            <span class="c1"># Keep bottom face flat on the build plate (z &gt;= 0) by aligning to z=0</span>
+            <span class="n">z_shift</span> <span class="o">=</span> <span class="n">z_mid</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">z_scale</span><span class="p">)</span>
+            <span class="k">return</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">z_new</span> <span class="o">-</span> <span class="n">z_shift</span><span class="p">))</span>
+        <span class="k">return</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">z</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">solid</span><span class="o">.</span><span class="n">to_mesh</span><span class="p">(</span>
+        <span class="n">transform</span><span class="o">=</span><span class="n">_taper</span><span class="p">,</span>
+        <span class="n">metadata</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"part"</span><span class="p">:</span> <span class="s2">"rebot_gripper_finger"</span><span class="p">,</span>
+            <span class="s2">"cad_kernel"</span><span class="p">:</span> <span class="s2">"builtin"</span><span class="p">,</span>
+            <span class="s2">"grip_teeth"</span><span class="p">:</span> <span class="n">teeth</span><span class="p">,</span>
+            <span class="s2">"mount_hole_mm"</span><span class="p">:</span> <span class="n">hole_d</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_build_with_build123d</span><span class="p">(</span><span class="n">part</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">tmp_stl</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Mesh</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Construct the requested parametric part using build123d when installed."""</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">build123d</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">bd</span>  <span class="c1"># type: ignore[import-not-found]</span>
+
+    <span class="n">L</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"length_mm"</span><span class="p">])</span>
+    <span class="n">W</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"width_mm"</span><span class="p">])</span>
+    <span class="n">H</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"height_mm"</span><span class="p">])</span>
+    <span class="n">wall</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"wall_mm"</span><span class="p">])</span>
+    <span class="n">clr</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"clearance_mm"</span><span class="p">])</span>
+
+    <span class="k">with</span> <span class="n">bd</span><span class="o">.</span><span class="n">BuildPart</span><span class="p">()</span> <span class="k">as</span> <span class="n">bp</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">part</span> <span class="o">==</span> <span class="s2">"datacenter_taskboard"</span><span class="p">:</span>
+            <span class="n">sfp_n</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"sfp_bays"</span><span class="p">])</span>
+            <span class="n">sc_n</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"sc_bays"</span><span class="p">])</span>
+            <span class="n">hole_r</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="s2">"mount_hole_mm"</span><span class="p">])</span> <span class="o">*</span> <span class="mf">0.5</span>
+            <span class="n">base_h</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">wall</span><span class="p">,</span> <span class="mf">5.0</span><span class="p">)</span> <span class="k">if</span> <span class="n">wall</span> <span class="o">&gt;=</span> <span class="mf">1.6</span> <span class="k">else</span> <span class="n">wall</span>
+            <span class="n">bd</span><span class="o">.</span><span class="n">Box</span><span class="p">(</span><span class="n">L</span> <span class="o">-</span> <span class="mf">20.0</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="n">base_h</span><span class="p">,</span> <span class="n">align</span><span class="o">=</span><span class="p">(</span><span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">))</span>
+            <span class="k">with</span> <span class="n">bd</span><span class="o">.</span><span class="n">Locations</span><span class="p">((</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.56</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)):</span>
+                <span class="n">bd</span><span class="o">.</span><span class="n">Box</span><span class="p">(</span><span class="n">L</span> <span class="o">-</span> <span class="mf">20.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.44</span><span class="p">,</span> <span class="n">H</span><span class="p">,</span> <span class="n">align</span><span class="o">=</span><span class="p">(</span><span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">))</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">sfp_n</span><span class="p">):</span>
+                <span class="k">with</span> <span class="n">bd</span><span class="o">.</span><span class="n">Locations</span><span class="p">((</span><span class="mf">20.0</span> <span class="o">+</span> <span class="n">i</span> <span class="o">*</span> <span class="mf">24.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.56</span><span class="p">,</span> <span class="n">base_h</span> <span class="o">+</span> <span class="mf">3.0</span><span class="p">)):</span>
+                    <span class="n">bd</span><span class="o">.</span><span class="n">Box</span><span class="p">(</span>
+                        <span class="mf">13.9</span> <span class="o">+</span> <span class="n">clr</span><span class="p">,</span>
+                        <span class="mf">32.0</span><span class="p">,</span>
+                        <span class="mf">9.2</span> <span class="o">+</span> <span class="n">clr</span><span class="p">,</span>
+                        <span class="n">align</span><span class="o">=</span><span class="p">(</span><span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">),</span>
+                        <span class="n">mode</span><span class="o">=</span><span class="n">bd</span><span class="o">.</span><span class="n">Mode</span><span class="o">.</span><span class="n">SUBTRACT</span><span class="p">,</span>
+                    <span class="p">)</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">sc_n</span><span class="p">):</span>
+                <span class="k">with</span> <span class="n">bd</span><span class="o">.</span><span class="n">Locations</span><span class="p">((</span><span class="mf">102.0</span> <span class="o">+</span> <span class="n">i</span> <span class="o">*</span> <span class="mf">20.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">*</span> <span class="mf">0.56</span><span class="p">,</span> <span class="n">base_h</span> <span class="o">+</span> <span class="mf">3.0</span><span class="p">)):</span>
+                    <span class="n">bd</span><span class="o">.</span><span class="n">Box</span><span class="p">(</span>
+                        <span class="mf">9.4</span> <span class="o">+</span> <span class="n">clr</span><span class="p">,</span>
+                        <span class="mf">22.0</span><span class="p">,</span>
+                        <span class="mf">9.4</span> <span class="o">+</span> <span class="n">clr</span><span class="p">,</span>
+                        <span class="n">align</span><span class="o">=</span><span class="p">(</span><span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">),</span>
+                        <span class="n">mode</span><span class="o">=</span><span class="n">bd</span><span class="o">.</span><span class="n">Mode</span><span class="o">.</span><span class="n">SUBTRACT</span><span class="p">,</span>
+                    <span class="p">)</span>
+            <span class="k">for</span> <span class="n">tx</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">L</span> <span class="o">-</span> <span class="mf">10.0</span><span class="p">):</span>
+                <span class="k">for</span> <span class="n">ty</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">14.0</span><span class="p">,</span> <span class="n">W</span> <span class="o">-</span> <span class="mf">26.0</span><span class="p">):</span>
+                    <span class="k">with</span> <span class="n">bd</span><span class="o">.</span><span class="n">Locations</span><span class="p">((</span><span class="n">tx</span><span class="p">,</span> <span class="n">ty</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)):</span>
+                        <span class="n">bd</span><span class="o">.</span><span class="n">Box</span><span class="p">(</span><span class="mf">10.0</span><span class="p">,</span> <span class="mf">16.0</span><span class="p">,</span> <span class="n">base_h</span><span class="p">,</span> <span class="n">align</span><span class="o">=</span><span class="p">(</span><span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">))</span>
+                    <span class="k">with</span> <span class="n">bd</span><span class="o">.</span><span class="n">Locations</span><span class="p">((</span><span class="n">tx</span> <span class="o">+</span> <span class="mf">5.0</span><span class="p">,</span> <span class="n">ty</span> <span class="o">+</span> <span class="mf">8.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)):</span>
+                        <span class="n">bd</span><span class="o">.</span><span class="n">Cylinder</span><span class="p">(</span><span class="n">hole_r</span><span class="p">,</span> <span class="n">base_h</span><span class="p">,</span> <span class="n">align</span><span class="o">=</span><span class="p">(</span><span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">CENTER</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">CENTER</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">),</span> <span class="n">mode</span><span class="o">=</span><span class="n">bd</span><span class="o">.</span><span class="n">Mode</span><span class="o">.</span><span class="n">SUBTRACT</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">bd</span><span class="o">.</span><span class="n">Box</span><span class="p">(</span><span class="n">L</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="n">H</span><span class="p">,</span> <span class="n">align</span><span class="o">=</span><span class="p">(</span><span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">,</span> <span class="n">bd</span><span class="o">.</span><span class="n">Align</span><span class="o">.</span><span class="n">MIN</span><span class="p">))</span>
+
+    <span class="n">tmp_stl</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">bd</span><span class="o">.</span><span class="n">export_stl</span><span class="p">(</span><span class="n">bp</span><span class="o">.</span><span class="n">part</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">tmp_stl</span><span class="p">))</span>
+    <span class="n">mesh</span> <span class="o">=</span> <span class="n">parse_stl</span><span class="p">(</span><span class="n">tmp_stl</span><span class="p">)</span>
+    <span class="n">mesh</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">part</span>
+    <span class="n">mesh</span><span class="o">.</span><span class="n">metadata</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"part"</span><span class="p">:</span> <span class="n">part</span><span class="p">,</span> <span class="s2">"cad_kernel"</span><span class="p">:</span> <span class="s2">"build123d"</span><span class="p">}</span>
+    <span class="k">return</span> <span class="n">mesh</span>
+
+
+<div class="viewcode-block" id="build_part">
+<a class="viewcode-back" href="../../source/api/index.html#rapidprototyper.parts.build_part">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">build_part</span><span class="p">(</span>
+    <span class="n">part</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">overrides</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">preset</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"nominal"</span><span class="p">,</span>
+    <span class="n">cad_kernel</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"auto"</span><span class="p">,</span>
+    <span class="n">scratch_dir</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Mesh</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]:</span>
+<span class="w">    </span><span class="sd">"""Build a parametric part mesh using ``builtin`` or ``build123d`` kernel."""</span>
+    <span class="n">params</span> <span class="o">=</span> <span class="n">resolve_params</span><span class="p">(</span><span class="n">part</span><span class="p">,</span> <span class="n">overrides</span><span class="o">=</span><span class="n">overrides</span><span class="p">,</span> <span class="n">preset</span><span class="o">=</span><span class="n">preset</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">cad_kernel</span> <span class="o">==</span> <span class="s2">"build123d"</span><span class="p">:</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">has_build123d</span><span class="p">():</span>
+            <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span>
+                <span class="s2">"build123d kernel requested but not installed. "</span>
+                <span class="s2">"Use --cad-kernel builtin (or auto), or install build123d."</span>
+            <span class="p">)</span>
+        <span class="n">tmp</span> <span class="o">=</span> <span class="p">(</span><span class="n">scratch_dir</span> <span class="ow">or</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"outputs"</span><span class="p">))</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">".</span><span class="si">{</span><span class="n">part</span><span class="si">}</span><span class="s2">_b123d.stl"</span>
+        <span class="n">mesh</span> <span class="o">=</span> <span class="n">_build_with_build123d</span><span class="p">(</span><span class="n">part</span><span class="p">,</span> <span class="n">params</span><span class="p">,</span> <span class="n">tmp</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">mesh</span><span class="p">,</span> <span class="n">params</span>
+
+    <span class="k">if</span> <span class="n">cad_kernel</span> <span class="o">==</span> <span class="s2">"auto"</span> <span class="ow">and</span> <span class="n">has_build123d</span><span class="p">():</span>
+        <span class="c1"># Prefer deterministic builtin engine for exact multi-feature optics taskboard</span>
+        <span class="c1"># while exposing build123d explicitly via --cad-kernel build123d</span>
+        <span class="k">pass</span>
+
+    <span class="k">if</span> <span class="n">part</span> <span class="o">==</span> <span class="s2">"datacenter_taskboard"</span><span class="p">:</span>
+        <span class="n">mesh</span> <span class="o">=</span> <span class="n">_build_datacenter_taskboard</span><span class="p">(</span><span class="n">params</span><span class="p">)</span>
+    <span class="k">elif</span> <span class="n">part</span> <span class="o">==</span> <span class="s2">"zed_camera_mount"</span><span class="p">:</span>
+        <span class="n">mesh</span> <span class="o">=</span> <span class="n">_build_zed_camera_mount</span><span class="p">(</span><span class="n">params</span><span class="p">)</span>
+    <span class="k">elif</span> <span class="n">part</span> <span class="o">==</span> <span class="s2">"rebot_gripper_finger"</span><span class="p">:</span>
+        <span class="n">mesh</span> <span class="o">=</span> <span class="n">_build_rebot_gripper_finger</span><span class="p">(</span><span class="n">params</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Unsupported part: </span><span class="si">{</span><span class="n">part</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">mesh</span><span class="p">,</span> <span class="n">params</span></div>
+
+</pre></div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Trushant Adeshara
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026, Trushant Adeshara.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    <p class="last-updated">
+  Last updated on Dec 21, 2026.
+  <br/>
+</p>
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

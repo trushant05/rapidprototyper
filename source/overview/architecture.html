@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Architecture &#8212; Project Name Documentation</title>
+    <title>Architecture &#8212; RapidPrototyper Documentation</title>
   
   
   
@@ -36,7 +36,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=203abdac" />
+    <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=a9165dc5" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
@@ -381,7 +381,7 @@ const load = async () => {
             darkTheme = newDarkTheme;
             console.log("Theme change detected, re-running mermaid with", darkTheme ? "dark" : "neutral", "theme");
             await mermaid.initialize(
-                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
                 ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
                 }
             );
@@ -407,7 +407,7 @@ const load = async () => {
 
 console.log("Initializing mermaid with", darkTheme ? "dark" : "neutral", "theme");
 mermaid.initialize(
-    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
     ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
     }
 );
@@ -417,10 +417,11 @@ window.runMermaid = runMermaid;</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'source/overview/architecture';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="../../_static/js/responsive-nav.js?v=421567d3"></script>
+    <script src="../../_static/js/mermaid-interactive.js?v=8202828b"></script>
     <link rel="icon" href="../../_static/logo.svg"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-    <link rel="next" title="Changelog" href="changelog.html" />
+    <link rel="next" title="Implementation Blueprint &amp; Trilogy Context" href="implementation.html" />
     <link rel="prev" title="Overview" href="index.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -556,7 +557,7 @@ window.runMermaid = runMermaid;</script>
     <img src="../../_static/logo.svg" class="logo__image only-light pst-js-only" alt=""/>
   
   
-    <p class="title logo__title">Project Name</p>
+    <p class="title logo__title">RapidPrototyper</p>
   
 </a></div>
         <div class="sidebar-primary-item"><ul class="navbar-icon-links"
@@ -570,7 +571,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
         <li class="nav-item">
           
@@ -581,7 +582,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
         </li>
 </ul></div>
         <div class="sidebar-primary-item">
@@ -597,7 +598,7 @@ window.runMermaid = runMermaid;</script>
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1">
                 <a class="reference internal" href="../../index.html">
-                    Project Name
+                    RapidPrototyper
                 </a>
             </li>
         </ul>
@@ -605,6 +606,7 @@ window.runMermaid = runMermaid;</script>
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="index.html">Overview</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Architecture</a></li>
+<li class="toctree-l1"><a class="reference internal" href="implementation.html">Implementation Blueprint &amp; Trilogy Context</a></li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
@@ -619,7 +621,7 @@ window.runMermaid = runMermaid;</script>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Usage &amp; Examples</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../usage/index.html">Usage &amp; Examples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../usage/examples.html">Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../usage/examples.html">Worked Examples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../usage/components.html">UI Components</a></li>
 </ul>
 </details></li>
@@ -687,7 +689,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -704,7 +706,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/edit/main/docs/source/overview/architecture.md" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/edit/main/docs/source/overview/architecture.md" target="_blank"
    class="btn btn-sm btn-source-edit-button dropdown-item"
    title="Suggest edit"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -721,7 +723,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/issues/new?title=Issue%20on%20page%20%2Fsource/overview/architecture.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/issues/new?title=Issue%20on%20page%20%2Fsource/overview/architecture.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -844,8 +846,9 @@ window.runMermaid = runMermaid;</script>
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#system-diagram">System Diagram</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#system-dataflow">System Dataflow</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#module-responsibilities">Module Responsibilities</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#watertight-mesh-guarantee">Watertight Mesh Guarantee</a></li>
 </ul>
             </nav>
         </div>
@@ -859,17 +862,24 @@ window.runMermaid = runMermaid;</script>
                   
   <section class="tex2jax_ignore mathjax_ignore" id="architecture">
 <h1>Architecture<a class="headerlink" href="#architecture" title="Link to this heading">#</a></h1>
-<section id="system-diagram">
-<h2>System Diagram<a class="headerlink" href="#system-diagram" title="Link to this heading">#</a></h2>
+<section id="system-dataflow">
+<h2>System Dataflow<a class="headerlink" href="#system-dataflow" title="Link to this heading">#</a></h2>
 <pre  class="mermaid">
         flowchart TD
-    USER[Operator or AI Agent Harness] --&gt; SKILL[skills/project-skill/SKILL.md]
-    SKILL --&gt; CLI[project-cli&lt;br/&gt;src/project_pkg/cli.py]
-    CLI --&gt; CORE[Core Orchestrator&lt;br/&gt;src/project_pkg/core.py]
-    CORE --&gt;|&quot;--mode sim&quot;| SIM[Simulation Driver&lt;br/&gt;src/project_pkg/drivers/sim.py]
-    CORE --&gt;|&quot;--mode hardware --confirm&quot;| HW[Hardware Driver&lt;br/&gt;src/project_pkg/drivers/hardware.py]
-    SIM --&gt; RESULT[RunResult JSON + Artifacts]
-    HW --&gt; RESULT
+    USER[Engineer / Phone PWA / Local Mic] --&gt; VOICE[voice.py&lt;br/&gt;faster-whisper + Intent Parser + Local TTS]
+    USER --&gt; PWA[webapp.py&lt;br/&gt;Air-Gapped 3D Canvas PWA :8080]
+    VOICE --&gt; SKILL[skills/rapidprototyper/SKILL.md&lt;br/&gt;Perplexity Portable Computer 27B]
+    SKILL --&gt;|&quot;compact &lt;450-token JSON&quot;| CLI[cli.py&lt;br/&gt;rapidproto Entrypoint]
+    PWA --&gt; CORE[core.py&lt;br/&gt;Workflow &amp; Safety Gate]
+    CLI --&gt; CORE
+    CORE --&gt; CAD[cad_engine.py + parts.py&lt;br/&gt;Watertight STL / STEP / OBJ / SVG]
+    CAD --&gt; DFM[dfm.py&lt;br/&gt;5-Point STL Audit &amp; Auto-Repair]
+    DFM --&gt;|&quot;fix_hints loop&quot;| CAD
+    DFM --&gt;|&quot;5/5 PASS&quot;| SLICE[slicer.py&lt;br/&gt;Orca / Prusa / Builtin P2S .gcode.3mf]
+    SLICE --&gt;|&quot;--mode sim&quot;| SIM[drivers/sim.py&lt;br/&gt;Bambu P2S Digital Twin + Fault Injection]
+    SLICE --&gt;|&quot;--mode hardware --confirm&quot;| HW[drivers/hardware.py + bambu_lan.py&lt;br/&gt;LAN FTPS :990 + MQTTS :8883]
+    SIM --&gt; QA[outputs/qa_report.md&lt;br/&gt;Autonomous Safe Pause Report]
+    HW --&gt; QA
     </pre></section>
 <section id="module-responsibilities">
 <h2>Module Responsibilities<a class="headerlink" href="#module-responsibilities" title="Link to this heading">#</a></h2>
@@ -881,29 +891,53 @@ window.runMermaid = runMermaid;</script>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td class="text-left"><p><strong>CLI Layer</strong></p></td>
-<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/project_pkg/cli.py</span></code></p></td>
-<td class="text-left"><p>Argument parsing, subcommands, and compact JSON emission.</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>Watertight CAD Engine</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/cad_engine.py</span></code></p></td>
+<td class="text-left"><p>Coordinate-partitioned CSG (<code class="docutils literal notranslate"><span class="pre">GridSolid</span></code>), pinch-edge repair, binary/ASCII STL parser &amp; writer, AP214 faceted STEP, Wavefront OBJ, 4-view Obsidian SVG blueprints, and custom script runner (<code class="docutils literal notranslate"><span class="pre">rapidproto</span> <span class="pre">build</span></code>).</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Core Workflow</strong></p></td>
-<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/project_pkg/core.py</span></code></p></td>
-<td class="text-left"><p>Domain orchestration, validation, and <code class="docutils literal notranslate"><span class="pre">--confirm</span></code> safety gates.</p></td>
+<tr class="row-odd"><td class="text-left"><p><strong>Parametric Parts Catalog</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/parts.py</span></code></p></td>
+<td class="text-left"><p>Named-parameter generators for <code class="docutils literal notranslate"><span class="pre">datacenter_taskboard</span></code> (<code class="docutils literal notranslate"><span class="pre">180×120×28</span> <span class="pre">mm</span></code> 3×SFP + 3×SC), <code class="docutils literal notranslate"><span class="pre">zed_camera_mount</span></code>, and <code class="docutils literal notranslate"><span class="pre">rebot_gripper_finger</span></code>, plus optional <code class="docutils literal notranslate"><span class="pre">build123d</span></code> kernel bridge.</p></td>
 </tr>
-<tr class="row-even"><td class="text-left"><p><strong>Sim Driver</strong></p></td>
-<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/project_pkg/drivers/sim.py</span></code></p></td>
-<td class="text-left"><p>Zero-hardware digital twin or deterministic replay backend.</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>5-Point DFM &amp; Auto-Repair</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/dfm.py</span></code></p></td>
+<td class="text-left"><p>Direct STL triangle audit (manifoldness, P2S <code class="docutils literal notranslate"><span class="pre">256³</span> <span class="pre">mm</span></code> volume, ray-slab wall thickness + clearance, <code class="docutils literal notranslate"><span class="pre">&gt;</span> <span class="pre">45°</span></code> overhangs, PEI bed contact) and deterministic closed-loop <code class="docutils literal notranslate"><span class="pre">v1</span> <span class="pre">→</span> <span class="pre">v2</span></code> auto-repair.</p></td>
 </tr>
-<tr class="row-odd"><td class="text-left"><p><strong>Hardware Driver</strong></p></td>
-<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/project_pkg/drivers/hardware.py</span></code></p></td>
-<td class="text-left"><p>Real device / SDK / LAN / sensor integration.</p></td>
+<tr class="row-odd"><td class="text-left"><p><strong>Local Slicer</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/slicer.py</span></code></p></td>
+<td class="text-left"><p>Invokes local <code class="docutils literal notranslate"><span class="pre">orca-slicer</span></code> / <code class="docutils literal notranslate"><span class="pre">prusa-slicer</span></code> CLI when present or falls back to deterministic Bambu Lab P2S CoreXY slicing producing a valid ZIP <code class="docutils literal notranslate"><span class="pre">.gcode.3mf</span></code> + JSON manifest.</p></td>
 </tr>
-<tr class="row-even"><td class="text-left"><p><strong>Agent Skill</strong></p></td>
-<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">skills/project-skill/SKILL.md</span></code></p></td>
-<td class="text-left"><p>Optional instructions for local AI harnesses (e.g., Perplexity Portable Computer).</p></td>
+<tr class="row-even"><td class="text-left"><p><strong>Bambu LAN Transport</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/drivers/bambu_lan.py</span></code></p></td>
+<td class="text-left"><p>Air-gapped LAN-Only + Developer Mode client: implicit FTPS <code class="docutils literal notranslate"><span class="pre">:990</span></code> upload with TLS session reuse, MQTTS <code class="docutils literal notranslate"><span class="pre">:8883</span></code> (<code class="docutils literal notranslate"><span class="pre">bblp</span></code> + <code class="docutils literal notranslate"><span class="pre">BAMBU_ACCESS_CODE</span></code>), shared thermal/extrusion fault evaluator, and <code class="docutils literal notranslate"><span class="pre">qa_report.md</span></code> generator.</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Hardware &amp; Sim Drivers</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/drivers/{hardware,sim}.py</span></code></p></td>
+<td class="text-left"><p>Clean <code class="docutils literal notranslate"><span class="pre">--mode</span> <span class="pre">hardware</span></code> (<code class="docutils literal notranslate"><span class="pre">--confirm</span></code> mandatory) and <code class="docutils literal notranslate"><span class="pre">--mode</span> <span class="pre">sim</span></code> digital-twin drivers with <code class="docutils literal notranslate"><span class="pre">--inject-fault</span> <span class="pre">thermal-drift|extrusion-stall</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p><strong>Local Voice Pipeline</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/voice.py</span></code></p></td>
+<td class="text-left"><p>Pluggable local ASR (<code class="docutils literal notranslate"><span class="pre">faster-whisper</span></code>), local TTS (<code class="docutils literal notranslate"><span class="pre">piper</span></code> / <code class="docutils literal notranslate"><span class="pre">kokoro-onnx</span></code> / <code class="docutils literal notranslate"><span class="pre">say</span></code> / <code class="docutils literal notranslate"><span class="pre">espeak-ng</span></code>), and deterministic natural-language engineering intent parser.</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Mobile-First 3D PWA</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/webapp.py</span></code></p></td>
+<td class="text-left"><p>Python stdlib <code class="docutils literal notranslate"><span class="pre">ThreadingHTTPServer</span></code> (<code class="docutils literal notranslate"><span class="pre">0.0.0.0:8080</span></code>, zero external CDNs) serving an installable PWA with pure-JS HTML5 Canvas 3D shaded/wireframe STL viewer, push-to-talk voice, sliders, DFM repair, and guarded Bambu P2S control.</p></td>
+</tr>
+<tr class="row-even"><td class="text-left"><p><strong>Compact JSON CLI</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">src/rapidprototyper/cli.py</span></code></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">rapidproto</span></code> entrypoint emitting bounded <code class="docutils literal notranslate"><span class="pre">&lt;</span> <span class="pre">450</span></code>-token JSON tuned for local <code class="docutils literal notranslate"><span class="pre">Qwen</span> <span class="pre">3.8</span> <span class="pre">27B</span></code> / <code class="docutils literal notranslate"><span class="pre">PPLX</span> <span class="pre">27B</span></code> tool calls.</p></td>
+</tr>
+<tr class="row-odd"><td class="text-left"><p><strong>Agent Skill</strong></p></td>
+<td class="text-left"><p><code class="docutils literal notranslate"><span class="pre">skills/rapidprototyper/SKILL.md</span></code></p></td>
+<td class="text-left"><p>Perplexity Portable Computer skill playbook enforcing DFM-first verification and <code class="docutils literal notranslate"><span class="pre">--confirm</span></code> safety gating.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
+</section>
+<section id="watertight-mesh-guarantee">
+<h2>Watertight Mesh Guarantee<a class="headerlink" href="#watertight-mesh-guarantee" title="Link to this heading">#</a></h2>
+<p>Unlike naive primitive-concatenation STL generators that suffer from overlapping faces and T-junctions, <code class="docutils literal notranslate"><span class="pre">GridSolid</span></code> collects every unique boundary coordinate plane across all boolean unions (<code class="docutils literal notranslate"><span class="pre">add_box</span></code>) and subtractions (<code class="docutils literal notranslate"><span class="pre">cut_box</span></code>, <code class="docutils literal notranslate"><span class="pre">cut_hole_z</span></code>, <code class="docutils literal notranslate"><span class="pre">cut_hole_y</span></code>), evaluates exact cell occupancy, automatically eliminates any diagonal checkerboard pinch edges, and emits outward counter-clockwise quads with shared vertices. Smooth orientation-preserving vertex transforms (<code class="docutils literal notranslate"><span class="pre">det(J)</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>) add angled tilts (<code class="docutils literal notranslate"><span class="pre">zed_camera_mount</span></code>) and ergonomic tapers (<code class="docutils literal notranslate"><span class="pre">rebot_gripper_finger</span></code>) without altering edge topology, guaranteeing <code class="docutils literal notranslate"><span class="pre">open_edges</span> <span class="pre">==</span> <span class="pre">0</span></code> and <code class="docutils literal notranslate"><span class="pre">non_manifold_edges</span> <span class="pre">==</span> <span class="pre">0</span></code> across every generated STL.</p>
 </section>
 </section>
 
@@ -928,11 +962,11 @@ window.runMermaid = runMermaid;</script>
       </div>
     </a>
     <a class="right-next"
-       href="changelog.html"
+       href="implementation.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Changelog</p>
+        <p class="prev-next-title">Implementation Blueprint &amp; Trilogy Context</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -954,8 +988,9 @@ window.runMermaid = runMermaid;</script>
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#system-diagram">System Diagram</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#system-dataflow">System Dataflow</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#module-responsibilities">Module Responsibilities</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#watertight-mesh-guarantee">Watertight Mesh Guarantee</a></li>
 </ul>
   </nav></div>
 

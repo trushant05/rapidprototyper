@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Project Name &#8212; Project Name Documentation</title>
+    <title>RapidPrototyper &#8212; RapidPrototyper Documentation</title>
   
   
   
@@ -36,7 +36,7 @@
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=203abdac" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=a9165dc5" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
@@ -381,7 +381,7 @@ const load = async () => {
             darkTheme = newDarkTheme;
             console.log("Theme change detected, re-running mermaid with", darkTheme ? "dark" : "neutral", "theme");
             await mermaid.initialize(
-                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+                {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
                 ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
                 }
             );
@@ -407,7 +407,7 @@ const load = async () => {
 
 console.log("Initializing mermaid with", darkTheme ? "dark" : "neutral", "theme");
 mermaid.initialize(
-    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 44, "rankSpacing": 56, "padding": 18, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "14px"}},
+    {...{"startOnLoad": false, "flowchart": {"curve": "basis", "nodeSpacing": 34, "rankSpacing": 46, "padding": 16, "htmlLabels": true, "useMaxWidth": true}, "sequence": {"mirrorActors": false, "useMaxWidth": true}, "themeVariables": {"fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif", "fontSize": "17px"}},
     ...{ darkMode: darkTheme, theme: darkTheme ? "dark" : "neutral" },
     }
 );
@@ -417,6 +417,7 @@ window.runMermaid = runMermaid;</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'index';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="_static/js/responsive-nav.js?v=421567d3"></script>
+    <script src="_static/js/mermaid-interactive.js?v=8202828b"></script>
     <link rel="icon" href="_static/logo.svg"/>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -557,7 +558,7 @@ window.runMermaid = runMermaid;</script>
     <img src="_static/logo.svg" class="logo__image only-light pst-js-only" alt=""/>
   
   
-    <p class="title logo__title">Project Name</p>
+    <p class="title logo__title">RapidPrototyper</p>
   
 </a></div>
         <div class="sidebar-primary-item"><ul class="navbar-icon-links"
@@ -571,7 +572,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
         <li class="nav-item">
           
@@ -582,7 +583,7 @@ window.runMermaid = runMermaid;</script>
           
           
           
-          <a href="https://github.com/trushant05/project-slug/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
+          <a href="https://github.com/trushant05/rapidprototyper/issues" title="Issues" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-circle-dot fa-lg" aria-hidden="true"></i><span class="visually-hidden">Issues</span></a>
         </li>
 </ul></div>
         <div class="sidebar-primary-item">
@@ -598,7 +599,7 @@ window.runMermaid = runMermaid;</script>
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1 current active">
                 <a class="reference internal" href="#">
-                    Project Name
+                    RapidPrototyper
                 </a>
             </li>
         </ul>
@@ -606,6 +607,7 @@ window.runMermaid = runMermaid;</script>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="source/overview/index.html">Overview</a></li>
 <li class="toctree-l1"><a class="reference internal" href="source/overview/architecture.html">Architecture</a></li>
+<li class="toctree-l1"><a class="reference internal" href="source/overview/implementation.html">Implementation Blueprint &amp; Trilogy Context</a></li>
 <li class="toctree-l1"><a class="reference internal" href="source/overview/changelog.html">Changelog</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
@@ -620,7 +622,7 @@ window.runMermaid = runMermaid;</script>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Usage &amp; Examples</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="source/usage/index.html">Usage &amp; Examples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="source/usage/examples.html">Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="source/usage/examples.html">Worked Examples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="source/usage/components.html">UI Components</a></li>
 </ul>
 </details></li>
@@ -688,7 +690,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -705,7 +707,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/edit/main/docs/index.md" target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/edit/main/docs/index.md" target="_blank"
    class="btn btn-sm btn-source-edit-button dropdown-item"
    title="Suggest edit"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -722,7 +724,7 @@ window.runMermaid = runMermaid;</script>
       
       
       
-      <li><a href="https://github.com/trushant05/project-slug/issues/new?title=Issue%20on%20page%20%2Findex.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/trushant05/rapidprototyper/issues/new?title=Issue%20on%20page%20%2Findex.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -835,7 +837,7 @@ window.runMermaid = runMermaid;</script>
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Project Name</h1>
+    <h1>RapidPrototyper</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -846,8 +848,9 @@ window.runMermaid = runMermaid;</script>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#key-capabilities">Key Capabilities</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#second-quickstart">60-Second Quickstart</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#system-overview">System Overview</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flagship-synergy-artifact-3sfp-3sc-optics-taskboard">Flagship Synergy Artifact: 3×SFP + 3×SC Optics Taskboard</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#second-quickstart-pixi-or-docker">60-Second Quickstart (Pixi or Docker)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#end-to-end-local-system-pipeline">End-to-End Local System Pipeline</a><ul class="pst-show_toc_level nav section-nav flex-column">
 </ul>
 </li>
 </ul>
@@ -861,20 +864,21 @@ window.runMermaid = runMermaid;</script>
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="project-name">
-<h1>Project Name<a class="headerlink" href="#project-name" title="Link to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="rapidprototyper">
+<h1>RapidPrototyper<a class="headerlink" href="#rapidprototyper" title="Link to this heading">#</a></h1>
 <div class="portfolio-hero">
   <div class="hero-eyebrow">
     <span class="hero-dot"></span>
-    Standalone Project · v0.1.0 · Apache 2.0
+    Dell Pro Precision GB10 · Perplexity Portable Computer · v0.1.0 · Apache 2.0
   </div>
-  <div class="hero-title">Project Name</div>
+  <div class="hero-title">RapidPrototyper</div>
   <p class="hero-subtitle">
-    Short one-sentence description of what this standalone project builds and solves.
+    Voice-driven, 100% air-gapped parametric CAD, 5-point STL DFM auto-repair, mobile-first 3D PWA Studio, and LAN-Only Bambu Lab P2S orchestration, running locally at <strong>0 cloud credits</strong>.
   </p>
   <div class="hero-actions">
-    <a class="btn-modern-primary" href="source/getting_started/quickstart.html">Quickstart &rarr;</a>
+    <a class="btn-modern-primary" href="source/getting_started/quickstart.html">60-Second Quickstart &rarr;</a>
     <a class="btn-modern-ghost" href="source/overview/architecture.html">Architecture</a>
+    <a class="btn-modern-ghost" href="source/usage/examples.html">Worked Examples</a>
     <a class="btn-modern-ghost" href="source/api/index.html">API Reference</a>
   </div>
 </div><section id="key-capabilities">
@@ -885,11 +889,11 @@ window.runMermaid = runMermaid;</script>
 <div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm project-card docutils">
 <div class="sd-card-body docutils">
 <div class="sd-card-title sd-font-weight-bold docutils">
-Core Capability 01</div>
-<p class="sd-card-text">Replace with the primary technical capability, algorithm, or workflow that makes <strong>Project Name</strong> unique.</p>
+Watertight Voice-to-CAD + DFM Repair</div>
+<p class="sd-card-text">Generates real, strictly 2-manifold binary <code class="docutils literal notranslate"><span class="pre">.stl</span></code>, AP214 <code class="docutils literal notranslate"><span class="pre">.step</span></code>, <code class="docutils literal notranslate"><span class="pre">.obj</span></code>, and 4-view <code class="docutils literal notranslate"><span class="pre">.svg</span></code> blueprints in <code class="docutils literal notranslate"><span class="pre">&lt;</span> <span class="pre">10</span> <span class="pre">ms</span></code>, including the flagship <strong>3×SFP + 3×SC Datacenter Optics Taskboard</strong> (<code class="docutils literal notranslate"><span class="pre">180</span> <span class="pre">×</span> <span class="pre">120</span> <span class="pre">×</span> <span class="pre">28</span> <span class="pre">mm</span></code>). Runs a 5-point STL DFM audit and auto-repairs <code class="docutils literal notranslate"><span class="pre">v1</span> <span class="pre">(4/5</span> <span class="pre">FAIL)</span> <span class="pre">→</span> <span class="pre">v2</span> <span class="pre">(5/5</span> <span class="pre">PASS)</span></code> automatically.</p>
 </div>
 <div class="sd-card-footer docutils">
-<p class="sd-card-text"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Core</span> <span class="sd-sphinx-override sd-badge sd-bg-success sd-bg-text-success">Local-First</span></p>
+<p class="sd-card-text"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Watertight STL</span> <span class="sd-sphinx-override sd-badge sd-bg-success sd-bg-text-success">5/5 DFM Auto-Repair</span></p>
 </div>
 </div>
 </div>
@@ -897,11 +901,11 @@ Core Capability 01</div>
 <div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm project-card docutils">
 <div class="sd-card-body docutils">
 <div class="sd-card-title sd-font-weight-bold docutils">
-Zero-Hardware Verification</div>
-<p class="sd-card-text">Ships with a deterministic <code class="docutils literal notranslate"><span class="pre">--mode</span> <span class="pre">sim</span></code> backend so reviewers and CI can verify the full pipeline without physical hardware.</p>
+Air-Gapped Mobile 3D PWA Studio</div>
+<p class="sd-card-text">Zero-CDN, installable mobile &amp; desktop PWA served over local LAN (<code class="docutils literal notranslate"><span class="pre">0.0.0.0:8080</span></code>). Features an interactive HTML5 Canvas 3D STL viewer, push-to-talk microphone &amp; local TTS replies, real-time parametric sliders, and one-tap DFM repair.</p>
 </div>
 <div class="sd-card-footer docutils">
-<p class="sd-card-text"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Reproducible</span> <span class="sd-sphinx-override sd-badge sd-bg-secondary sd-bg-text-secondary">–mode sim</span></p>
+<p class="sd-card-text"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Mobile PWA</span> <span class="sd-sphinx-override sd-badge sd-bg-secondary sd-bg-text-secondary">0 External CDNs</span></p>
 </div>
 </div>
 </div>
@@ -909,37 +913,52 @@ Zero-Hardware Verification</div>
 <div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm project-card docutils">
 <div class="sd-card-body docutils">
 <div class="sd-card-title sd-font-weight-bold docutils">
-Guarded Hardware Execution</div>
-<p class="sd-card-text">Clean driver boundary (<code class="docutils literal notranslate"><span class="pre">--mode</span> <span class="pre">hardware</span></code>) with explicit <code class="docutils literal notranslate"><span class="pre">--confirm</span></code> safety gating and compact JSON CLI output.</p>
+Bambu Lab P2S LAN-Only + Fault Watch</div>
+<p class="sd-card-text">Dispatches locally sliced <code class="docutils literal notranslate"><span class="pre">.gcode.3mf</span></code> packages via implicit <strong>FTPS <code class="docutils literal notranslate"><span class="pre">:990</span></code></strong> and monitors live <strong>MQTTS <code class="docutils literal notranslate"><span class="pre">:8883</span></code></strong> telemetry with zero Bambu Cloud traffic. Enforces mandatory <code class="docutils literal notranslate"><span class="pre">--confirm</span></code> gating and triggers autonomous safe pause + <code class="docutils literal notranslate"><span class="pre">qa_report.md</span></code> on thermal drift or extrusion stall.</p>
 </div>
 <div class="sd-card-footer docutils">
-<p class="sd-card-text"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">Hardware Ready</span> <span class="sd-sphinx-override sd-badge sd-bg-secondary sd-bg-text-secondary">Safety Gate</span></p>
+<p class="sd-card-text"><span class="sd-sphinx-override sd-badge sd-bg-primary sd-bg-text-primary">MQTTS :8883</span> <span class="sd-sphinx-override sd-badge sd-bg-secondary sd-bg-text-secondary">–confirm Gate</span></p>
 </div>
 </div>
 </div>
 </div>
 </div>
 </section>
-<section id="second-quickstart">
-<span id="60-second-quickstart"></span><h2>60-Second Quickstart<a class="headerlink" href="#second-quickstart" title="Link to this heading">#</a></h2>
-<p>Select your operating system once—every command block across the documentation updates automatically.</p>
+<section id="flagship-synergy-artifact-3sfp-3sc-optics-taskboard">
+<span id="flagship-synergy-artifact-3sfp--3sc-optics-taskboard"></span><h2>Flagship Synergy Artifact: 3×SFP + 3×SC Optics Taskboard<a class="headerlink" href="#flagship-synergy-artifact-3sfp-3sc-optics-taskboard" title="Link to this heading">#</a></h2>
+<a class="reference internal image-reference" href="_images/taskboard_blueprint.svg"><img alt="Auto-generated 4-view orthographic SVG blueprint of the 180x120x28 mm 3xSFP + 3xSC Datacenter Optics Taskboard" class="align-center" src="_images/taskboard_blueprint.svg" style="width: 100%;" />
+</a>
+</section>
+<section id="second-quickstart-pixi-or-docker">
+<span id="60-second-quickstart-pixi-or-docker"></span><h2>60-Second Quickstart (Pixi or Docker)<a class="headerlink" href="#second-quickstart-pixi-or-docker" title="Link to this heading">#</a></h2>
+<p>Select your operating system once, and every command block across the documentation updates automatically.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
 <label aria-controls="sd-tab-item-0-content" class="sd-tab-label" data-sync-group="platform" data-sync-id="linux" for="sd-tab-item-0">
 Linux</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/trushant05/project-slug.git
-<span class="nb">cd</span><span class="w"> </span>project-slug
-bash<span class="w"> </span>scripts/install.sh
-bash<span class="w"> </span>scripts/smoke_test.sh
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/trushant05/rapidprototyper.git
+<span class="nb">cd</span><span class="w"> </span>rapidprototyper
+
+<span class="c1"># Option A: Self-contained Pixi workspace (recommended on Dell Pro Precision GB10)</span>
+pixi<span class="w"> </span>run<span class="w"> </span>smoke-test
+pixi<span class="w"> </span>run<span class="w"> </span>serve<span class="w">          </span><span class="c1"># Mobile &amp; desktop 3D PWA Studio on http://&lt;lan-ip&gt;:8080</span>
+
+<span class="c1"># Option B: Docker Compose (zero host Python install)</span>
+<span class="nb">cd</span><span class="w"> </span>docker<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>--build<span class="w"> </span>app
 </pre></div>
 </div>
 </div>
 <input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
 <label aria-controls="sd-tab-item-1-content" class="sd-tab-label" data-sync-group="platform" data-sync-id="macos" for="sd-tab-item-1">
 macOS</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
-<div class="highlight-zsh notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/trushant05/project-slug.git
-<span class="nb">cd</span><span class="w"> </span>project-slug
-bash<span class="w"> </span>scripts/install.sh
+<div class="highlight-zsh notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/trushant05/rapidprototyper.git
+<span class="nb">cd</span><span class="w"> </span>rapidprototyper
+
+<span class="c1"># Option A: Self-contained Pixi workspace</span>
+pixi<span class="w"> </span>run<span class="w"> </span>smoke-test
+pixi<span class="w"> </span>run<span class="w"> </span>serve<span class="w">          </span><span class="c1"># Mobile &amp; desktop 3D PWA Studio on http://&lt;lan-ip&gt;:8080</span>
+
+<span class="c1"># Option B: Pure Python stdlib quick run</span>
 bash<span class="w"> </span>scripts/smoke_test.sh
 </pre></div>
 </div>
@@ -947,28 +966,34 @@ bash<span class="w"> </span>scripts/smoke_test.sh
 <input id="sd-tab-item-2" name="sd-tab-set-0" type="radio">
 <label aria-controls="sd-tab-item-2-content" class="sd-tab-label" data-sync-group="platform" data-sync-id="windows" for="sd-tab-item-2">
 Windows</label><div class="sd-tab-content docutils" id="sd-tab-item-2-content">
-<div class="highlight-powershell notranslate"><div class="highlight"><pre><span></span><span class="n">git</span> <span class="n">clone</span> <span class="n">https</span><span class="p">://</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="p">/</span><span class="n">trushant05</span><span class="p">/</span><span class="n">project-slug</span><span class="p">.</span><span class="n">git</span>
-<span class="nb">cd </span><span class="n">project-slug</span>
+<div class="highlight-powershell notranslate"><div class="highlight"><pre><span></span><span class="n">git</span> <span class="n">clone</span> <span class="n">https</span><span class="p">://</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="p">/</span><span class="n">trushant05</span><span class="p">/</span><span class="n">rapidprototyper</span><span class="p">.</span><span class="n">git</span>
+<span class="nb">cd </span><span class="n">rapidprototyper</span>
+
+<span class="c"># Option A: Pixi workspace</span>
+<span class="n">pixi</span> <span class="n">run</span> <span class="n">demo-taskboard</span>
+<span class="n">pixi</span> <span class="n">run</span> <span class="n">serve</span>          <span class="c"># Mobile &amp; desktop 3D PWA Studio on http://localhost:8080</span>
+
+<span class="c"># Option B: Local Python virtual environment</span>
 <span class="n">python</span> <span class="n">-m</span> <span class="n">venv</span> <span class="p">.</span><span class="n">venv</span>
 <span class="p">.</span><span class="n">venv</span><span class="p">\</span><span class="n">Scripts</span><span class="p">\</span><span class="n">Activate</span><span class="p">.</span><span class="n">ps1</span>
 <span class="n">pip</span> <span class="n">install</span> <span class="n">-e</span> <span class="p">.</span>
-<span class="n">project-cli</span> <span class="n">status</span> <span class="p">-</span><span class="n">-mode</span> <span class="n">sim</span>
-<span class="n">project-cli</span> <span class="n">run</span> <span class="p">-</span><span class="n">-mode</span> <span class="n">sim</span>
+<span class="n">rapidproto</span> <span class="n">run</span> <span class="p">-</span><span class="n">-mode</span> <span class="n">sim</span>
 </pre></div>
 </div>
 </div>
 </div>
 </section>
-<section id="system-overview">
-<h2>System Overview<a class="headerlink" href="#system-overview" title="Link to this heading">#</a></h2>
+<section id="end-to-end-local-system-pipeline">
+<h2>End-to-End Local System Pipeline<a class="headerlink" href="#end-to-end-local-system-pipeline" title="Link to this heading">#</a></h2>
 <pre  class="mermaid">
-        flowchart LR
-    IN[User / Agent Prompt] --&gt; CLI[project-cli&lt;br/&gt;Compact JSON CLI]
-    CLI --&gt; CORE[project_pkg.core&lt;br/&gt;Workflow + Safety Gate]
-    CORE --&gt; SIM[drivers.sim&lt;br/&gt;Zero-Hardware Mode]
-    CORE --&gt; HW[drivers.hardware&lt;br/&gt;Physical Hardware Mode]
-    SIM --&gt; OUT[Structured JSON &amp; Reports]
-    HW --&gt; OUT
+        flowchart TD
+    VOICE[Local Mic / Phone PWA&lt;br/&gt;faster-whisper + Web Speech] --&gt; LLM[Perplexity Portable Computer&lt;br/&gt;Qwen 3.8 27B on GB10]
+    LLM --&gt;|&quot;compact JSON CLI&quot;| CAD[Parametric CAD Engine&lt;br/&gt;Watertight STL / STEP / SVG]
+    CAD --&gt; DFM[5-Point STL DFM Check]
+    DFM --&gt;|&quot;v1 FAIL -&gt; fix_hints&quot;| CAD
+    DFM --&gt;|&quot;5/5 PASS&quot;| SLICE[Local Bambu P2S Slicer&lt;br/&gt;.gcode.3mf + Manifest]
+    SLICE --&gt;|&quot;--confirm Safety Gate&quot;| LAN[Bambu Lab P2S&lt;br/&gt;FTPS :990 + MQTTS :8883]
+    LAN --&gt;|&quot;Thermal / Stall Fault&quot;| PAUSE[Autonomous Safe Pause&lt;br/&gt;+ outputs/qa_report.md]
     </pre><div class="toctree-wrapper compound">
 </div>
 <div class="toctree-wrapper compound">
@@ -1019,8 +1044,9 @@ Windows</label><div class="sd-tab-content docutils" id="sd-tab-item-2-content">
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#key-capabilities">Key Capabilities</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#second-quickstart">60-Second Quickstart</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#system-overview">System Overview</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flagship-synergy-artifact-3sfp-3sc-optics-taskboard">Flagship Synergy Artifact: 3×SFP + 3×SC Optics Taskboard</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#second-quickstart-pixi-or-docker">60-Second Quickstart (Pixi or Docker)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#end-to-end-local-system-pipeline">End-to-End Local System Pipeline</a><ul class="pst-show_toc_level nav section-nav flex-column">
 </ul>
 </li>
 </ul>
